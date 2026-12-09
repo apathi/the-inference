@@ -60,8 +60,19 @@ export const SOURCES = {
                 "https://www.oneusefulthing.org",    // One Useful Thing — Ethan Mollick
                 "https://www.interconnects.ai",      // Interconnects — Nathan Lambert
               ] },
-  x:        { actor: "scraper_one~x-profile-posts-scraper", perHandle: 6, keep: 9, recentDays: 12,
-              handles: ["emollick", "swyx", "aakashgupta"] },
+  x:        { actor: "scraper_one~x-profile-posts-scraper", perHandle: 5, keep: 10, recentDays: 12,
+              handles: [
+                "karpathy",         // LLMs / frontier
+                "emollick",         // AI adoption & science
+                "swyx",             // AI engineering trends
+                "AndrewYNg",        // AI engineering
+                "vasuman",          // AI agents
+                "mardehaym",        // enterprise AI
+                "Hesamation",       // AI/ML
+                "claudeskills101",  // Claude
+                "gregisenberg",     // startup ideas / product
+                "steipete",         // dev tooling
+              ] },
   jobs:     { max: 12 },  // from HN's monthly "Who is hiring?" thread (via the hn actor)
 };
 
