@@ -5,7 +5,7 @@ on:
     # 7:00 AM Pacific. Cron is UTC and does NOT adjust for DST:
     #   15:00 UTC = 7am PST (winter) · = 8am PDT (summer). Flip to "0 14 * * *" for 7am during PDT.
     - cron: "0 15 * * *"
-  workflow_dispatch: {}   # lets you run it on demand from the Actions tab
+  workflow_dispatch: {}   # run on demand from the Actions tab
 
 permissions:
   contents: read
@@ -17,11 +17,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build-and-deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -47,9 +44,18 @@ jobs:
           mkdir -p _site
           cp brief/out/brief.html _site/index.html
 
-      - uses: actions/upload-pages-artifact@v3
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
         with:
           path: _site
 
-      - id: deploy
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deploy
         uses: actions/deploy-pages@v4
