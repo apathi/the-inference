@@ -1,0 +1,266 @@
+<title>The Inference — Tuesday, December 8, 2026</title>
+<style>
+  :root{
+    --paper:#ECEAE2;--field:#E4E1D7;--ink:#1A1813;--ink-soft:#5C564A;--ink-faint:#857E6F;
+    --rule:#CAC5B6;--rule-strong:#A69E8C;--spot:#B23020;--spot-ink:#8A2718;
+    --display:"Didot","Hoefler Text","Playfair Display",Georgia,"Times New Roman",serif;
+    --head:"Hoefler Text","Iowan Old Style",Georgia,"Times New Roman",serif;
+    --body:"Charter","Georgia","Times New Roman",serif;
+    --ui:"Helvetica Neue","Helvetica","Arial",system-ui,sans-serif;
+    --mono:"SF Mono",ui-monospace,"Menlo","Consolas",monospace;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{--paper:#17150F;--field:#201D16;--ink:#EBE6DA;--ink-soft:#A79F8E;--ink-faint:#7D7465;
+      --rule:#3A352B;--rule-strong:#50493B;--spot:#E0624F;--spot-ink:#E0624F;}
+  }
+  :root[data-theme="light"]{--paper:#ECEAE2;--field:#E4E1D7;--ink:#1A1813;--ink-soft:#5C564A;--ink-faint:#857E6F;
+    --rule:#CAC5B6;--rule-strong:#A69E8C;--spot:#B23020;--spot-ink:#8A2718;}
+  :root[data-theme="dark"]{--paper:#17150F;--field:#201D16;--ink:#EBE6DA;--ink-soft:#A79F8E;--ink-faint:#7D7465;
+    --rule:#3A352B;--rule-strong:#50493B;--spot:#E0624F;--spot-ink:#E0624F;}
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;line-height:1.5;}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 clamp(16px,4vw,40px) 80px;}
+  a{color:inherit;text-decoration:none;}
+  .kicker{font-family:var(--ui);text-transform:uppercase;letter-spacing:.16em;font-size:11px;font-weight:700;color:var(--spot-ink);}
+  .mono{font-family:var(--mono);font-variant-numeric:tabular-nums;}
+  header.masthead{padding:34px 0 0;text-align:center;}
+  .mast-top{display:flex;justify-content:space-between;align-items:center;font-family:var(--ui);font-size:11px;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint);border-bottom:1px solid var(--rule);padding-bottom:10px;}
+  .mast-top b{color:var(--ink-soft);font-weight:700;}
+  .theme-btn{font-family:var(--ui);font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:none;
+    border:1px solid var(--rule-strong);color:var(--ink-soft);padding:5px 11px;cursor:pointer;transition:all .2s;}
+  .theme-btn:hover{border-color:var(--ink);color:var(--ink);}
+  .mast-title{font-family:var(--display);font-weight:400;font-size:clamp(52px,12vw,124px);line-height:.92;
+    letter-spacing:-.01em;margin:18px 0 6px;text-wrap:balance;}
+  .mast-title .the{display:block;font-size:.26em;letter-spacing:.42em;text-transform:uppercase;margin-bottom:.35em;color:var(--ink-soft);}
+  .motto{font-family:var(--head);font-style:italic;color:var(--ink-soft);font-size:clamp(14px,2vw,17px);}
+  .mast-rule{height:0;border-top:3px solid var(--spot);border-bottom:1px solid var(--spot);margin:18px 0 0;transform-origin:center;}
+  .dateline{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;font-family:var(--ui);font-size:11px;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint);padding:12px 0;border-bottom:1px solid var(--rule);}
+  .dateline .sep{color:var(--spot);}
+  .status{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--rule);border-top:none;margin-bottom:40px;}
+  .status div{padding:16px 18px;text-align:center;border-right:1px solid var(--rule);}
+  .status div:last-child{border-right:none;}
+  .status .n{font-family:var(--display);font-size:38px;line-height:1;}
+  .status .n.hot{color:var(--spot);}
+  .status .l{font-family:var(--ui);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint);margin-top:7px;}
+  .lead{display:grid;grid-template-columns:2fr 1fr;gap:0 36px;padding-bottom:34px;margin-bottom:12px;border-bottom:2px solid var(--ink);}
+  .lead-main{border-right:1px solid var(--rule);padding-right:36px;}
+  .lead-head{font-family:var(--head);font-weight:600;font-size:clamp(34px,5.5vw,56px);line-height:1.02;
+    letter-spacing:-.015em;margin:8px 0 14px;text-wrap:balance;}
+  .lead-head a{background-image:linear-gradient(var(--ink),var(--ink));background-size:0% 1px;background-position:0 100%;
+    background-repeat:no-repeat;transition:background-size .3s;}
+  .lead-head a:hover{background-size:100% 1px;}
+  .dek{font-size:18px;color:var(--ink-soft);max-width:60ch;}
+  .dek .firstcap::first-letter{initial-letter:2;font-family:var(--display);font-weight:700;color:var(--spot);margin-right:.08em;}
+  .lead-meta{font-family:var(--mono);font-size:12.5px;color:var(--ink-faint);margin-top:16px;display:flex;gap:16px;align-items:center;}
+  .lead-side{display:flex;flex-direction:column;gap:20px;}
+  .side-item{padding-bottom:18px;border-bottom:1px solid var(--rule);}
+  .side-item:last-child{border-bottom:none;}
+  .side-head{font-family:var(--head);font-weight:600;font-size:21px;line-height:1.1;margin:6px 0 8px;text-wrap:balance;}
+  .side-head a:hover{color:var(--spot-ink);}
+  .side-dek{font-family:var(--body);font-size:14px;line-height:1.45;color:var(--ink-soft);margin:0 0 9px;}
+  .side-meta{font-family:var(--mono);font-size:11.5px;color:var(--ink-faint);}
+  .section{border-bottom:1px solid var(--rule);}
+  .sec-head{width:100%;background:none;border:none;cursor:pointer;text-align:left;display:flex;align-items:baseline;gap:16px;
+    padding:26px 0 18px;color:inherit;font-family:inherit;border-top:1px solid var(--rule-strong);}
+  .sec-head:focus-visible{outline:2px solid var(--spot);outline-offset:4px;}
+  .sec-title{font-family:var(--display);font-size:clamp(26px,4vw,40px);font-weight:400;line-height:1;letter-spacing:-.01em;}
+  .sec-count{font-family:var(--mono);font-size:12px;color:var(--ink-faint);border:1px solid var(--rule);padding:3px 8px;}
+  .sec-cta{margin-left:auto;font-family:var(--ui);font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--spot-ink);font-weight:700;white-space:nowrap;display:flex;align-items:center;gap:7px;align-self:center;}
+  .sec-cta .arw{transition:transform .35s cubic-bezier(.4,0,.2,1);display:inline-block;}
+  .section.open .sec-cta .arw{transform:rotate(90deg);}
+  .section.stub .sec-cta{color:var(--ink-faint);}
+  .teasers{display:grid;grid-template-columns:repeat(3,1fr);padding-bottom:28px;}
+  .teaser{padding:0 22px;border-right:1px solid var(--rule);}
+  .teaser:first-child{padding-left:0;}
+  .teaser:last-child{border-right:none;padding-right:0;}
+  .teaser .tp{font-family:var(--head);font-weight:600;font-size:17.5px;line-height:1.14;margin:3px 0 9px;text-wrap:balance;}
+  .teaser .tp a:hover{color:var(--spot-ink);}
+  .teaser .tm{font-family:var(--mono);font-size:11px;color:var(--ink-faint);display:flex;gap:12px;}
+  .desk{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.4,0,.2,1);}
+  .desk-inner{overflow:hidden;}
+  .section.open .desk{grid-template-rows:1fr;}
+  .section.open .teasers{display:none;}
+  .desk-body{padding:4px 0 34px;}
+  .topic-group{margin-top:22px;}
+  .topic-group:first-child{margin-top:4px;}
+  .topic-label{font-family:var(--ui);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--spot-ink);display:flex;align-items:center;gap:12px;margin-bottom:4px;}
+  .topic-label::after{content:"";flex:1;height:1px;background:var(--rule);}
+  .story{display:grid;grid-template-columns:52px 1fr auto;gap:18px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--rule);}
+  .story:hover .st{color:var(--spot-ink);}
+  .story .rank{font-family:var(--display);font-size:24px;color:var(--ink-faint);font-variant-numeric:tabular-nums;line-height:1;}
+  .story .st{font-family:var(--head);font-weight:500;font-size:19px;line-height:1.18;transition:color .2s;}
+  .story .sd{font-family:var(--mono);font-size:11px;color:var(--ink-faint);margin-top:5px;display:flex;gap:14px;align-items:center;}
+  .sig{width:120px;height:4px;background:var(--rule);position:relative;flex-shrink:0;}
+  .sig i{position:absolute;inset:0 auto 0 0;background:var(--spot);}
+  .story .nums{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap;}
+  .story .nums b{font-size:17px;font-weight:600;}
+  .story .nums .pts{color:var(--spot-ink);}
+  .story .nums small{display:block;font-size:10.5px;color:var(--ink-faint);letter-spacing:.06em;}
+  .stub-body{padding:0 0 30px;}
+  .stub-card{border:1px dashed var(--rule-strong);padding:22px 24px;display:flex;align-items:center;gap:20px;flex-wrap:wrap;}
+  .stub-card p{margin:0;color:var(--ink-soft);font-size:15px;max-width:52ch;}
+  .stub-card .tag{font-family:var(--ui);font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--spot-ink);border:1px solid var(--spot);padding:5px 10px;}
+  footer{margin-top:48px;padding-top:22px;border-top:3px double var(--rule-strong);text-align:center;font-family:var(--ui);
+    font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint);line-height:1.9;}
+  @media (max-width:720px){
+    .lead{grid-template-columns:1fr;}
+    .lead-main{border-right:none;padding-right:0;border-bottom:1px solid var(--rule);padding-bottom:24px;margin-bottom:24px;}
+    .teasers{grid-template-columns:1fr;}
+    .teaser{padding:16px 0;border-right:none;border-bottom:1px solid var(--rule);}
+    .teaser:last-child{border-bottom:none;}
+    .status .n{font-size:30px;}
+    .story{grid-template-columns:34px 1fr;}
+    .story .nums{grid-column:2;text-align:left;margin-top:4px;}
+    .sec-cta{display:none;}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;}}
+</style>
+<div class="wrap">
+  <header class="masthead">
+    <div class="mast-top">
+      <span>No. <b>001</b> · AI Product Desk</span>
+      <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">Night edition</button>
+    </div>
+    <h1 class="mast-title"><span class="the">The</span>Inference</h1>
+    <p class="motto">&ldquo;All the signal that&rsquo;s fit to ship.&rdquo;</p>
+    <div class="mast-rule" id="mastRule"></div>
+    <div class="dateline">
+      <span id="dateline"></span><span class="sep">&#9670;</span>
+      <span>Morning Edition</span><span class="sep">&#9670;</span>
+      <span>Curated for Ari</span>
+    </div>
+  </header>
+  <div class="status" id="status"></div>
+  <section class="lead" id="lead"></section>
+  <main id="sections"></main>
+  <footer>
+    The Inference &middot; Assembled from live web data via Apify Actors + Claude<br>
+    Generated by the pipeline &middot; scroll the full brief, open the Hacker News desk
+  </footer>
+</div>
+<script>var BRIEF={"date":"Tuesday, December 8, 2026","stats":{"scanned":50,"cleared":13,"flagged":3},"lead":{"main":{"title":"Nano Banana 3","score":895,"comments":450,"url":"https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/","created_at":"2026-12-08T17:03:55+00:00","hn_url":"https://news.ycombinator.com/item?id=50810966","type":"story","topic":"models","topicLabel":"Frontier Models & Capabilities","score_":0.8446822296875001,"dek":"Google's new Gemini image model was the day's loudest thread by a wide margin. The signal for a product desk isn't the demo reel — it's a reset capability ceiling. Whatever you shipped on last quarter's image quality is now the floor."},"side":[{"title":"On Donald Knuth’s lecture “Claude and The Art of Computer Programming”","score":717,"comments":501,"url":"https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end","created_at":"2026-12-08T14:48:53+00:00","hn_url":"https://news.ycombinator.com/item?id=50809071","type":"story","topic":"models","topicLabel":"Frontier Models & Capabilities","score_":0.7695624380208334,"dek":"Knuth — the patron saint of doing things the slow, correct way — turns his lens on Claude and the craft of programming. Worth reading for how the most rigorous mind in CS frames AI's role, not the tired 'does it replace engineers' debate."},{"title":"Security Update Regarding HashiCorp CI Systems","score":761,"comments":329,"url":"https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844","created_at":"2026-12-08T12:57:15+00:00","hn_url":"https://news.ycombinator.com/item?id=50807594","type":"story","topic":"safety","topicLabel":"Safety, Security & Dual-use","score_":0.6203856856481482,"dek":"A supply-chain compromise of HashiCorp's CI is the kind of story that quietly reshapes every enterprise security review you'll sit in next quarter. If your product touches CI/CD or vendor trust, this is tomorrow's procurement question."}]},"kept":[{"title":"Nano Banana 3","score":895,"comments":450,"url":"https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/","created_at":"2026-12-08T17:03:55+00:00","hn_url":"https://news.ycombinator.com/item?id=50810966","type":"story","topic":"models","topicLabel":"Frontier Models & Capabilities","score_":0.8446822296875001},{"title":"On Donald Knuth’s lecture “Claude and The Art of Computer Programming”","score":717,"comments":501,"url":"https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end","created_at":"2026-12-08T14:48:53+00:00","hn_url":"https://news.ycombinator.com/item?id=50809071","type":"story","topic":"models","topicLabel":"Frontier Models & Capabilities","score_":0.7695624380208334},{"title":"Security Update Regarding HashiCorp CI Systems","score":761,"comments":329,"url":"https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844","created_at":"2026-12-08T12:57:15+00:00","hn_url":"https://news.ycombinator.com/item?id=50807594","type":"story","topic":"safety","topicLabel":"Safety, Security & Dual-use","score_":0.6203856856481482},{"title":"The EU is sneaking Chat Control through the backdoor","score":692,"comments":286,"url":"https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance","created_at":"2026-12-08T16:59:41+00:00","hn_url":"https://news.ycombinator.com/item?id=50810882","type":"story","topic":"policy","topicLabel":"Regulation & Policy","score_":0.5011532851273147},{"title":"Local LLM development is here?","score":272,"comments":292,"url":"https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/","created_at":"2026-12-08T11:43:29+00:00","hn_url":"https://news.ycombinator.com/item?id=50806994","type":"story","topic":"models","topicLabel":"Frontier Models & Capabilities","score_":0.40669868802083337},{"title":"Tell HN: Ten years ago I asked HN for help","score":1438,"comments":241,"url":"","created_at":"2026-12-08T08:17:34+00:00","hn_url":"https://news.ycombinator.com/item?id=50805617","type":"story","topic":"culture","topicLabel":"Developer Sentiment & Culture","score_":0.3989576623263889},{"title":"State of AI, 2026","score":343,"comments":123,"url":"https://openrouter.ai/state-of-ai/2026","created_at":"2026-12-08T17:00:16+00:00","hn_url":"https://news.ycombinator.com/item?id=50810899","type":"story","topic":"strategy","topicLabel":"Strategy & Disruption","score_":0.36438816718750006},{"title":"Copilot Fusion","score":168,"comments":102,"url":"https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/","created_at":"2026-12-08T17:50:55+00:00","hn_url":"https://news.ycombinator.com/item?id=50811663","type":"story","topic":"coding","topicLabel":"Coding Agents & Dev Tools","score_":0.2583809796875},{"title":"Finding a zero-day RCE in Zoom's custom video codec","score":316,"comments":57,"url":"https://mrbruh.com/zoom/","created_at":"2026-12-08T01:32:55+00:00","hn_url":"https://news.ycombinator.com/item?id=50803168","type":"story","topic":"safety","topicLabel":"Safety, Security & Dual-use","score_":0.2532608708333334},{"title":"Updates to R2 Pricing in 2027","score":196,"comments":100,"url":"https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/","created_at":"2026-12-08T15:11:58+00:00","hn_url":"https://news.ycombinator.com/item?id=50809372","type":"story","topic":"cost","topicLabel":"Cost & Inference Economics","score_":0.25285969262152774},{"title":"Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad","score":246,"comments":89,"url":"https://web.eecs.umich.edu/~paulgrub/essay.html","created_at":"2026-12-08T19:57:30+00:00","hn_url":"https://news.ycombinator.com/item?id=50813672","type":"story","topic":"policy","topicLabel":"Regulation & Policy","score_":0.2319463291087963},{"title":"Show HN: Minimail – A Gmail client for multiple accounts and AI agents","score":36,"comments":14,"url":"https://github.com/riseandignite/minimail","created_at":"2026-12-08T12:47:36+00:00","hn_url":"https://news.ycombinator.com/item?id=50807502","type":"story","topic":"agents","topicLabel":"Agents & Agent Infrastructure","score_":0.14309148206018518},{"title":"Dial. My Favorite Coding Agent and Project by Far","score":6,"comments":6,"url":"https://dial.rootatlas.dev/","created_at":"2026-12-08T23:57:01+00:00","hn_url":"https://news.ycombinator.com/item?id=50816521","type":"story","topic":"coding","topicLabel":"Coding Agents & Dev Tools","score_":0.1288816046875}],"topicsOrder":["Frontier Models & Capabilities","Agents & Agent Infrastructure","Coding Agents & Dev Tools","Cost & Inference Economics","Safety, Security & Dual-use","Regulation & Policy","Strategy & Disruption","Developer Sentiment & Culture"],"maxPoints":1438,"substack":[{"title":"The management training you never got","href":"https://www.lennysnewsletter.com/p/the-management-training-you-never","kicker":"Lenny's Newsletter","dom":"Lenny's Newsletter · Dec 8","n1":"♥ 264","n2":"0 comments","sig":17},{"title":"I Agentified My Entire Customer Feedback Loop, with Atlassian Principal AI PM Avinoam Zelenko","href":"https://www.news.aakashg.com/p/automate-customer-feedback-loop","kicker":"Product Growth","dom":"Product Growth · Dec 7","n1":"♥ 19","n2":"10 comments","sig":6},{"title":"RSI's human factors","href":"https://www.interconnects.ai/p/rsis-human-factors","kicker":"Interconnects AI","dom":"Interconnects AI · Dec 7","n1":"♥ 77","n2":"13 comments","sig":6},{"title":"I Rewrote My Entire PM Job Book for You","href":"https://www.news.aakashg.com/p/pm-job-book-2026-edition","kicker":"Product Growth","dom":"Product Growth · Dec 4","n1":"♥ 66","n2":"0 comments","sig":6},{"title":"The Ultimate Guide to ChatGPT Plugins, with the guy who made $500K ARR off them","href":"https://www.news.aakashg.com/p/build-chatgpt-plugin","kicker":"Product Growth","dom":"Product Growth · Dec 2","n1":"♥ 24","n2":"7 comments","sig":6},{"title":"Podcast #21: Amazon's Ergo Open Model, US-China Gap, Escalating Geopolitics, 2027 RSI Predictions","href":"https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model","kicker":"Interconnects AI","dom":"Interconnects AI · Dec 2","n1":"♥ 31","n2":"5 comments","sig":6},{"title":"Be brief. Be brilliant. Be gone.","href":"https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone","kicker":"Lenny's Newsletter","dom":"Lenny's Newsletter · Dec 1","n1":"♥ 354","n2":"2 comments","sig":23},{"title":"The Organizational AI Gap","href":"https://www.oneusefulthing.org/p/the-organizational-ai-gap","kicker":"One Useful Thing","dom":"One Useful Thing · Nov 30","n1":"♥ 1173","n2":"218 comments","sig":75},{"title":"My recent talks on the state of post-training & open models","href":"https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post","kicker":"Interconnects AI","dom":"Interconnects AI · Nov 30","n1":"♥ 54","n2":"10 comments","sig":6},{"title":"35 premium tools free for a year—now with OpenRouter, LangChain, Sentry, TextExpander","href":"https://www.lennysnewsletter.com/p/35-premium-tools-free-for-a-yearnow","kicker":"Lenny's Newsletter","dom":"Lenny's Newsletter · Nov 17","n1":"♥ 235","n2":"21 comments","sig":15},{"title":"Fable 5.2 and Jagged AGI","href":"https://www.oneusefulthing.org/p/fable-52-and-jagged-agi","kicker":"One Useful Thing","dom":"One Useful Thing · Nov 9","n1":"♥ 1564","n2":"272 comments","sig":100},{"title":"30 Months on the Exponential (in Charts)","href":"https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts","kicker":"One Useful Thing","dom":"One Useful Thing · Oct 20","n1":"♥ 831","n2":"150 comments","sig":53}],"x":[{"title":"Every house with kids has one person who remembers everything. A sociologist broke that mental load into four steps: notice, weigh options, decide, follow up. What caught my eye about SuperNori: the agent got its own email, phone, computer and wallet — so it does the noticing and following-up. 200K+ families, 93% subscribe. The family agent that wins is whichever gets the school emails first.","href":"https://x.com/aakashgupta/status/2130469504430006418","kicker":"@aakashgupta","dom":"@aakashgupta · Dec 8","n1":"♥ 8","n2":"3,091 views","sig":6},{"title":"New paper from our Lab: after six months studying scaffolding to let AI make games, AIs got good enough that our work wasn't needed. Our first Pre-Obsoleted Report of promising research lapped by AI.","href":"https://x.com/emollick/status/2130337565706420430","kicker":"@emollick","dom":"@emollick · Dec 8","n1":"♥ 531","n2":"44,983 views","sig":21},{"title":"What is happening in math is certainly a von Neumann Singularity (accelerating change that breaks old human ways of working) & seems to be a Vingean Singularity too: proofs we can verify but not understand. What fields are next? When?","href":"https://x.com/emollick/status/2130195896524836962","kicker":"@emollick","dom":"@emollick · Dec 7","n1":"♥ 2477","n2":"150,047 views","sig":100},{"title":"Personal field notes from AIE + NeurIPS Sydney 2026: 42% more submissions than 2025; big move from RL papers back to fundamentals (architectures, pretraining, interpretability); DeepSeek dominance; benchmarks moving public→private. 'What's next for agents' — bots and engines.","href":"https://x.com/swyx/status/2130021565748429019","kicker":"@swyx","dom":"@swyx · Dec 7","n1":"♥ 217","n2":"27,159 views","sig":9},{"title":"The Case for AI Systems Engineering. 'Software is solved' / 'Taste is the bottleneck' — cool but fundamentally unserious! AI Engineering needs a systems approach, the way ML Engineering built real credibility over time.","href":"https://x.com/swyx/status/2129719320594812968","kicker":"@swyx","dom":"@swyx · Dec 6","n1":"♥ 331","n2":"28,562 views","sig":13},{"title":"I haven't seen enough discussion on the introduction of inline experiences in answers from ChatGPT, Claude, and Gemini. Little graphical simulations to illustrate points was a long-time pedagogical dream, but now it is just normal.","href":"https://x.com/emollick/status/2129688734102913200","kicker":"@emollick","dom":"@emollick · Dec 6","n1":"♥ 974","n2":"59,564 views","sig":39},{"title":"The two curves I think about every time I see arguments about building narrow solutions around the cheapest AI model that can do the work today: intelligence lowers your error rate (compounds over long tasks), and models get ~13× cheaper/year. Don't extrapolate today's cost trade-off forward.","href":"https://x.com/emollick/status/2129636554201022496","kicker":"@emollick","dom":"@emollick · Dec 6","n1":"♥ 540","n2":"51,419 views","sig":22},{"title":"Frustrating thing about Google is they have a mix of models everywhere in their products, all in different harnesses, mostly unidentified. Means people don't get to see the frontier — they hit some bit of Gemini 3 Flash or old Gemini Live embedded somewhere.","href":"https://x.com/emollick/status/2129415167314370846","kicker":"@emollick","dom":"@emollick · Dec 5","n1":"♥ 929","n2":"84,173 views","sig":38},{"title":"Deep Dive on Grok Bot 1.0: what happens when everyone on the team gets a bot. Tell your bot to go talk to a coworker's bot in Slack, figure out the change, and come back with a PR. 11,000 PRs in a month, maybe \u003c20% were new features.","href":"https://x.com/swyx/status/2128724609763877013","kicker":"@swyx","dom":"@swyx · Dec 3","n1":"♥ 946","n2":"273,052 views","sig":38}],"jobs":[{"title":"Full Stack, FDE, ML Eng, ML Researcher, DevOps","href":"https://news.ycombinator.com/item?id=50743008","kicker":"Literal Labs","dom":"REMOTE(UK / EU)","n1":"REMOTE(UK / EU)","n2":"","sig":null},{"title":"https://artificialanalysis.ai","href":"https://news.ycombinator.com/item?id=50738834","kicker":"Artificial Analysis","dom":"Full Stack Engineer, ML Engineer, Member of Technical Staff","n1":"Full Stack Engineer, ML Engineer, Member of Technical Staff","n2":"","sig":null},{"title":"AI Product Engineer, M&A","href":"https://news.ycombinator.com/item?id=50800554","kicker":"Veridue","dom":"London (hybrid)","n1":"","n2":"","sig":null},{"title":"Head of AI","href":"https://news.ycombinator.com/item?id=50807923","kicker":"Stride","dom":"Manchester, UK","n1":"Manchester, UK","n2":"Full-time","sig":null},{"title":"Paid Market Research Tester","href":"https://news.ycombinator.com/item?id=50791313","kicker":"Straitly","dom":"REMOTE (US/Canada)","n1":"$30-40/hr","n2":"Freelance/Contract","sig":null},{"title":"Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres)","href":"https://news.ycombinator.com/item?id=50785111","kicker":"AI Sound Lab (4M music producers)","dom":"REMOTE","n1":"","n2":"Full-time (Contractor)","sig":null},{"title":"AI Engineer","href":"https://news.ycombinator.com/item?id=50717119","kicker":"Mastra YC'25","dom":"REMOTE (AMER or EMEA time zones)","n1":"Full-time Mastra is the open-source TypeScript framework for building AI agents (agents, workflows, memory, evals, tracing). From the team behind Gatsby, YC-backed, https://github.com/mastra-ai/mastra","n2":"Full-time Mastra is the open-source TypeScript framework for building AI agents (agents, workflows, memory, evals, tracing). From the team behind Gatsby, YC-backed, https://github.com/mastra-ai/mastra","sig":null},{"title":"AI Product Engineer","href":"https://news.ycombinator.com/item?id=50718897","kicker":"Distru (https://www.distru.com)","dom":"VP of Product (AI focus)","n1":"Full-Time Distru is transforming into an AI Native ERP with best in class headless integrations. We are currently the #1 ERP in the cannabis industry. $3.5B in annual GMV flows through our platform, and most of the top cannabis brands and distributors in the US run their entire operation on us to stay compliant. We're profitable, stable, and growing. No runway anxiety, and we're reinvesting deeply into our AI transformation. We are building our product into an AI first ERP with a headless suite, MCP, unified data layer, and agents built for commerce. AI is at an inflection point for enterprise use cases and the System of Record (SOR) has never been more valuable. We want to build the best all in one AI stack for commerce operations.","n2":"Full-Time Distru is transforming into an AI Native ERP with best in class headless integrations. We are currently the #1 ERP in the cannabis industry. $3.5B in annual GMV flows through our platform, and most of the top cannabis brands and distributors in the US run their entire operation on us to stay compliant. We're profitable, stable, and growing. No runway anxiety, and we're reinvesting deeply into our AI transformation. We are building our product into an AI first ERP with a headless suite, MCP, unified data layer, and agents built for commerce. AI is at an inflection point for enterprise use cases and the System of Record (SOR) has never been more valuable. We want to build the best all in one AI stack for commerce operations.","sig":null},{"title":"Multiple Roles","href":"https://news.ycombinator.com/item?id=50718533","kicker":"Hightouch","dom":"Remote (US or Canada)","n1":"$180,000 - $400,000 USD + equity Hightouch is building an AI platform for marketing and growth teams. It’s not just about the LLM hype though!","n2":"Full-time","sig":null},{"title":"Full-Time","href":"https://news.ycombinator.com/item?id=50720459","kicker":"PostHog","dom":"Technical CSMs, SRE, PM (Observability), AI Research Engineer, Technical Support Engineers, Motion Graphics Designer","n1":"","n2":"","sig":null},{"title":"Full Time","href":"https://news.ycombinator.com/item?id=50735147","kicker":"Bantor","dom":"Boston / New York (U.S. Work Authorization Required)","n1":"Boston / New York (U.S. Work Authorization Required)","n2":"","sig":null},{"title":"Founding Head of Growth Marketing","href":"https://news.ycombinator.com/item?id=50758564","kicker":"Eureka DevSecOps","dom":"Vancouver, BC or REMOTE (Canada)","n1":"","n2":"Contract → paid role as we fund","sig":null}]};</script>
+<script>
+(function(){
+  "use strict";
+  var B = window.BRIEF;
+  function esc(x){return String(x).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  function pts(n){return "▲ "+n;}
+  function dom(s){try{return new URL(s.url).hostname.replace(/^www\./,"");}catch(e){return (s.type&&s.type!=="story")?s.type:"news.ycombinator.com";}}
+  function href(s){return esc(s.url||s.hn_url);}
+
+  document.getElementById("dateline").textContent = B.date;
+
+  var st=[["scanned","Stories scanned",""],["cleared","Cleared the bar",""],["flagged","Flagged for you","hot"]];
+  document.getElementById("status").innerHTML = st.map(function(s){
+    return '<div><div class="n mono '+s[2]+'">'+B.stats[s[0]]+'</div><div class="l">'+s[1]+'</div></div>';}).join("");
+
+  var L=B.lead, lh="";
+  if(L.main){
+    lh+='<div class="lead-main"><div class="kicker">Lead &middot; '+esc(L.main.topicLabel)+'</div>'+
+      '<h2 class="lead-head"><a href="'+href(L.main)+'" target="_blank" rel="noopener">'+esc(L.main.title)+'</a></h2>'+
+      '<p class="dek"><span class="firstcap">'+esc(L.main.dek)+'</span></p>'+
+      '<div class="lead-meta mono"><span class="pts">'+pts(L.main.score)+'</span><span>💬 '+L.main.comments+'</span><span>'+esc(dom(L.main))+'</span></div></div>';
+  }
+  lh+='<div class="lead-side">'+(L.side||[]).map(function(s){
+    return '<div class="side-item"><div class="kicker">'+esc(s.topicLabel)+'</div>'+
+      '<h3 class="side-head"><a href="'+href(s)+'" target="_blank" rel="noopener">'+esc(s.title)+'</a></h3>'+
+      (s.dek?'<p class="side-dek">'+esc(s.dek)+'</p>':'')+
+      '<div class="side-meta mono">'+pts(s.score)+' &middot; 💬 '+s.comments+' &middot; '+esc(dom(s))+'</div></div>';}).join("")+'</div>';
+  document.getElementById("lead").innerHTML = lh;
+
+  function teaser(s){
+    return '<article class="teaser"><div class="kicker">'+esc(s.topicLabel)+'</div>'+
+      '<h4 class="tp"><a href="'+href(s)+'" target="_blank" rel="noopener">'+esc(s.title)+'</a></h4>'+
+      '<div class="tm mono"><span>'+pts(s.score)+'</span><span>💬 '+s.comments+'</span></div></article>';
+  }
+  function desk(){
+    var html="",rank=0;
+    B.topicsOrder.forEach(function(label){
+      var group=B.kept.filter(function(k){return k.topicLabel===label;});
+      if(!group.length) return;
+      html+='<div class="topic-group"><div class="topic-label">'+esc(label)+'</div>';
+      group.forEach(function(s){
+        rank++;
+        var w=Math.max(6,Math.round(s.score/B.maxPoints*100));
+        html+='<a class="story" href="'+href(s)+'" target="_blank" rel="noopener">'+
+          '<span class="rank">'+(rank<10?"0":"")+rank+'</span>'+
+          '<span><span class="st">'+esc(s.title)+'</span>'+
+          '<span class="sd mono"><span>'+esc(dom(s))+'</span><span class="sig"><i style="width:'+w+'%"></i></span></span></span>'+
+          '<span class="nums"><b class="pts">'+pts(s.score)+'</b><small>'+s.comments+' comments</small></span></a>';
+      });
+      html+='</div>';
+    });
+    return html;
+  }
+
+  function feedTeaser(it){
+    return '<article class="teaser"><div class="kicker">'+esc(it.kicker)+'</div>'+
+      '<h4 class="tp"><a href="'+esc(it.href)+'" target="_blank" rel="noopener">'+esc(it.title)+'</a></h4>'+
+      '<div class="tm mono"><span>'+esc(it.n1)+'</span><span>'+esc(it.n2)+'</span></div></article>';
+  }
+  function feedRow(it,rank){
+    var bar = (it.sig==null) ? "" : '<span class="sig"><i style="width:'+it.sig+'%"></i></span>';
+    return '<a class="story" href="'+esc(it.href)+'" target="_blank" rel="noopener">'+
+      '<span class="rank">'+(rank<10?"0":"")+rank+'</span>'+
+      '<span><span class="st">'+esc(it.title)+'</span>'+
+      '<span class="sd mono"><span>'+esc(it.dom)+'</span>'+bar+'</span></span>'+
+      '<span class="nums"><b class="pts">'+esc(it.n1)+'</b><small>'+esc(it.n2)+'</small></span></a>';
+  }
+
+  var SECTIONS=[
+    {title:"Hacker News",count:B.stats.cleared+" of "+B.stats.scanned+" kept",kind:"hn"},
+    {title:"The Newsletters",kind:"feed",items:B.substack,empty:"Your Substack feeds plug in here — pulled each morning, trimmed to what is worth your coffee."},
+    {title:"The Feed",kind:"feed",items:B.x,empty:"The handful of X accounts you keep tabs on, scraped via a dedicated Actor — without opening the app."},
+    {title:"The Job Wire",count:"Dec Who’s Hiring",kind:"feed",items:B.jobs,empty:"AI & product roles from HN’s monthly Who’s Hiring thread."}
+  ];
+  var host=document.getElementById("sections");
+  SECTIONS.forEach(function(sec){
+    var items=sec.items||[];
+    var hasDesk = sec.kind==="hn" || (sec.kind==="feed" && items.length);
+    var el=document.createElement("section");
+    el.className="section"+(hasDesk?"":" stub");
+    var count = sec.count || (sec.kind==="feed" ? (items.length+" posts") : "");
+    var cta = hasDesk ? '<span class="sec-cta">Read all <span class="arw">▸</span></span>' : '<span class="sec-cta">Not yet wired</span>';
+    var inner="";
+    if(sec.kind==="hn"){
+      inner='<div class="teasers">'+B.kept.slice(0,3).map(teaser).join("")+'</div>'+
+        '<div class="desk"><div class="desk-inner"><div class="desk-body">'+desk()+'</div></div></div>';
+    } else if(sec.kind==="feed" && items.length){
+      var rows=""; items.forEach(function(it,i){ rows+=feedRow(it,i+1); });
+      inner='<div class="teasers">'+items.slice(0,3).map(feedTeaser).join("")+'</div>'+
+        '<div class="desk"><div class="desk-inner"><div class="desk-body"><div class="topic-group">'+rows+'</div></div></div></div>';
+    } else {
+      inner='<div class="stub-body"><div class="stub-card"><span class="tag">Coming online</span><p>'+esc(sec.msg||sec.empty)+'</p></div></div>';
+    }
+    el.innerHTML='<button class="sec-head" aria-expanded="false"><span class="sec-title">'+esc(sec.title)+'</span>'+
+      '<span class="sec-count mono">'+esc(count)+'</span>'+cta+'</button>'+inner;
+    if(hasDesk){
+      var btn=el.querySelector(".sec-head"), ctaEl=el.querySelector(".sec-cta");
+      btn.addEventListener("click",function(){
+        var open=el.classList.toggle("open");
+        btn.setAttribute("aria-expanded",open?"true":"false");
+        ctaEl.childNodes[0].nodeValue=open?"Back to front page ":"Read all ";
+      });
+    }
+    host.appendChild(el);
+  });
+
+  var root=document.documentElement, tb=document.getElementById("themeBtn");
+  function isDark(){var t=root.getAttribute("data-theme");return t?t==="dark":window.matchMedia("(prefers-color-scheme:dark)").matches;}
+  function sync(){tb.textContent=isDark()?"Morning edition":"Night edition";}
+  tb.addEventListener("click",function(){root.setAttribute("data-theme",isDark()?"light":"dark");sync();});
+  sync();
+
+  if(!window.matchMedia("(prefers-reduced-motion:reduce)").matches){
+    var mr=document.getElementById("mastRule");
+    mr.style.transform="scaleX(0)";mr.style.transition="transform .9s cubic-bezier(.2,.7,.2,1)";
+    requestAnimationFrame(function(){requestAnimationFrame(function(){mr.style.transform="scaleX(1)";});});
+  }
+})();
+</script>

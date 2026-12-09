@@ -1,0 +1,116 @@
+{
+  "source": "gentle_cloud/hacker-news-scraper (story_comments)",
+  "thread": "Ask HN: Who is hiring? (December 2026)",
+  "thread_url": "https://news.ycombinator.com/item?id=50716606",
+  "fetched_at": "2026-12-09T04:32:47Z",
+  "items": [
+    {
+      "company": "Literal Labs",
+      "role": "Full Stack, FDE, ML Eng, ML Researcher, DevOps",
+      "location": "REMOTE(UK / EU)",
+      "type": "",
+      "salary": "REMOTE(UK / EU)",
+      "url": "https://news.ycombinator.com/item?id=50743008",
+      "relevant": true
+    },
+    {
+      "company": "Artificial Analysis",
+      "role": "https://artificialanalysis.ai",
+      "location": "Full Stack Engineer, ML Engineer, Member of Technical Staff",
+      "type": "",
+      "salary": "Full Stack Engineer, ML Engineer, Member of Technical Staff",
+      "url": "https://news.ycombinator.com/item?id=50738834",
+      "relevant": true
+    },
+    {
+      "company": "Veridue",
+      "role": "AI Product Engineer, M&A",
+      "location": "London (hybrid)",
+      "type": "",
+      "salary": "",
+      "url": "https://news.ycombinator.com/item?id=50800554",
+      "relevant": true
+    },
+    {
+      "company": "Stride",
+      "role": "Head of AI",
+      "location": "Manchester, UK",
+      "type": "Full-time",
+      "salary": "Manchester, UK",
+      "url": "https://news.ycombinator.com/item?id=50807923",
+      "relevant": true
+    },
+    {
+      "company": "Straitly",
+      "role": "Paid Market Research Tester",
+      "location": "REMOTE (US/Canada)",
+      "type": "Freelance/Contract",
+      "salary": "$30-40/hr",
+      "url": "https://news.ycombinator.com/item?id=50791313",
+      "relevant": true
+    },
+    {
+      "company": "AI Sound Lab (4M music producers)",
+      "role": "Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres)",
+      "location": "REMOTE",
+      "type": "Full-time (Contractor)",
+      "salary": "",
+      "url": "https://news.ycombinator.com/item?id=50785111",
+      "relevant": true
+    },
+    {
+      "company": "Mastra YC'25",
+      "role": "AI Engineer",
+      "location": "REMOTE (AMER or EMEA time zones)",
+      "type": "Full-time Mastra is the open-source TypeScript framework for building AI agents (agents, workflows, memory, evals, tracing). From the team behind Gatsby, YC-backed, https://github.com/mastra-ai/mastra",
+      "salary": "Full-time Mastra is the open-source TypeScript framework for building AI agents (agents, workflows, memory, evals, tracing). From the team behind Gatsby, YC-backed, https://github.com/mastra-ai/mastra",
+      "url": "https://news.ycombinator.com/item?id=50717119",
+      "relevant": true
+    },
+    {
+      "company": "Distru (https://www.distru.com)",
+      "role": "AI Product Engineer",
+      "location": "VP of Product (AI focus)",
+      "type": "Full-Time Distru is transforming into an AI Native ERP with best in class headless integrations. We are currently the #1 ERP in the cannabis industry. $3.5B in annual GMV flows through our platform, and most of the top cannabis brands and distributors in the US run their entire operation on us to stay compliant. We're profitable, stable, and growing. No runway anxiety, and we're reinvesting deeply into our AI transformation. We are building our product into an AI first ERP with a headless suite, MCP, unified data layer, and agents built for commerce. AI is at an inflection point for enterprise use cases and the System of Record (SOR) has never been more valuable. We want to build the best all in one AI stack for commerce operations.",
+      "salary": "Full-Time Distru is transforming into an AI Native ERP with best in class headless integrations. We are currently the #1 ERP in the cannabis industry. $3.5B in annual GMV flows through our platform, and most of the top cannabis brands and distributors in the US run their entire operation on us to stay compliant. We're profitable, stable, and growing. No runway anxiety, and we're reinvesting deeply into our AI transformation. We are building our product into an AI first ERP with a headless suite, MCP, unified data layer, and agents built for commerce. AI is at an inflection point for enterprise use cases and the System of Record (SOR) has never been more valuable. We want to build the best all in one AI stack for commerce operations.",
+      "url": "https://news.ycombinator.com/item?id=50718897",
+      "relevant": true
+    },
+    {
+      "company": "Hightouch",
+      "role": "Multiple Roles",
+      "location": "Remote (US or Canada)",
+      "type": "Full-time",
+      "salary": "$180,000 - $400,000 USD + equity Hightouch is building an AI platform for marketing and growth teams. It’s not just about the LLM hype though!",
+      "url": "https://news.ycombinator.com/item?id=50718533",
+      "relevant": true
+    },
+    {
+      "company": "PostHog",
+      "role": "Full-Time",
+      "location": "Technical CSMs, SRE, PM (Observability), AI Research Engineer, Technical Support Engineers, Motion Graphics Designer",
+      "type": "",
+      "salary": "",
+      "url": "https://news.ycombinator.com/item?id=50720459",
+      "relevant": true
+    },
+    {
+      "company": "Bantor",
+      "role": "Full Time",
+      "location": "Boston / New York (U.S. Work Authorization Required)",
+      "type": "",
+      "salary": "Boston / New York (U.S. Work Authorization Required)",
+      "url": "https://news.ycombinator.com/item?id=50735147",
+      "relevant": true
+    },
+    {
+      "company": "Eureka DevSecOps",
+      "role": "Founding Head of Growth Marketing",
+      "location": "Vancouver, BC or REMOTE (Canada)",
+      "type": "Contract → paid role as we fund",
+      "salary": "",
+      "url": "https://news.ycombinator.com/item?id=50758564",
+      "relevant": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# secrets — never commit
+brief/.env
+
+# generated logs
+brief/out/run.log
+
+# os
+.DS_Store
+
+# local tooling config (not part of the project)
+.claude/
+.mcp.json

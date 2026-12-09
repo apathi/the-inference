@@ -1,0 +1,55 @@
+name: Morning Brief
+
+on:
+  schedule:
+    # 7:00 AM Pacific. Cron is UTC and does NOT adjust for DST:
+    #   15:00 UTC = 7am PST (winter) · = 8am PDT (summer). Flip to "0 14 * * *" for 7am during PDT.
+    - cron: "0 15 * * *"
+  workflow_dispatch: {}   # lets you run it on demand from the Actions tab
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Fetch sources (Apify)
+        run: node brief/fetch.mjs
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+
+      - name: Write editorial deks (Claude)
+        run: node brief/deks.mjs
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+
+      - name: Generate the brief
+        run: node brief/generate.mjs
+
+      - name: Assemble site
+        run: |
+          mkdir -p _site
+          cp brief/out/brief.html _site/index.html
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
