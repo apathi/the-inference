@@ -74,6 +74,7 @@ export const SOURCES = {
                 "steipete",         // dev tooling
               ] },
   jobs:     { max: 12 },  // from HN's monthly "Who is hiring?" thread (via the hn actor)
+  producthunt: { actor: "maximedupre~product-hunt-scraper", target: "daily", sortBy: "ranking", max: 6 },
 };
 
 export const SCORING = {

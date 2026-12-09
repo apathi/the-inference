@@ -108,9 +108,21 @@ async function fetchX(){
   return kept.length;
 }
 
+// ── 5. Product Hunt — top launches today ────────────────────────────────────
+async function fetchPH(){
+  const items = await runActor(SOURCES.producthunt.actor, {
+    target: SOURCES.producthunt.target, sortBy: SOURCES.producthunt.sortBy,
+    maxNbItemsToScrape: SOURCES.producthunt.max, shouldIncludePromotedListings: false });
+  write("producthunt.json", { source: SOURCES.producthunt.actor, fetched_at: nowISO(),
+    items: items.map(p => ({ name: p.name, tagline: p.tagline || "", url: p.url,
+      upvotes: p.launchUpvoteCount ?? p.upvotesCount ?? 0, comments: p.commentsCount ?? 0,
+      rank: p.dayRank ?? null, description: p.description || "" })) });
+  return items.length;
+}
+
 // ── run all ─────────────────────────────────────────────────────────────────
 console.log("Fetching sources via Apify…");
-for (const [label, fn] of [["Hacker News", fetchHN], ["Job Wire", fetchJobs], ["Substack", fetchSubstack], ["X", fetchX]]){
+for (const [label, fn] of [["Hacker News", fetchHN], ["Job Wire", fetchJobs], ["Substack", fetchSubstack], ["X", fetchX], ["Product Hunt", fetchPH]]){
   try { const n = await fn(); console.log(`  ✓ ${label.padEnd(12)} ${n} items`); }
   catch (e) { console.error(`  ✗ ${label.padEnd(12)} ${e.message}`); }
 }

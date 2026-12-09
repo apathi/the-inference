@@ -206,6 +206,7 @@ const CLIENT = `
 
   var SECTIONS=[
     {title:"Hacker News",count:B.stats.cleared+" of "+B.stats.scanned+" kept",kind:"hn"},
+    {title:"Product Hunt",kind:"feed",items:B.producthunt,empty:"Today's top launches on Product Hunt — ranked by upvotes."},
     {title:"The Newsletters",kind:"feed",items:B.substack,empty:"Your Substack feeds plug in here — pulled each morning, trimmed to what is worth your coffee."},
     {title:"The Feed",kind:"feed",items:B.x,empty:"The handful of X accounts you keep tabs on, scraped via a dedicated Actor — without opening the app."},
     {title:"The Job Wire",count:"Dec Who’s Hiring",kind:"feed",items:B.jobs,empty:"AI & product roles from HN’s monthly Who’s Hiring thread."}
@@ -293,6 +294,14 @@ const jobs = jobsRaw.map(j => ({
   sig: null,   // no signal bar for jobs
 }));
 
+const phRaw = loadItems("data/producthunt.json");
+const maxUp = Math.max(1, ...phRaw.map(p => p.upvotes || 0));
+const producthunt = phRaw.map(p => ({
+  title: p.name, href: p.url, kicker: p.rank ? `#${p.rank} today` : "Product Hunt",
+  dom: p.tagline || "", n1: "▲ " + (p.upvotes || 0), n2: (p.comments || 0) + " comments",
+  sig: Math.max(6, Math.round((p.upvotes || 0) / maxUp * 100)),
+}));
+
 // Claude-written deks, keyed by story url (falls back to a template)
 let deks = {};
 try { deks = JSON.parse(readFileSync(join(HERE, "data/deks.json"), "utf8")); } catch {}
@@ -363,7 +372,7 @@ const BRIEF = {
     side: flagged.slice(1, 3).map(s => ({ ...s, dek: dek(s) })),
   },
   kept, topicsOrder, maxPoints,
-  substack, x: xfeed, jobs,
+  substack, x: xfeed, jobs, producthunt,
 };
 
 // ── render ────────────────────────────────────────────────────────────────
