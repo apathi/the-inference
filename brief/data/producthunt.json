@@ -1,0 +1,10 @@
+{
+  "source": "maximedupre~product-hunt-scraper",
+  "fetched_at": "2026-12-09T21:25:00Z",
+  "items": [
+    {"name":"Solid","tagline":"Autonomymaxxing your business.","url":"https://www.producthunt.com/products/solid-3/launches/solid-10","upvotes":257,"comments":28,"rank":1,"description":"AI agents that build apps, automate workflows, set up their own machines, and own complex long-running work end-to-end."},
+    {"name":"Lenz","tagline":"The second pair of eyes for your ChatGPT & Claude work","url":"https://www.producthunt.com/products/lenz-2/launches/lenz-3","upvotes":255,"comments":62,"rank":2,"description":"Verifies factual statements against primary sources and checks that cited references exist and support the text."},
+    {"name":"Switch AI","tagline":"Your AI agents are now teammates in Slack or Teams","url":"https://www.producthunt.com/products/switch-11/launches/switch-ai","upvotes":250,"comments":27,"rank":3,"description":"Puts AI agents from any vendor to work with your team, with security guardrails and ROI tracking across Claude, OpenAI, LangChain, and more."},
+    {"name":"viktor.com","tagline":"Delegate outcomes, not tasks","url":"https://www.producthunt.com/products/viktor/launches/viktor-jobs","upvotes":173,"comments":33,"rank":4,"description":"One shared AI employee for your whole company — learns from Slack/Teams and 9,800+ apps, owns outcomes end-to-end."}
+  ]
+}
