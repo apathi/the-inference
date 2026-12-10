@@ -1,55 +1,73 @@
-# The Inference — your morning brief
+# The Inference
 
-A newspaper-style daily brief for an AI product manager. Pulls live data via Apify,
-scores Hacker News against 12 topic clusters, and renders a vertical-scroll broadsheet
-with drill-in panes for HN, Substack, X, and the HN "Who's Hiring" job wire.
+A self-updating morning brief for an AI product manager. Every morning it pulls live data, scores it, and publishes a newspaper-style page.
+
+**Live:** https://apathi.github.io/the-inference/
+**Control (Notion):** The Inference — Control · **Code:** github.com/apathi/the-inference
+
+## How it works
+
+```
+sources ──▶ fetch ──▶ Claude (score + write deks) ──▶ render ──▶ GitHub Pages
+            + Notion (lists, inbox, bookmarks, to-dos)
+```
+
+GitHub Actions runs it daily at 7am PT (and on demand). Only one source costs money (X, via Apify); the rest use free official feeds.
+
+## Sources
+
+| Source | Via | Cost |
+|---|---|---|
+| Hacker News + Job Wire | Algolia API *(migrating from Apify)* | free |
+| Substack | RSS *(migrating)* | free |
+| Product Hunt | RSS *(migrating)* | free |
+| YouTube | per-channel RSS | free |
+| X / Twitter | Apify | credits |
 
 ## Layout
 
 ```
 brief/
-├── config.mjs        # the 12 HN topics (keywords, priority, caps), scoring, + SOURCES
-├── fetch.mjs         # pulls all 4 sources from Apify (REST API) → data/*.json
-├── generate.mjs      # classify → score → filter → render → out/brief.html
-├── data/*.json       # one file per source (hn, substack, x, jobs) + deks.json
-├── out/brief.html    # the finished brief
-├── run.sh            # fetch → generate → open (what the schedule runs)
-└── schedule/com.ariharas.theinference.plist   # launchd agent (daily 7am)
+├── config.mjs          # topics, scoring, sources — the tuning surface
+├── fetch.mjs           # pull sources → data/*.json
+├── deks.mjs            # Claude writes editorial deks (claude-sonnet-5)
+├── generate.mjs        # classify → score → filter → render → out/brief.html
+├── notion_setup.mjs    # one-time: create the Notion data layer
+├── notion_seed.mjs     # one-time: seed X handles + Setup doc
+├── notion_status.mjs   # re-run to refresh the Notion Setup & Status page
+├── notion.config.json  # Notion DB IDs (not secret)
+└── data/*.json         # one file per source
+.github/workflows/brief.yml   # daily build + deploy
 ```
 
-## One-time setup
+## Setup (GitHub → Settings → Secrets → Actions)
 
-1. **Create an Apify API token:** https://console.apify.com/settings/integrations
-2. **Save it locally** (never committed):
-   ```sh
-   cp brief/.env.example brief/.env
-   # then edit brief/.env and paste: APIFY_TOKEN=apify_api_xxx
-   ```
-3. **Test it:**
-   ```sh
-   node brief/fetch.mjs && node brief/generate.mjs && open brief/out/brief.html
-   ```
+| Secret | For | Required |
+|---|---|---|
+| `APIFY_TOKEN` | X (and on-demand Instagram) | yes |
+| `ANTHROPIC_API_KEY` | Claude deks | optional (falls back to templates) |
+| `NOTION_API_KEY` | data layer read/write | yes |
+| `GOOGLE_CLIENT_ID` / `_SECRET` / `_REFRESH_TOKEN` | YouTube auto-subscriptions | optional |
 
-## Schedule it (daily 7am, local)
+## Data layer (Notion)
 
-```sh
-cp brief/schedule/com.ariharas.theinference.plist ~/Library/LaunchAgents/
-launchctl load ~/Library/LaunchAgents/com.ariharas.theinference.plist
-```
+One isolated page, **The Inference — Control**, with five databases:
 
-Runs `run.sh` every morning at 7am (and when the Mac wakes if it was asleep).
-Logs go to `brief/out/run.log`. To stop: `launchctl unload ~/Library/LaunchAgents/com.ariharas.theinference.plist`.
+- **Inbox** — things you send in (Reels, articles, uploads) to surface/process
+- **Bookmarks** — saved reads
+- **To-dos** — tasks
+- **YouTube Channels** / **X Accounts** — the follow lists (toggle `Active` to curate)
+
+Edit lists in Notion's apps; the brief reads them each morning. No code change to add/remove a source.
 
 ## Tuning
 
-Everything lives in `config.mjs`:
-- **Topics** — keywords, `priority` (how much you care), `cap` (max per topic).
-- **SOURCES** — which Substacks, which X handles, HN depth.
-- **SCORING** — weights, threshold, caps.
+Everything lives in `config.mjs`: topic keywords + priorities + caps, scoring weights, and the source lists. Change a value, push — the next build uses it.
 
-Run `node brief/generate.mjs` after any change.
+## Run locally
 
-## Editorial deks
-
-`data/deks.json` holds Claude-written "why it matters" blurbs keyed by story URL.
-Stories without a matching dek fall back to a generated template line.
+```sh
+cp .env.example .env     # add APIFY_TOKEN, ANTHROPIC_API_KEY, NOTION_API_KEY
+node brief/fetch.mjs && node brief/deks.mjs && node brief/generate.mjs
+open brief/out/brief.html
+```
