@@ -7,6 +7,6 @@ NODE="/opt/homebrew/bin/node"
 cd "$BRIEF_ROOT"
 echo "=== $(date) ==="
 "$NODE" brief/fetch.mjs
-"$NODE" brief/deks.mjs
+"$NODE" brief/classify.mjs
 "$NODE" brief/generate.mjs
 /usr/bin/open "brief/out/brief.html"

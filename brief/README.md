@@ -30,8 +30,8 @@ GitHub Actions runs it daily at 7am PT (and on demand). Only one source costs mo
 brief/
 ├── config.mjs          # topics, scoring, sources — the tuning surface
 ├── fetch.mjs           # pull sources → data/*.json
-├── deks.mjs            # Claude writes editorial deks (claude-sonnet-5)
-├── generate.mjs        # classify → score → filter → render → out/brief.html
+├── classify.mjs        # Claude classifies + scores relevance + writes deks (keyword fallback in generate.mjs)
+├── generate.mjs        # filter → render → out/brief.html
 ├── notion_setup.mjs    # one-time: create the Notion data layer
 ├── notion_seed.mjs     # one-time: seed X handles + Setup doc
 ├── notion_status.mjs   # re-run to refresh the Notion Setup & Status page
@@ -68,6 +68,6 @@ Everything lives in `config.mjs`: topic keywords + priorities + caps, scoring we
 
 ```sh
 cp .env.example .env     # add APIFY_TOKEN, ANTHROPIC_API_KEY, NOTION_API_KEY
-node brief/fetch.mjs && node brief/deks.mjs && node brief/generate.mjs
+node brief/fetch.mjs && node brief/classify.mjs && node brief/generate.mjs
 open brief/out/brief.html
 ```

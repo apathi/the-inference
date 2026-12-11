@@ -84,7 +84,8 @@ export const SCORING = {
   commentsCap:  500,
   recencyHours: 72,    // linear decay to zero over this window
   // gates
-  threshold:    0.12,  // a story must clear this (after priority) to run
+  threshold:    0.12,  // keyword fallback: a story must clear this (after priority) to run
+  minRelevance: 5,     // LLM classifier: keep stories rated >= this (0-10)
   maxTotal:     14,    // hard cap on stories in the brief
   flagTop:      3,     // how many to "flag for you" up top
 };

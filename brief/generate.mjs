@@ -302,7 +302,10 @@ const producthunt = phRaw.map(p => ({
   sig: Math.max(6, Math.round((p.upvotes || 0) / maxUp * 100)),
 }));
 
-// Claude-written deks, keyed by story url (falls back to a template)
+// LLM classification/relevance/dek, keyed by hn_url (from classify.mjs)
+let llm = {};
+try { llm = JSON.parse(readFileSync(join(HERE, "data/classify.json"), "utf8")); } catch {}
+// optional hand-written dek overrides, keyed by story url
 let deks = {};
 try { deks = JSON.parse(readFileSync(join(HERE, "data/deks.json"), "utf8")); } catch {}
 
@@ -338,11 +341,25 @@ function score(item, topic){
   return base * topic.priority;
 }
 
-// ── pipeline ──────────────────────────────────────────────────────────────
+// ── pipeline: prefer the LLM classifier; fall back to keywords if absent ─────
+const topicById = Object.fromEntries(TOPICS.map(t => [t.id, t]));
+let usedLLM = 0;
 let scored = items.map(it => {
+  const ai = llm[it.hn_url];
+  if (ai && ai.topic && ai.topic !== "other" && topicById[ai.topic]){
+    const rel = Number(ai.relevance) || 0;
+    if (rel < SCORING.minRelevance) return null;
+    usedLLM++;
+    const t = topicById[ai.topic];
+    return { ...it, topic: t.id, topicLabel: t.label, score_: rel / 10, dek_: (ai.dek || "").trim() };
+  }
+  // fallback: keyword classify + score
   const topic = classify(it);
-  return topic ? { ...it, topic: topic.id, topicLabel: topic.label, score_: score(it, topic) } : null;
-}).filter(Boolean).filter(s => s.score_ >= SCORING.threshold);
+  if (!topic) return null;
+  const s = score(it, topic);
+  if (s < SCORING.threshold) return null;
+  return { ...it, topic: topic.id, topicLabel: topic.label, score_: s, dek_: "" };
+}).filter(Boolean);
 
 // per-topic cap
 const byTopic = {};
@@ -362,9 +379,9 @@ const maxPoints = Math.max(...kept.map(k => k.score), 1);
 // topic display order limited to topics actually present, in config order
 const topicsOrder = TOPICS.filter(t => kept.some(k => k.topic === t.id)).map(t => t.label);
 
-// ── deks (templated "why it matters"; swap for Claude-written later) ────────
+// ── deks: LLM-written (from classify.json) → manual override → template ──────
 function dek(s){
-  return deks[s.url] || deks[s.hn_url] ||
+  return s.dek_ || deks[s.url] || deks[s.hn_url] ||
     `Topped the desk at ${s.score} points and ${s.comments} comments — the day's loudest signal in ${s.topicLabel.split(" & ")[0].toLowerCase()}.`;
 }
 
@@ -385,6 +402,7 @@ mkdirSync(join(HERE, "out"), { recursive: true });
 writeFileSync(join(HERE, "out/brief.html"), html, "utf8");
 
 console.log(`✓ ${BRIEF.date}`);
+console.log(`  engine: ${usedLLM ? `LLM classifier (${usedLLM} stories)` : "keyword fallback"}`);
 console.log(`  scanned ${BRIEF.stats.scanned} · kept ${BRIEF.stats.cleared} · flagged ${BRIEF.stats.flagged}`);
 console.log(`  desk: ${topicsOrder.length} topics`);
 for (const t of TOPICS){
