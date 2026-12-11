@@ -37,12 +37,13 @@ if (!KEY){
 // ── score (mirrors generate.mjs / config.mjs) ───────────────────────────────
 const { items } = JSON.parse(readFileSync(join(HERE, "data/hn.json"), "utf8"));
 const domainOf = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
+const kwHit = (hay, k) => new RegExp("(?<![a-z0-9])" + k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).test(hay);
 const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
 function classify(it){
   const hay = (it.title + " " + domainOf(it.url)).toLowerCase();
   let best = null, hits = 0;
   for (const t of TOPICS){
-    let n = 0; for (const k of t.keywords) if (hay.includes(k)) n++;
+    let n = 0; for (const k of t.keywords) if (kwHit(hay, k)) n++;
     if (n > hits || (n === hits && n > 0 && best && t.priority > best.priority)) { best = t; hits = n; }
   }
   return hits > 0 ? best : null;

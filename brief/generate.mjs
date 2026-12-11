@@ -309,12 +309,16 @@ try { deks = JSON.parse(readFileSync(join(HERE, "data/deks.json"), "utf8")); } c
 // ── classify ──────────────────────────────────────────────────────────────
 function domainOf(u){ try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } }
 
+// keyword hit on a word boundary (start of word) — prevents "ide" matching "oaklandside",
+// while still allowing stems/plurals ("agent" → "agents", "coding agent" → "coding agents").
+const kwHit = (hay, k) => new RegExp("(?<![a-z0-9])" + k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).test(hay);
+
 function classify(item){
   const hay = (item.title + " " + domainOf(item.url)).toLowerCase();
   let best = null, bestHits = 0;
   for (const t of TOPICS){
     let hits = 0;
-    for (const k of t.keywords) if (hay.includes(k)) hits++;
+    for (const k of t.keywords) if (kwHit(hay, k)) hits++;
     if (hits > bestHits || (hits === bestHits && hits > 0 && best && t.priority > best.priority)){
       best = t; bestHits = hits;
     }
