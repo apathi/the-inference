@@ -35,7 +35,8 @@ if (setup){
 const children = [
   bul(`Last updated: ${today}  ·  Live brief: https://apathi.github.io/the-inference/`),
   h2("Status"),
-  td("Live brief — HN (scored + Claude deks), Product Hunt, Substack, Job Wire, X", true),
+  td("Live brief — HN, Product Hunt, Substack, Job Wire, X", true),
+  td("LLM classifier — Claude judges topic + relevance + writes deks (keyword fallback if no key)", true),
   td("Notion data layer — Inbox · Bookmarks · To-dos · YouTube Channels · X Accounts", true),
   td("Free-API migration (HN→Algolia, Substack→RSS, Product Hunt→RSS) — removes Apify for 3/5 sources", false),
   td("Read X / YouTube lists from these Notion DBs (Active toggle drives the brief)", false),
