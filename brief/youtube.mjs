@@ -83,26 +83,38 @@ try {
       if (!r.ok) throw new Error(`${path} ${r.status}`); return r.json();
     };
     const tt = p => p?.title?.[0]?.plain_text || "";
-    // find channels missing a Category
+    // By default only channels missing a Category; YT_RECAT=all re-does every row (repair).
+    const recatAll = process.env.YT_RECAT === "all";
     const todo = []; let cur = "";
     do {
       const q = await napi("POST", `databases/${cfg.youtube}/query`, cur ? { page_size: 100, start_cursor: cur } : { page_size: 100 });
-      for (const p of q.results) if (!p.properties.Category?.select) todo.push({ id: p.id, name: tt(p.properties.Name) });
+      for (const p of q.results) if (recatAll || !p.properties.Category?.select) todo.push({ id: p.id, name: tt(p.properties.Name) });
       cur = q.has_more ? q.next_cursor : "";
     } while (cur);
+
+    const schema = { type: "object", properties: { items: { type: "array", items: {
+      type: "object", properties: { name: { type: "string" }, category: { type: "string", enum: ["AI", "Tech", "CS", "Other"] } },
+      required: ["name", "category"], additionalProperties: false } } }, required: ["items"], additionalProperties: false };
+
+    // Batch so the JSON response never gets truncated at max_tokens.
+    const BATCH = 40;
+    const cat = {};
+    for (let i = 0; i < todo.length; i += BATCH){
+      const chunk = todo.slice(i, i + BATCH);
+      const prompt = `Classify each YouTube channel into ONE category for an AI product manager's interests: "AI" (AI/ML), "Tech" (software, hardware, tech industry, startups), "CS" (computer science, programming), or "Other" (anything else — sports, chess, music, cooking, vlogs, entertainment, news).\n\nChannels:\n${chunk.map((c, j) => `${j + 1}. ${c.name}`).join("\n")}\n\nReturn one entry per channel, keyed by its exact name.`;
+      const out = await claude(prompt, schema, 4000);
+      for (const r of (out?.items || [])) if (r?.name && r?.category) cat[r.name] = r.category;
+    }
+
     if (todo.length){
-      const prompt = `Classify each YouTube channel into ONE category for an AI product manager's interests: "AI" (AI/ML), "Tech" (software, hardware, tech industry, startups), "CS" (computer science, programming), or "Other" (anything else — sports, chess, music, cooking, vlogs, entertainment, news).\n\nChannels:\n${todo.map((c, i) => `${i + 1}. ${c.name}`).join("\n")}\n\nReturn one entry per channel, keyed by its exact name.`;
-      const schema = { type: "object", properties: { items: { type: "array", items: {
-        type: "object", properties: { name: { type: "string" }, category: { type: "string", enum: ["AI", "Tech", "CS", "Other"] } },
-        required: ["name", "category"], additionalProperties: false } } }, required: ["items"], additionalProperties: false };
-      const out = await claude(prompt, schema, 2000);
-      const cat = Object.fromEntries((out?.items || []).map(r => [r.name, r.category]));
-      let n = 0;
+      // Only patch channels we actually got a category for — never default-mute on a failed call.
+      let n = 0, skipped = 0;
       for (const c of todo){
-        const category = cat[c.name] || "Other";
+        const category = cat[c.name];
+        if (!category){ skipped++; continue; }
         try { await napi("PATCH", `pages/${c.id}`, { properties: { Category: { select: { name: category } }, Active: { checkbox: category !== "Other" } } }); n++; } catch {}
       }
-      console.log(`✓ Categorized ${n} channels in Notion (muted non-tech)`);
+      console.log(`✓ Categorized ${n}/${todo.length} channels in Notion (muted non-tech)${skipped ? ` · ${skipped} skipped (no category returned)` : ""}`);
     }
   }
 } catch (e){ console.error(`    (channel categorize skipped — ${e.message.slice(0, 50)})`); }
