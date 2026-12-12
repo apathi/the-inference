@@ -182,23 +182,26 @@ async function ytSubscriptions(token){
 }
 async function ytActiveChannels(subs){
   // Upsert new subs into the Notion "YouTube Channels" DB; return only Active ones.
+  // If Notion isn't reachable/shared, fall back to all subscriptions.
   if (!(NOTION_KEY && notionCfg.youtube)) return subs;
-  const existing = {}; let cur = "";
-  do {
-    const q = await notion(`databases/${notionCfg.youtube}/query`, cur ? { page_size: 100, start_cursor: cur } : { page_size: 100 });
-    for (const p of q.results){ const cid = rt(p.properties["Channel ID"]); if (cid) existing[cid] = p.properties.Active?.checkbox !== false; }
-    cur = q.has_more ? q.next_cursor : "";
-  } while (cur);
-  for (const s of subs){
-    if (!(s.channelId in existing)){
-      try { await notion("pages", { parent: { database_id: notionCfg.youtube },
-        properties: { Name: { title: [{ text: { content: s.title || s.channelId } }] },
-          "Channel ID": { rich_text: [{ text: { content: s.channelId } }] }, Active: { checkbox: true } } });
-        existing[s.channelId] = true;
-      } catch {}
+  try {
+    const existing = {}; let cur = "";
+    do {
+      const q = await notion(`databases/${notionCfg.youtube}/query`, cur ? { page_size: 100, start_cursor: cur } : { page_size: 100 });
+      for (const p of q.results){ const cid = rt(p.properties["Channel ID"]); if (cid) existing[cid] = p.properties.Active?.checkbox !== false; }
+      cur = q.has_more ? q.next_cursor : "";
+    } while (cur);
+    for (const s of subs){
+      if (!(s.channelId in existing)){
+        try { await notion("pages", { parent: { database_id: notionCfg.youtube },
+          properties: { Name: { title: [{ text: { content: s.title || s.channelId } }] },
+            "Channel ID": { rich_text: [{ text: { content: s.channelId } }] }, Active: { checkbox: true } } });
+          existing[s.channelId] = true;
+        } catch {}
+      }
     }
-  }
-  return subs.filter(s => existing[s.channelId] !== false);
+    return subs.filter(s => existing[s.channelId] !== false);
+  } catch (e){ console.error(`    (Notion YouTube sync skipped — ${e.message.slice(0, 50)})`); return subs; }
 }
 function ytVideos(xml, channel){
   const out = [];
