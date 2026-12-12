@@ -60,7 +60,7 @@ export const SOURCES = {
                 "https://www.oneusefulthing.org",    // One Useful Thing — Ethan Mollick
                 "https://www.interconnects.ai",      // Interconnects — Nathan Lambert
               ] },
-  x:        { actor: "scraper_one~x-profile-posts-scraper", perHandle: 5, keep: 10, recentDays: 12,
+  x:        { actor: "altimis~scweet", perHandle: 5, keep: 10, recentDays: 12,
               handles: [
                 "karpathy",         // LLMs / frontier
                 "emollick",         // AI adoption & science

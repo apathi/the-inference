@@ -137,14 +137,19 @@ async function xHandles(){
 }
 async function fetchX(){
   const handles = await xHandles();
-  const items = await runActor(SOURCES.x.actor, { profileUrls: handles.map(h => `https://x.com/${h}`), resultsLimit: SOURCES.x.perHandle, skipReposts: true, skipPinnedPosts: false });
+  const items = await runActor(SOURCES.x.actor, {
+    scrape: "tweets", urls: handles,
+    max_items: Math.max(100, handles.length * SOURCES.x.perHandle),
+  });
   const cutoff = Date.now() - SOURCES.x.recentDays * 86400000;
   const kept = items
-    .filter(t => t.postText && t.postUrl && !/\/undefined$/.test(t.postUrl) && t.timestamp >= cutoff)
-    .sort((a, b) => b.timestamp - a.timestamp).slice(0, SOURCES.x.keep)
-    .map(t => ({ text: truncate(clean(t.postText), 300), url: t.postUrl, timestamp: t.timestamp,
-      favouriteCount: t.favouriteCount || 0, repostCount: t.repostCount || 0, viewCount: t.viewCount || 0,
-      handle: t["author.screenName"] || t.author?.screenName || "" }));
+    .filter(t => t.text && t.tweet_url && t.is_reply !== true)
+    .map(t => ({ ...t, _ts: Date.parse(t.created_at) || 0 }))
+    .filter(t => !t._ts || t._ts >= cutoff)
+    .sort((a, b) => b._ts - a._ts).slice(0, SOURCES.x.keep)
+    .map(t => ({ text: truncate(clean(t.text), 300), url: t.tweet_url, timestamp: t._ts || Date.now(),
+      favouriteCount: Number(t.favorite_count) || 0, repostCount: Number(t.retweet_count) || 0,
+      viewCount: Number(t.view_count) || 0, handle: (t.handle || "").replace(/^@/, "") }));
   write("x.json", { source: SOURCES.x.actor, handles, fetched_at: nowISO(), items: kept });
   return kept.length;
 }
