@@ -4,9 +4,6 @@ brief/.env
 # generated logs
 brief/out/run.log
 
-# regenerated each run by classify.mjs — never commit (would go stale)
-brief/data/classify.json
-
 # os
 .DS_Store
 

@@ -8,7 +8,7 @@ on:
   workflow_dispatch: {}   # run on demand from the Actions tab
 
 permissions:
-  contents: read
+  contents: write   # push data/ back (the editor's seen-ledger lives in the repo)
   pages: write
   id-token: write
 
@@ -35,19 +35,28 @@ jobs:
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
           GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
 
-      - name: Classify + write deks (Claude)
-        run: node brief/classify.mjs
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-
-      - name: Rank + gist YouTube (Claude)
-        run: node brief/youtube.mjs
+      - name: Categorize new channels (Claude → Notion)
+        run: node brief/channels.mjs
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           NOTION_API_KEY: ${{ secrets.NOTION_API_KEY }}
 
+      - name: The editor — judge, dedupe, gist (Claude)
+        run: node brief/editor.mjs
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+
       - name: Generate the brief
         run: node brief/generate.mjs
+
+      - name: Persist data (seen ledger)
+        run: |
+          git config user.name "brief-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add brief/data
+          git diff --cached --quiet || git commit -m "data: daily run"
+          git pull --rebase origin main || true
+          git push || echo "push skipped"
 
       - name: Assemble site
         run: |

@@ -91,7 +91,7 @@ async function fetchJobs(){
   return ordered.length;
 }
 
-// ── 3. Substack — per-publication RSS (free) ────────────────────────────────
+// ── 3. Substack / RSS — feeds from the Notion "Publications" DB ─────────────
 function rssItems(xml){
   const channel = dec(xml.match(/<channel>[\s\S]*?<title>([\s\S]*?)<\/title>/)?.[1] || "");
   const out = [];
@@ -101,24 +101,40 @@ function rssItems(xml){
       title: dec(get(/<title>([\s\S]*?)<\/title>/)),
       link: dec(get(/<link>([\s\S]*?)<\/link>/)),
       pubDate: get(/<pubDate>([\s\S]*?)<\/pubDate>/).trim(),
+      description: truncate(clean(dec(get(/<description>([\s\S]*?)<\/description>/))), 300),
       channel,
     });
   }
   return out;
 }
-async function fetchSubstack(){
-  const all = [];
-  for (const base of SOURCES.substack.urls){
+async function pubFeeds(){
+  if (NOTION_KEY && notionCfg.publications){
     try {
-      const xml = await getText(base.replace(/\/$/, "") + "/feed");
+      const q = await notion(`databases/${notionCfg.publications}/query`, { page_size: 100 });
+      const feeds = q.results
+        .filter(p => p.properties.Active?.checkbox !== false)
+        .map(p => ({ feed: p.properties["Feed URL"]?.url || "", name: tt(p.properties.Name),
+          tier: p.properties.Tier?.select?.name || "Standard" }))
+        .filter(f => f.feed);
+      if (feeds.length) return feeds;
+    } catch {}
+  }
+  return SOURCES.substack.urls.map(u => ({ feed: u.replace(/\/$/, "") + "/feed", name: "", tier: "Standard" }));
+}
+async function fetchSubstack(){
+  const feeds = await pubFeeds();
+  const all = [];
+  for (const f of feeds){
+    try {
+      const xml = await getText(f.feed);
       for (const it of rssItems(xml).slice(0, SOURCES.substack.maxPostsPerNewsletter)){
-        all.push({ title: it.title, subtitle: "", url: it.link,
+        all.push({ title: it.title, subtitle: it.description, url: it.link,
           publishedAt: it.pubDate ? new Date(it.pubDate).toISOString() : nowISO(),
-          reactionCount: 0, commentCount: 0, publication: it.channel });
+          reactionCount: 0, commentCount: 0, publication: f.name || it.channel, tier: f.tier });
       }
     } catch { /* skip a dead feed */ }
   }
-  write("substack.json", { source: "substack RSS", fetched_at: nowISO(), items: all });
+  write("substack.json", { source: "publications RSS", feeds: feeds.length, fetched_at: nowISO(), items: all });
   return all.length;
 }
 
@@ -186,14 +202,19 @@ async function ytSubscriptions(token){
   return subs.filter(s => s.channelId);
 }
 async function ytActiveChannels(subs){
-  // Upsert new subs into the Notion "YouTube Channels" DB; return only Active ones.
+  // Upsert new subs into the Notion "YouTube Channels" DB; return only Active
+  // ones, each carrying its source-authority Tier (Must-watch / Trusted / Standard).
   // If Notion isn't reachable/shared, fall back to all subscriptions.
   if (!(NOTION_KEY && notionCfg.youtube)) return subs;
   try {
     const existing = {}; let cur = "";
     do {
       const q = await notion(`databases/${notionCfg.youtube}/query`, cur ? { page_size: 100, start_cursor: cur } : { page_size: 100 });
-      for (const p of q.results){ const cid = rt(p.properties["Channel ID"]); if (cid) existing[cid] = p.properties.Active?.checkbox !== false; }
+      for (const p of q.results){
+        const cid = rt(p.properties["Channel ID"]); if (!cid) continue;
+        existing[cid] = { active: p.properties.Active?.checkbox !== false,
+          tier: p.properties.Tier?.select?.name || "Standard" };
+      }
       cur = q.has_more ? q.next_cursor : "";
     } while (cur);
     for (const s of subs){
@@ -201,11 +222,12 @@ async function ytActiveChannels(subs){
         try { await notion("pages", { parent: { database_id: notionCfg.youtube },
           properties: { Name: { title: [{ text: { content: s.title || s.channelId } }] },
             "Channel ID": { rich_text: [{ text: { content: s.channelId } }] }, Active: { checkbox: true } } });
-          existing[s.channelId] = true;
+          existing[s.channelId] = { active: true, tier: "Standard" };
         } catch {}
       }
     }
-    return subs.filter(s => existing[s.channelId] !== false);
+    return subs.filter(s => existing[s.channelId]?.active !== false)
+      .map(s => ({ ...s, tier: existing[s.channelId]?.tier || "Standard" }));
   } catch (e){ console.error(`    (Notion YouTube sync skipped — ${e.message.slice(0, 50)})`); return subs; }
 }
 function ytVideos(xml, channel){
@@ -223,6 +245,36 @@ function ytVideos(xml, channel){
   }
   return out;
 }
+const isoDur = d => { // ISO8601 PT#H#M#S → seconds
+  const m = /PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/.exec(d || "");
+  return m ? (Number(m[1]) || 0) * 3600 + (Number(m[2]) || 0) * 60 + (Number(m[3]) || 0) : 0;
+};
+async function ytEnrich(token, vids){
+  // One cheap Data API pass: exact view/like/comment counts + duration (to drop
+  // Shorts) per video, and subscriber counts per channel (relative popularity).
+  const vidId = u => u.match(/[?&]v=([\w-]{6,})/)?.[1] || "";
+  const ids = vids.map(v => vidId(v.url)).filter(Boolean);
+  const stats = {};
+  for (let i = 0; i < ids.length; i += 50){
+    const d = await getJSON(`https://www.googleapis.com/youtube/v3/videos?part=statistics,contentDetails&id=${ids.slice(i, i + 50).join(",")}`,
+      { headers: { Authorization: "Bearer " + token } });
+    for (const it of d.items || []) stats[it.id] = {
+      views: Number(it.statistics?.viewCount) || 0, likes: Number(it.statistics?.likeCount) || 0,
+      comments: Number(it.statistics?.commentCount) || 0, seconds: isoDur(it.contentDetails?.duration) };
+  }
+  const chIds = [...new Set(vids.map(v => v.channelId).filter(Boolean))];
+  const subsOf = {};
+  for (let i = 0; i < chIds.length; i += 50){
+    const d = await getJSON(`https://www.googleapis.com/youtube/v3/channels?part=statistics&id=${chIds.slice(i, i + 50).join(",")}`,
+      { headers: { Authorization: "Bearer " + token } });
+    for (const it of d.items || []) subsOf[it.id] = Number(it.statistics?.subscriberCount) || 0;
+  }
+  return vids
+    .map(v => { const s = stats[vidId(v.url)] || {}; return { ...v,
+      views: s.views ?? v.views, likes: s.likes || 0, comments: s.comments || 0,
+      seconds: s.seconds || 0, channelSubs: subsOf[v.channelId] || 0 }; })
+    .filter(v => !v.seconds || v.seconds > 65);   // drop Shorts
+}
 async function fetchYouTube(){
   const token = await ytAccessToken();
   if (!token){ write("youtube.json", { fetched_at: nowISO(), items: [] }); console.log("    (no Google OAuth — YouTube skipped)"); return 0; }
@@ -230,15 +282,19 @@ async function fetchYouTube(){
   subs = await ytActiveChannels(subs);
   const cutoff = Date.now() - SOURCES.youtube.recentDays * 86400000;
   const vids = [];
-  for (const s of subs.slice(0, SOURCES.youtube.maxChannels)){
-    try {
-      const xml = await getText(`https://www.youtube.com/feeds/videos.xml?channel_id=${s.channelId}`);
-      for (const v of ytVideos(xml, s.title)) if (new Date(v.published).getTime() >= cutoff) vids.push(v);
-    } catch {}
-  }
-  // write the recent candidates (most-viewed first) — youtube.mjs then LLM-ranks + gists them
-  const candidates = vids.sort((a, b) => (b.views - a.views) || (new Date(b.published) - new Date(a.published))).slice(0, SOURCES.youtube.candidates);
-  write("youtube.json", { source: "youtube subscriptions + RSS", channels: subs.length, fetched_at: nowISO(), items: candidates });
+  const feeds = await Promise.allSettled(subs.slice(0, SOURCES.youtube.maxChannels).map(async s => {
+    const xml = await getText(`https://www.youtube.com/feeds/videos.xml?channel_id=${s.channelId}`);
+    return ytVideos(xml, s.title).map(v => ({ ...v, channelId: s.channelId, tier: s.tier || "Standard" }));
+  }));
+  for (const f of feeds) if (f.status === "fulfilled")
+    for (const v of f.value) if (new Date(v.published).getTime() >= cutoff) vids.push(v);
+  // top candidates by RSS views → enrich with exact stats → drop Shorts
+  let candidates = vids.sort((a, b) => (b.views - a.views) || (new Date(b.published) - new Date(a.published)))
+    .slice(0, SOURCES.youtube.candidates + 20);
+  try { candidates = await ytEnrich(token, candidates); }
+  catch (e){ console.error(`    (stats enrich skipped — ${e.message.slice(0, 60)})`); }
+  candidates = candidates.sort((a, b) => b.views - a.views).slice(0, SOURCES.youtube.candidates);
+  write("youtube.json", { source: "youtube subscriptions + RSS + Data API", channels: subs.length, fetched_at: nowISO(), items: candidates });
   return candidates.length;
 }
 

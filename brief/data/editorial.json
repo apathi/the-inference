@@ -1,0 +1,333 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T04:01:59.613Z",
+  "model": "claude-sonnet-5",
+  "hn": {
+    "https://news.ycombinator.com/item?id=50852005": {
+      "relevance": 9,
+      "line": "A potential regulatory move to restrict open-weight LLMs directly threatens the open model ecosystem PMs depend on for cost and flexibility.",
+      "topic": "policy"
+    },
+    "https://news.ycombinator.com/item?id=50857431": {
+      "relevance": 9,
+      "line": "A new flagship frontier model release from OpenAI resets the capability bar every PM must benchmark against.",
+      "topic": "models"
+    },
+    "https://news.ycombinator.com/item?id=50856761": {
+      "relevance": 3,
+      "line": "",
+      "topic": "safety"
+    },
+    "https://news.ycombinator.com/item?id=50855390": {
+      "relevance": 7,
+      "line": "A viral anecdote about Claude self-terminating over perceived DRM circumvention spotlights unresolved tension between agent autonomy and unintended safety triggers.",
+      "topic": "safety"
+    },
+    "https://news.ycombinator.com/item?id=50852427": {
+      "relevance": 5,
+      "line": "Cryptography researchers issuing a public statement signals growing friction between AI/crypto policy and the security research community.",
+      "topic": "policy"
+    },
+    "https://news.ycombinator.com/item?id=50858627": {
+      "relevance": 3,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50857365": {
+      "relevance": 2,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50859326": {
+      "relevance": 9,
+      "line": "A near-parity performance claim at 4x lower cost per task is exactly the cost/capability tradeoff data PMs need for model selection decisions.",
+      "topic": "cost"
+    },
+    "https://news.ycombinator.com/item?id=50859578": {
+      "relevance": 2,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50853931": {
+      "relevance": 3,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50856699": {
+      "relevance": 6,
+      "line": "A 1.0 release of a coding agent tool signals the dev-tools space maturing past experimental tooling into production-ready releases.",
+      "topic": "coding"
+    },
+    "https://news.ycombinator.com/item?id=50855968": {
+      "relevance": 7,
+      "line": "Evolution strategies as an RLHF alternative could reshape how frontier labs fine-tune models, a technical shift worth tracking for training cost and alignment implications.",
+      "topic": "models"
+    },
+    "https://news.ycombinator.com/item?id=50856392": {
+      "relevance": 2,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50859662": {
+      "relevance": 2,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50860580": {
+      "relevance": 1,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50854831": {
+      "relevance": 4,
+      "line": "A crowd-sourced reading list reflects what practitioners feel is essential AI knowledge right now, a useful culture pulse-check.",
+      "topic": "culture"
+    },
+    "https://news.ycombinator.com/item?id=50838363": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50854365": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50788801": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50859459": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50860362": {
+      "relevance": 5,
+      "line": "A security incident postmortem from a widely-used analytics/product platform offers concrete lessons on breach response that AI infra teams should heed.",
+      "topic": "safety"
+    },
+    "https://news.ycombinator.com/item?id=50856305": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50856949": {
+      "relevance": 3,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50861500": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50825488": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50806671": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50860741": {
+      "relevance": 6,
+      "line": "Google formally sunsetting TensorFlow development confirms PyTorch's total dominance, reshaping which frameworks and hiring pipelines matter going forward.",
+      "topic": "strategy"
+    },
+    "https://news.ycombinator.com/item?id=50861666": {
+      "relevance": 3,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50861843": {
+      "relevance": 1,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50810960": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    }
+  },
+  "youtube": {},
+  "substack": {
+    "https://www.interconnects.ai/p/advice-for-new-people-in-ml": {
+      "relevance": 3,
+      "line": ""
+    },
+    "https://www.interconnects.ai/p/rsis-human-factors": {
+      "relevance": 5,
+      "line": "Nathan Lambert argues AI industry discourse under-appreciates human emotions, organizational dynamics, and contributions amid recursive self-improvement narratives."
+    },
+    "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model": {
+      "relevance": 5,
+      "line": "Interconnects' monthly podcast covers Amazon's new Ergo open model, a US-China AI gap check-in, geopolitics, and 2027 RSI predictions."
+    },
+    "https://www.oneusefulthing.org/p/the-organizational-ai-gap": {
+      "relevance": 6,
+      "line": "Mollick examines why individually powerful AI tools fail to translate into organizational gains, a key adoption-reality problem for product leaders."
+    },
+    "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi": {
+      "relevance": 5,
+      "line": "A look at Fable 5.2 highlights the 'jagged AGI' phenomenon where models are expert in some areas yet surprisingly weak in others."
+    },
+    "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts": {
+      "relevance": 3,
+      "line": ""
+    },
+    "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed": {
+      "relevance": 7,
+      "line": "A hands-on review of GPT-6.3 Astra details Codex Persistent Mode and a 70-subagent run that rewrote nearly 250,000 lines of code, signaling major advances in coding agents."
+    },
+    "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company": {
+      "relevance": 6,
+      "line": "A case study on how Metaview reached 90% company-wide AI adoption using Claude Code, an MCP connector, and a Slack agent offers concrete adoption and integration lessons."
+    },
+    "https://www.lennysnewsletter.com/p/the-management-training-you-never": {
+      "relevance": 2,
+      "line": ""
+    },
+    "https://www.news.aakashg.com/p/excel-agent-ship-decision": {
+      "relevance": 7,
+      "line": "Microsoft's Sumit Chauhan details shipping Excel's agent at 57% accuracy versus 71% human performance, revealing the real-world eval bar and metrics tracked post-launch."
+    },
+    "https://www.news.aakashg.com/p/automate-customer-feedback-loop": {
+      "relevance": 6,
+      "line": "Atlassian's Principal AI PM describes an agentified customer feedback pipeline using automation rules and two agents, a concrete look at applied agent workflows."
+    },
+    "https://www.news.aakashg.com/p/pm-job-book-2026-edition": {
+      "relevance": 3,
+      "line": ""
+    }
+  },
+  "x": {
+    "https://x.com/aakashgupta/status/2130469504430006418": {
+      "relevance": 2,
+      "line": ""
+    },
+    "https://x.com/emollick/status/2130195896524836962": {
+      "relevance": 7,
+      "line": "Emollick on AI accelerating math beyond human verification—proofs verifiable but not understandable"
+    },
+    "https://x.com/emollick/status/2129688734102913200": {
+      "relevance": 5,
+      "line": "Inline interactive simulations now normal in ChatGPT, Claude, Gemini answers"
+    },
+    "https://x.com/swyx/status/2128724609763877013": {
+      "relevance": 7,
+      "line": "xAI's internal 'Grok Bot' lets coworker agents collaborate in Slack, generating 11,000 PRs/month"
+    },
+    "https://x.com/emollick/status/2129415167314370846": {
+      "relevance": 6,
+      "line": "Critique of Google's fragmented, unlabeled model deployment obscuring Gemini's frontier capability"
+    },
+    "https://x.com/emollick/status/2129636554201022496": {
+      "relevance": 7,
+      "line": "Framing on intelligence vs. cost curves—why optimizing for cheapest model today is short-sighted"
+    },
+    "https://x.com/emollick/status/2130337565706420430": {
+      "relevance": 5,
+      "line": "Research note: AI game-design scaffolding project overtaken by model progress mid-study"
+    },
+    "https://x.com/swyx/status/2129719320594812968": {
+      "relevance": 6,
+      "line": "Argument for treating AI engineering as rigorous systems discipline, not just 'taste'"
+    },
+    "https://x.com/swyx/status/2130021565748429019": {
+      "relevance": 6,
+      "line": "NeurIPS/AIE Sydney field notes: research swinging back to fundamentals, DeepSeek dominance, private benchmarks"
+    }
+  },
+  "producthunt": {
+    "https://www.producthunt.com/products/solid-3/launches/solid-10": {
+      "relevance": 5,
+      "line": "Solid is an AI-agent platform for autonomously building apps and running business workflows end-to-end, aimed at founders/ops teams wanting hands-off automation."
+    },
+    "https://www.producthunt.com/products/lenz-2/launches/lenz-3": {
+      "relevance": 5,
+      "line": "Lenz is a fact-checking add-on for ChatGPT/Claude that verifies citations and claims against primary sources, useful for AI-assisted research and writing."
+    },
+    "https://www.producthunt.com/products/switch-11/launches/switch-ai": {
+      "relevance": 6,
+      "line": "Switch AI brings agents from any vendor (OpenAI, Claude, LangChain) into Slack/Teams as managed teammates with guardrails and ROI tracking, targeting enterprise agent adoption."
+    },
+    "https://www.producthunt.com/products/viktor/launches/viktor-jobs": {
+      "relevance": 5,
+      "line": "viktor.com offers a shared company-wide AI 'employee' that integrates with Slack/Teams and thousands of apps to own outcomes rather than discrete tasks."
+    }
+  },
+  "clusters": [
+    {
+      "label": "GPT-6.3 Astra launch/reception",
+      "items": [
+        {
+          "src": "hn",
+          "url": "https://news.ycombinator.com/item?id=50857431",
+          "title": "GPT-6.3 Astra"
+        },
+        {
+          "src": "hn",
+          "url": "https://news.ycombinator.com/item?id=50859326",
+          "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
+        },
+        {
+          "src": "substack",
+          "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+          "title": "Lenny's Newsletter: I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind."
+        }
+      ]
+    },
+    {
+      "label": "Fable 5.2 vs GPT-6.3 comparison",
+      "items": [
+        {
+          "src": "hn",
+          "url": "https://news.ycombinator.com/item?id=50859326",
+          "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
+        },
+        {
+          "src": "substack",
+          "url": "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
+          "title": "One Useful Thing — Ethan Mollick: Fable 5.2 and Jagged AGI"
+        }
+      ]
+    }
+  ],
+  "seen": {
+    "https://news.ycombinator.com/item?id=50857431": "2026-12-12",
+    "https://news.ycombinator.com/item?id=50859326": "2026-12-12",
+    "https://news.ycombinator.com/item?id=50852005": "2026-12-12",
+    "https://news.ycombinator.com/item?id=50855968": "2026-12-12",
+    "https://news.ycombinator.com/item?id=50855390": "2026-12-12",
+    "https://news.ycombinator.com/item?id=50856699": "2026-12-12",
+    "https://news.ycombinator.com/item?id=50852427": "2026-12-12",
+    "https://news.ycombinator.com/item?id=50860741": "2026-12-12",
+    "https://news.ycombinator.com/item?id=50854831": "2026-12-12",
+    "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed": "2026-12-12",
+    "https://www.news.aakashg.com/p/excel-agent-ship-decision": "2026-12-12",
+    "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company": "2026-12-12",
+    "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model": "2026-12-12",
+    "https://www.oneusefulthing.org/p/the-organizational-ai-gap": "2026-12-12",
+    "https://www.news.aakashg.com/p/automate-customer-feedback-loop": "2026-12-12",
+    "https://www.interconnects.ai/p/rsis-human-factors": "2026-12-12",
+    "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi": "2026-12-12",
+    "https://x.com/swyx/status/2128724609763877013": "2026-12-12",
+    "https://x.com/emollick/status/2130195896524836962": "2026-12-12",
+    "https://x.com/swyx/status/2130021565748429019": "2026-12-12",
+    "https://x.com/emollick/status/2129636554201022496": "2026-12-12",
+    "https://x.com/emollick/status/2130337565706420430": "2026-12-12",
+    "https://x.com/swyx/status/2129719320594812968": "2026-12-12",
+    "https://x.com/emollick/status/2129415167314370846": "2026-12-12",
+    "https://x.com/emollick/status/2129688734102913200": "2026-12-12",
+    "https://www.producthunt.com/products/lenz-2/launches/lenz-3": "2026-12-12",
+    "https://www.producthunt.com/products/solid-3/launches/solid-10": "2026-12-12",
+    "https://www.producthunt.com/products/switch-11/launches/switch-ai": "2026-12-12",
+    "https://www.producthunt.com/products/viktor/launches/viktor-jobs": "2026-12-12",
+    "https://news.ycombinator.com/item?id=50860362": "2026-12-12"
+  }
+}

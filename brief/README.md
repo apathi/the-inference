@@ -8,20 +8,22 @@ A self-updating morning brief for an AI product manager. Every morning it pulls 
 ## How it works
 
 ```
-sources ──▶ fetch ──▶ Claude (HN: score + deks · YouTube: rank + gist) ──▶ render ──▶ GitHub Pages
-            + Notion (lists, inbox, bookmarks, to-dos)
+sources ──▶ fetch ──▶ the editor (ONE Claude pass: relevance · gists · dedupe) ──▶ render ──▶ GitHub Pages
+            + Notion (follow lists with Active + Tier, inbox, bookmarks, to-dos)
 ```
 
-GitHub Actions runs it daily at 7am PT (and on demand). Only one source costs money (X, via Apify); the rest use free official feeds.
+Every item from every source is judged by one LLM "editor" on: relevance to an AI PM → **source authority** (Tier) → engagement *relative to the source's size* → freshness. Items shown on a previous day are skipped (seen ledger in `data/editorial.json`, committed back daily), and the same story covered on multiple sources is clustered ("also on HN · X").
+
+GitHub Actions runs it daily at 7am PT (and on demand). Only X and Product Hunt cost money (Apify); the rest use free official feeds.
 
 ## Sources
 
 | Source | Via | Cost |
 |---|---|---|
 | Hacker News + Job Wire | Algolia API | free |
-| Substack | per-publication RSS | free |
+| Newsletters | RSS, list in Notion "Publications" | free |
 | Product Hunt | Apify | credits |
-| YouTube | OAuth subscriptions + per-channel RSS | free |
+| YouTube | OAuth subscriptions → RSS + Data API stats (views, likes, comments, Shorts filtered) | free |
 | X / Twitter | Apify | credits |
 
 ## Layout
@@ -30,9 +32,9 @@ GitHub Actions runs it daily at 7am PT (and on demand). Only one source costs mo
 brief/
 ├── config.mjs          # topics, scoring, sources — the tuning surface
 ├── fetch.mjs           # pull sources → data/*.json
-├── classify.mjs        # Claude classifies + scores HN relevance + writes deks (keyword fallback in generate.mjs)
-├── youtube.mjs         # Claude ranks the day's videos (drops off-topic), gists each, auto-sorts channels in Notion
-├── generate.mjs        # filter → render → out/brief.html
+├── channels.mjs        # Claude categorizes + tiers new YouTube subs in Notion, mutes non-tech
+├── editor.mjs          # ONE Claude pass over all sources → relevance, deks/gists, cross-source clusters
+├── generate.mjs        # filter → render → out/brief.html (keyword fallback if the editor didn't run)
 ├── notion_setup.mjs    # one-time: create the Notion data layer
 ├── notion_seed.mjs     # one-time: seed X handles + Setup doc
 ├── notion_status.mjs   # re-run to refresh the Notion Setup & Status page
@@ -52,12 +54,12 @@ brief/
 
 ## Data layer (Notion)
 
-One isolated page, **The Inference — Control**, with five databases:
+One isolated page, **The Inference — Control**, with six databases:
 
 - **Inbox** — things you send in (Reels, articles, uploads) to surface/process
 - **Bookmarks** — saved reads
 - **To-dos** — tasks
-- **YouTube Channels** / **X Accounts** — the follow lists (toggle `Active` to curate). New YouTube subscriptions are auto-tagged `Category` (AI / Tech / CS / Other) by Claude; non-tech ones are muted automatically.
+- **YouTube Channels** / **X Accounts** / **Publications** — the follow lists, every medium in one place. Toggle `Active` to curate; set `Tier` (Must-watch / Trusted / Standard) to weight a source's authority in ranking. New YouTube subscriptions are auto-tagged `Category` + `Tier` by Claude; non-tech ones are muted automatically (your manual edits always stick).
 
 Edit lists in Notion's apps; the brief reads them each morning. No code change to add/remove a source.
 
@@ -69,6 +71,6 @@ Everything lives in `config.mjs`: topic keywords + priorities + caps, scoring we
 
 ```sh
 cp .env.example .env     # add APIFY_TOKEN, ANTHROPIC_API_KEY, NOTION_API_KEY
-node brief/fetch.mjs && node brief/classify.mjs && node brief/youtube.mjs && node brief/generate.mjs
+node brief/fetch.mjs && node brief/channels.mjs && node brief/editor.mjs && node brief/generate.mjs
 open brief/out/brief.html
 ```

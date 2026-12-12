@@ -53,14 +53,15 @@ export const TOPICS = [
 // ── Sources: what fetch.mjs pulls each morning (edit these freely) ──────────
 export const SOURCES = {
   hn:       { actor: "gentle_cloud~hacker-news-scraper", topMax: 50 },
-  substack: { actor: "automation-lab~substack-scraper", maxPostsPerNewsletter: 3,
+  substack: { maxPostsPerNewsletter: 3, show: 12,
+              // fallback feeds — the live list is the Notion "Publications" DB
               urls: [
                 "https://www.news.aakashg.com",      // Product Growth — Aakash Gupta
                 "https://www.lennysnewsletter.com",  // Lenny's Newsletter
                 "https://www.oneusefulthing.org",    // One Useful Thing — Ethan Mollick
                 "https://www.interconnects.ai",      // Interconnects — Nathan Lambert
               ] },
-  x:        { actor: "altimis~scweet", perHandle: 5, keep: 10, recentDays: 12,
+  x:        { actor: "altimis~scweet", perHandle: 5, keep: 30, show: 10, recentDays: 12,
               handles: [
                 "karpathy",         // LLMs / frontier
                 "emollick",         // AI adoption & science

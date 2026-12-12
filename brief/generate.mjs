@@ -8,7 +8,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { TOPICS, SCORING } from "./config.mjs";
+import { TOPICS, SCORING, SOURCES } from "./config.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const NOW = new Date();
@@ -144,6 +144,12 @@ const CLIENT = `
   function pts(n){return "▲ "+n;}
   function dom(s){try{return new URL(s.url).hostname.replace(/^www\\./,"");}catch(e){return (s.type&&s.type!=="story")?s.type:"news.ycombinator.com";}}
   function href(s){return esc(s.url||s.hn_url);}
+  function also(s){
+    if(!s.also||!s.also.length) return "";
+    return '<span>also on '+s.also.map(function(a){
+      return '<a href="'+esc(a.url)+'" target="_blank" rel="noopener" style="text-decoration:underline">'+esc(a.src)+'</a>';
+    }).join(" · ")+'</span>';
+  }
 
   document.getElementById("dateline").textContent = B.date;
 
@@ -156,13 +162,13 @@ const CLIENT = `
     lh+='<div class="lead-main"><div class="kicker">Lead &middot; '+esc(L.main.topicLabel)+'</div>'+
       '<h2 class="lead-head"><a href="'+href(L.main)+'" target="_blank" rel="noopener">'+esc(L.main.title)+'</a></h2>'+
       '<p class="dek"><span class="firstcap">'+esc(L.main.dek)+'</span></p>'+
-      '<div class="lead-meta mono"><span class="pts">'+pts(L.main.score)+'</span><span>💬 '+L.main.comments+'</span><span>'+esc(dom(L.main))+'</span></div></div>';
+      '<div class="lead-meta mono"><span class="pts">'+pts(L.main.score)+'</span><span>💬 '+L.main.comments+'</span><span>'+esc(dom(L.main))+'</span>'+also(L.main)+'</div></div>';
   }
   lh+='<div class="lead-side">'+(L.side||[]).map(function(s){
     return '<div class="side-item"><div class="kicker">'+esc(s.topicLabel)+'</div>'+
       '<h3 class="side-head"><a href="'+href(s)+'" target="_blank" rel="noopener">'+esc(s.title)+'</a></h3>'+
       (s.dek?'<p class="side-dek">'+esc(s.dek)+'</p>':'')+
-      '<div class="side-meta mono">'+pts(s.score)+' &middot; 💬 '+s.comments+' &middot; '+esc(dom(s))+'</div></div>';}).join("")+'</div>';
+      '<div class="side-meta mono">'+pts(s.score)+' &middot; 💬 '+s.comments+' &middot; '+esc(dom(s))+also(s)+'</div></div>';}).join("")+'</div>';
   document.getElementById("lead").innerHTML = lh;
 
   function teaser(s){
@@ -262,28 +268,42 @@ const CLIENT = `
 const raw = JSON.parse(readFileSync(join(HERE, "data/hn.json"), "utf8"));
 const items = raw.items;
 
-// optional feed sources (Substack, X) — normalized to a common display shape
+// optional feed sources — normalized to a common display shape
 function loadItems(p){ try { return JSON.parse(readFileSync(join(HERE, p), "utf8")).items || []; } catch { return []; } }
 const shortDate = d => new Date(d).toLocaleDateString("en-US", { month: "short", day: "numeric" });
 
-const subRaw = loadItems("data/substack.json");
-const maxReact = Math.max(1, ...subRaw.map(s => s.reactionCount || 0));
-const substack = subRaw
-  .sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt))
-  .map(s => ({
+// The editor's verdicts (editor.mjs): per-item relevance + one-liner, per source.
+let ed = {};
+try { ed = JSON.parse(readFileSync(join(HERE, "data/editorial.json"), "utf8")); } catch {}
+
+// Order a feed by the editor's relevance (drop < min); fall back to the given
+// order when the editor didn't run. Returns [{ it, line }].
+function curate(items, src, urlOf, { min = 4, cap = 10 } = {}){
+  const v = ed[src] || {};
+  const judged = items.filter(it => v[urlOf(it)]);
+  if (!judged.length) return items.slice(0, cap).map(it => ({ it, line: "" }));
+  return judged
+    .map(it => ({ it, line: v[urlOf(it)].line || "", relevance: v[urlOf(it)].relevance || 0 }))
+    .filter(r => r.relevance >= min)
+    .sort((a, b) => b.relevance - a.relevance)
+    .slice(0, cap);
+}
+
+const subRaw = loadItems("data/substack.json").sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt));
+const substack = curate(subRaw, "substack", s => s.url, { min: 4, cap: SOURCES.substack.show || 12 })
+  .map(({ it: s, line }) => ({
     title: s.title, href: s.url, kicker: s.publication,
-    dom: s.publication + " · " + shortDate(s.publishedAt),
-    n1: "♥ " + (s.reactionCount || 0), n2: (s.commentCount || 0) + " comments",
-    sig: Math.max(6, Math.round((s.reactionCount || 0) / maxReact * 100)),
+    dom: line || s.publication + " · " + shortDate(s.publishedAt),
+    n1: s.publication, n2: shortDate(s.publishedAt),
+    sig: null,
   }));
 
-const xRaw = loadItems("data/x.json");
+const xRaw = loadItems("data/x.json").sort((a, b) => b.timestamp - a.timestamp);
 const maxLikes = Math.max(1, ...xRaw.map(t => t.favouriteCount || 0));
-const xfeed = xRaw
-  .sort((a, b) => b.timestamp - a.timestamp)
-  .map(t => ({
+const xfeed = curate(xRaw, "x", t => t.url, { min: 4, cap: SOURCES.x.show || 10 })
+  .map(({ it: t, line }) => ({
     title: t.text, href: t.url, kicker: "@" + t.handle,
-    dom: "@" + t.handle + " · " + shortDate(t.timestamp),
+    dom: line || "@" + t.handle + " · " + shortDate(t.timestamp),
     n1: "♥ " + (t.favouriteCount || 0), n2: (t.viewCount || 0).toLocaleString() + " views",
     sig: Math.max(6, Math.round((t.favouriteCount || 0) / maxLikes * 100)),
   }));
@@ -297,24 +317,25 @@ const jobs = jobsRaw.map(j => ({
 
 const phRaw = loadItems("data/producthunt.json");
 const maxUp = Math.max(1, ...phRaw.map(p => p.upvotes || 0));
-const producthunt = phRaw.map(p => ({
-  title: p.name, href: p.url, kicker: p.rank ? `#${p.rank} today` : "Product Hunt",
-  dom: p.tagline || "", n1: "▲ " + (p.upvotes || 0), n2: (p.comments || 0) + " comments",
-  sig: Math.max(6, Math.round((p.upvotes || 0) / maxUp * 100)),
-}));
+const producthunt = curate(phRaw, "producthunt", p => p.url, { min: 0, cap: SOURCES.producthunt.max })
+  .map(({ it: p, line }) => ({
+    title: p.name, href: p.url, kicker: p.rank ? `#${p.rank} today` : "Product Hunt",
+    dom: line || p.tagline || "", n1: "▲ " + (p.upvotes || 0), n2: (p.comments || 0) + " comments",
+    sig: Math.max(6, Math.round((p.upvotes || 0) / maxUp * 100)),
+  }));
 
-const ytRaw = loadItems("data/youtube.json").slice(0, 12);
+const ytRaw = loadItems("data/youtube.json");
 const maxV = Math.max(1, ...ytRaw.map(v => v.views || 0));
-const youtube = ytRaw.map(v => ({
-  title: v.title, href: v.url, kicker: v.channel || "YouTube",
-  dom: v.gist || (v.published ? new Date(v.published).toLocaleDateString("en-US", { month: "short", day: "numeric" }) : ""),
-  n1: v.views ? "▶ " + v.views.toLocaleString() : "▶ new", n2: v.views ? "views" : "",
-  sig: Math.max(6, Math.round((v.views || 0) / maxV * 100)),
-}));
+const youtube = curate(ytRaw, "youtube", v => v.url, { min: 5, cap: SOURCES.youtube.keep })
+  .map(({ it: v, line }) => ({
+    title: v.title, href: v.url, kicker: v.channel || "YouTube",
+    dom: line || (v.published ? shortDate(v.published) : ""),
+    n1: v.views ? "▶ " + v.views.toLocaleString() : "▶ new", n2: v.views ? "views" : "",
+    sig: Math.max(6, Math.round((v.views || 0) / maxV * 100)),
+  }));
 
-// LLM classification/relevance/dek, keyed by hn_url (from classify.mjs)
-let llm = {};
-try { llm = JSON.parse(readFileSync(join(HERE, "data/classify.json"), "utf8")); } catch {}
+// HN verdicts from the editor, keyed by hn_url
+const llm = ed.hn || {};
 // optional hand-written dek overrides, keyed by story url
 let deks = {};
 try { deks = JSON.parse(readFileSync(join(HERE, "data/deks.json"), "utf8")); } catch {}
@@ -351,8 +372,9 @@ function score(item, topic){
   return base * topic.priority;
 }
 
-// ── pipeline: prefer the LLM classifier; fall back to keywords if absent ─────
+// ── pipeline: prefer the editor's verdicts; fall back to keywords if absent ──
 const topicById = Object.fromEntries(TOPICS.map(t => [t.id, t]));
+const editorRan = Object.keys(llm).length > 0;
 let usedLLM = 0;
 let scored = items.map(it => {
   const ai = llm[it.hn_url];
@@ -361,8 +383,11 @@ let scored = items.map(it => {
     if (rel < SCORING.minRelevance) return null;
     usedLLM++;
     const t = topicById[ai.topic];
-    return { ...it, topic: t.id, topicLabel: t.label, score_: rel / 10, dek_: (ai.dek || "").trim() };
+    return { ...it, topic: t.id, topicLabel: t.label, score_: rel / 10, dek_: (ai.line || ai.dek || "").trim() };
   }
+  // when the editor ran, an unjudged story was either shown on a previous day
+  // or rated "other" — drop it rather than keyword-resurrect it
+  if (editorRan) return null;
   // fallback: keyword classify + score
   const topic = classify(it);
   if (!topic) return null;
@@ -395,12 +420,22 @@ function dek(s){
     `Topped the desk at ${s.score} points and ${s.comments} comments — the day's loudest signal in ${s.topicLabel.split(" & ")[0].toLowerCase()}.`;
 }
 
+// ── cross-source cluster links: "also covered on …" for the lead stories ─────
+const srcName = { hn: "HN", youtube: "YouTube", substack: "Newsletters", x: "X", producthunt: "Product Hunt" };
+function alsoFor(s){
+  const mine = [s.hn_url, s.url].filter(Boolean);
+  for (const c of ed.clusters || [])
+    if (c.items.some(i => mine.includes(i.url)))
+      return c.items.filter(i => !mine.includes(i.url)).map(i => ({ src: srcName[i.src] || i.src, url: i.url }));
+  return [];
+}
+
 const BRIEF = {
   date: NOW.toLocaleDateString("en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric" }),
   stats: { scanned: items.length, cleared: kept.length, flagged: flagged.length },
   lead: {
-    main: flagged[0] ? { ...flagged[0], dek: dek(flagged[0]) } : null,
-    side: flagged.slice(1, 3).map(s => ({ ...s, dek: dek(s) })),
+    main: flagged[0] ? { ...flagged[0], dek: dek(flagged[0]), also: alsoFor(flagged[0]) } : null,
+    side: flagged.slice(1, 3).map(s => ({ ...s, dek: dek(s), also: alsoFor(s) })),
   },
   kept, topicsOrder, maxPoints,
   substack, x: xfeed, jobs, producthunt, youtube,
@@ -411,8 +446,22 @@ const html = renderPage(BRIEF);
 mkdirSync(join(HERE, "out"), { recursive: true });
 writeFileSync(join(HERE, "out/brief.html"), html, "utf8");
 
+// ── seen ledger: record what was actually shown (editor.mjs skips these on
+//    later days; same-day reruns are unaffected) ─────────────────────────────
+if (ed.date){
+  const today = new Date().toISOString().slice(0, 10);
+  const shown = [
+    ...kept.map(s => s.hn_url),
+    ...youtube.map(i => i.href), ...substack.map(i => i.href),
+    ...xfeed.map(i => i.href), ...producthunt.map(i => i.href),
+  ].filter(Boolean);
+  ed.seen = ed.seen || {};
+  for (const u of shown) if (!ed.seen[u]) ed.seen[u] = today;
+  writeFileSync(join(HERE, "data/editorial.json"), JSON.stringify(ed, null, 2) + "\n");
+}
+
 console.log(`✓ ${BRIEF.date}`);
-console.log(`  engine: ${usedLLM ? `LLM classifier (${usedLLM} stories)` : "keyword fallback"}`);
+console.log(`  engine: ${usedLLM ? `editor (${usedLLM} HN stories judged)` : "keyword fallback"}`);
 console.log(`  scanned ${BRIEF.stats.scanned} · kept ${BRIEF.stats.cleared} · flagged ${BRIEF.stats.flagged}`);
 console.log(`  desk: ${topicsOrder.length} topics`);
 for (const t of TOPICS){

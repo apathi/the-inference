@@ -1,114 +1,127 @@
 {
-  "source": "substack RSS",
-  "fetched_at": "2026-12-12T02:19:07.498Z",
+  "source": "publications RSS",
+  "feeds": 4,
+  "fetched_at": "2026-12-12T03:59:28.027Z",
   "items": [
     {
-      "title": "How to Measure Your AI Features, with Sumit Chauhan, EVP of Microsoft Office",
-      "subtitle": "",
-      "url": "https://www.news.aakashg.com/p/excel-agent-ship-decision",
-      "publishedAt": "2026-12-10T14:04:15.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Product Growth"
-    },
-    {
-      "title": "I Agentified My Entire Customer Feedback Loop, with Atlassian Principal AI PM Avinoam Zelenko",
-      "subtitle": "",
-      "url": "https://www.news.aakashg.com/p/automate-customer-feedback-loop",
-      "publishedAt": "2026-12-07T23:58:05.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Product Growth"
-    },
-    {
-      "title": "I Rewrote My Entire PM Job Book for You",
-      "subtitle": "",
-      "url": "https://www.news.aakashg.com/p/pm-job-book-2026-edition",
-      "publishedAt": "2026-12-05T00:36:24.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Product Growth"
-    },
-    {
-      "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
-      "subtitle": "",
-      "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
-      "publishedAt": "2026-12-11T19:15:38.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Lenny's Newsletter"
-    },
-    {
-      "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew",
-      "subtitle": "",
-      "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
-      "publishedAt": "2026-12-09T13:02:44.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Lenny's Newsletter"
-    },
-    {
-      "title": "The management training you never got",
-      "subtitle": "",
-      "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
-      "publishedAt": "2026-12-08T14:31:17.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Lenny's Newsletter"
-    },
-    {
-      "title": "The Organizational AI Gap",
-      "subtitle": "",
-      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
-      "publishedAt": "2026-11-30T22:03:20.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "One Useful Thing"
-    },
-    {
-      "title": "Fable 5.2 and Jagged AGI",
-      "subtitle": "",
-      "url": "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
-      "publishedAt": "2026-11-09T19:04:26.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "One Useful Thing"
-    },
-    {
-      "title": "30 Months on the Exponential (in Charts)",
-      "subtitle": "",
-      "url": "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
-      "publishedAt": "2026-10-20T15:57:59.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "One Useful Thing"
-    },
-    {
       "title": "Advice for new people in ML",
-      "subtitle": "",
+      "subtitle": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
       "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
       "publishedAt": "2026-12-11T14:29:50.000Z",
       "reactionCount": 0,
       "commentCount": 0,
-      "publication": "Interconnects AI"
+      "publication": "Interconnects — Nathan Lambert",
+      "tier": "Trusted"
     },
     {
       "title": "RSI's human factors",
-      "subtitle": "",
+      "subtitle": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
       "url": "https://www.interconnects.ai/p/rsis-human-factors",
       "publishedAt": "2026-12-07T22:01:39.000Z",
       "reactionCount": 0,
       "commentCount": 0,
-      "publication": "Interconnects AI"
+      "publication": "Interconnects — Nathan Lambert",
+      "tier": "Trusted"
     },
     {
       "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
-      "subtitle": "",
+      "subtitle": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.",
       "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
       "publishedAt": "2026-12-02T19:56:47.000Z",
       "reactionCount": 0,
       "commentCount": 0,
-      "publication": "Interconnects AI"
+      "publication": "Interconnects — Nathan Lambert",
+      "tier": "Trusted"
+    },
+    {
+      "title": "The Organizational AI Gap",
+      "subtitle": "Single-player AIs in a multiplayer world",
+      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "publishedAt": "2026-11-30T22:03:20.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "One Useful Thing — Ethan Mollick",
+      "tier": "Must-read"
+    },
+    {
+      "title": "Fable 5.2 and Jagged AGI",
+      "subtitle": "General, often expert, and sometimes jagged",
+      "url": "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
+      "publishedAt": "2026-11-09T19:04:26.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "One Useful Thing — Ethan Mollick",
+      "tier": "Must-read"
+    },
+    {
+      "title": "30 Months on the Exponential (in Charts)",
+      "subtitle": "My new book is out today... what happened since the last one",
+      "url": "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+      "publishedAt": "2026-10-20T15:57:59.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "One Useful Thing — Ethan Mollick",
+      "tier": "Must-read"
+    },
+    {
+      "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+      "subtitle": "Watch now (34 mins) | My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why OpenAI won me back.",
+      "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+      "publishedAt": "2026-12-11T19:15:38.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Lenny's Newsletter",
+      "tier": "Must-read"
+    },
+    {
+      "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew",
+      "subtitle": "Watch now (39 mins) | Nick Mayhew (Metaview) walks through the Claude Code setup, MCP connector, and Slack agent that took his company from sub-20% to 90% AI adoption in under a year",
+      "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+      "publishedAt": "2026-12-09T13:02:44.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Lenny's Newsletter",
+      "tier": "Must-read"
+    },
+    {
+      "title": "The management training you never got",
+      "subtitle": "Introducing the Management Prism: nine sentences that assess the skills, strategies, and outlook you need to be a great manager",
+      "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+      "publishedAt": "2026-12-08T14:31:17.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Lenny's Newsletter",
+      "tier": "Must-read"
+    },
+    {
+      "title": "How to Measure Your AI Features, with Sumit Chauhan, EVP of Microsoft Office",
+      "subtitle": "Microsoft's Sumit Chauhan shipped Excel's agent at 57% when humans score 71%. The eval ladder before launch and the 3 numbers she reads every week after.",
+      "url": "https://www.news.aakashg.com/p/excel-agent-ship-decision",
+      "publishedAt": "2026-12-10T14:04:15.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Product Growth — Aakash Gupta",
+      "tier": "Must-read"
+    },
+    {
+      "title": "I Agentified My Entire Customer Feedback Loop, with Atlassian Principal AI PM Avinoam Zelenko",
+      "subtitle": "Atlassian PM Avinoam Zelenko turns every piece of customer feedback into a call, a recap and a weekly theme report, with three automation rules and two agents.",
+      "url": "https://www.news.aakashg.com/p/automate-customer-feedback-loop",
+      "publishedAt": "2026-12-07T23:58:05.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Product Growth — Aakash Gupta",
+      "tier": "Must-read"
+    },
+    {
+      "title": "I Rewrote My Entire PM Job Book for You",
+      "subtitle": "The 2026 edition of my PM job book: AI PM interview rounds, the job search agent, leadership loops and 2026 pay data, in 20 chapters.",
+      "url": "https://www.news.aakashg.com/p/pm-job-book-2026-edition",
+      "publishedAt": "2026-12-05T00:36:24.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Product Growth — Aakash Gupta",
+      "tier": "Must-read"
     }
   ]
 }

@@ -87,11 +87,20 @@ const ids = {
   youtube: await db("YouTube Channels", "📺", {
     Name: { title: {} }, "Channel ID": { rich_text: {} },
     Handle: { rich_text: {} }, Active: { checkbox: {} },
+    Category: sel("AI", "Tech", "CS", "Other"),
+    Tier: sel("Must-watch", "Trusted", "Standard"),
     Added: { created_time: {} },
   }),
   x: await db("X Accounts", "🐦", {
     Name: { title: {} }, Handle: { rich_text: {} },
     Active: { checkbox: {} }, Added: { created_time: {} },
+  }),
+  publications: await db("Publications", "📰", {
+    Name: { title: {} }, "Feed URL": { url: {} },
+    Medium: sel("Substack", "RSS", "Blog"),
+    Active: { checkbox: {} },
+    Tier: sel("Must-read", "Trusted", "Standard"),
+    Added: { created_time: {} },
   }),
 };
 
