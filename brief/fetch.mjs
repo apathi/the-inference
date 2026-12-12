@@ -217,6 +217,7 @@ function ytVideos(xml, channel){
       url: b.match(/<link[^>]*rel="alternate"[^>]*href="([^"]+)"/)?.[1] || b.match(/<link[^>]*href="([^"]+)"/)?.[1] || "",
       published: b.match(/<published>([\s\S]*?)<\/published>/)?.[1] || "",
       views: Number(b.match(/<media:statistics\s+views="(\d+)"/)?.[1] || 0),
+      description: truncate(dec(b.match(/<media:description>([\s\S]*?)<\/media:description>/)?.[1] || ""), 300),
       channel,
     });
   }
@@ -235,9 +236,10 @@ async function fetchYouTube(){
       for (const v of ytVideos(xml, s.title)) if (new Date(v.published).getTime() >= cutoff) vids.push(v);
     } catch {}
   }
-  const kept = vids.sort((a, b) => (b.views - a.views) || (new Date(b.published) - new Date(a.published))).slice(0, SOURCES.youtube.keep);
-  write("youtube.json", { source: "youtube subscriptions + RSS", channels: subs.length, fetched_at: nowISO(), items: kept });
-  return kept.length;
+  // write the recent candidates (most-viewed first) — youtube.mjs then LLM-ranks + gists them
+  const candidates = vids.sort((a, b) => (b.views - a.views) || (new Date(b.published) - new Date(a.published))).slice(0, SOURCES.youtube.candidates);
+  write("youtube.json", { source: "youtube subscriptions + RSS", channels: subs.length, fetched_at: nowISO(), items: candidates });
+  return candidates.length;
 }
 
 // ── run all ─────────────────────────────────────────────────────────────────

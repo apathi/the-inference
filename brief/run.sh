@@ -8,5 +8,6 @@ cd "$BRIEF_ROOT"
 echo "=== $(date) ==="
 "$NODE" brief/fetch.mjs
 "$NODE" brief/classify.mjs
+"$NODE" brief/youtube.mjs
 "$NODE" brief/generate.mjs
 /usr/bin/open "brief/out/brief.html"

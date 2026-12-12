@@ -40,6 +40,12 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
 
+      - name: Rank + gist YouTube (Claude)
+        run: node brief/youtube.mjs
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          NOTION_API_KEY: ${{ secrets.NOTION_API_KEY }}
+
       - name: Generate the brief
         run: node brief/generate.mjs
 

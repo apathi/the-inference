@@ -8,7 +8,7 @@ A self-updating morning brief for an AI product manager. Every morning it pulls 
 ## How it works
 
 ```
-sources ──▶ fetch ──▶ Claude (score + write deks) ──▶ render ──▶ GitHub Pages
+sources ──▶ fetch ──▶ Claude (HN: score + deks · YouTube: rank + gist) ──▶ render ──▶ GitHub Pages
             + Notion (lists, inbox, bookmarks, to-dos)
 ```
 
@@ -18,10 +18,10 @@ GitHub Actions runs it daily at 7am PT (and on demand). Only one source costs mo
 
 | Source | Via | Cost |
 |---|---|---|
-| Hacker News + Job Wire | Algolia API *(migrating from Apify)* | free |
-| Substack | RSS *(migrating)* | free |
-| Product Hunt | RSS *(migrating)* | free |
-| YouTube | per-channel RSS | free |
+| Hacker News + Job Wire | Algolia API | free |
+| Substack | per-publication RSS | free |
+| Product Hunt | Apify | credits |
+| YouTube | OAuth subscriptions + per-channel RSS | free |
 | X / Twitter | Apify | credits |
 
 ## Layout
@@ -30,7 +30,8 @@ GitHub Actions runs it daily at 7am PT (and on demand). Only one source costs mo
 brief/
 ├── config.mjs          # topics, scoring, sources — the tuning surface
 ├── fetch.mjs           # pull sources → data/*.json
-├── classify.mjs        # Claude classifies + scores relevance + writes deks (keyword fallback in generate.mjs)
+├── classify.mjs        # Claude classifies + scores HN relevance + writes deks (keyword fallback in generate.mjs)
+├── youtube.mjs         # Claude ranks the day's videos (drops off-topic), gists each, auto-sorts channels in Notion
 ├── generate.mjs        # filter → render → out/brief.html
 ├── notion_setup.mjs    # one-time: create the Notion data layer
 ├── notion_seed.mjs     # one-time: seed X handles + Setup doc
@@ -56,7 +57,7 @@ One isolated page, **The Inference — Control**, with five databases:
 - **Inbox** — things you send in (Reels, articles, uploads) to surface/process
 - **Bookmarks** — saved reads
 - **To-dos** — tasks
-- **YouTube Channels** / **X Accounts** — the follow lists (toggle `Active` to curate)
+- **YouTube Channels** / **X Accounts** — the follow lists (toggle `Active` to curate). New YouTube subscriptions are auto-tagged `Category` (AI / Tech / CS / Other) by Claude; non-tech ones are muted automatically.
 
 Edit lists in Notion's apps; the brief reads them each morning. No code change to add/remove a source.
 
@@ -68,6 +69,6 @@ Everything lives in `config.mjs`: topic keywords + priorities + caps, scoring we
 
 ```sh
 cp .env.example .env     # add APIFY_TOKEN, ANTHROPIC_API_KEY, NOTION_API_KEY
-node brief/fetch.mjs && node brief/classify.mjs && node brief/generate.mjs
+node brief/fetch.mjs && node brief/classify.mjs && node brief/youtube.mjs && node brief/generate.mjs
 open brief/out/brief.html
 ```

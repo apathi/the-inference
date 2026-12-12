@@ -303,11 +303,11 @@ const producthunt = phRaw.map(p => ({
   sig: Math.max(6, Math.round((p.upvotes || 0) / maxUp * 100)),
 }));
 
-const ytRaw = loadItems("data/youtube.json");
+const ytRaw = loadItems("data/youtube.json").slice(0, 12);
 const maxV = Math.max(1, ...ytRaw.map(v => v.views || 0));
 const youtube = ytRaw.map(v => ({
   title: v.title, href: v.url, kicker: v.channel || "YouTube",
-  dom: v.published ? new Date(v.published).toLocaleDateString("en-US", { month: "short", day: "numeric" }) : "",
+  dom: v.gist || (v.published ? new Date(v.published).toLocaleDateString("en-US", { month: "short", day: "numeric" }) : ""),
   n1: v.views ? "▶ " + v.views.toLocaleString() : "▶ new", n2: v.views ? "views" : "",
   sig: Math.max(6, Math.round((v.views || 0) / maxV * 100)),
 }));
