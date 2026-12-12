@@ -1,84 +1,66 @@
 {
   "source": "hn.algolia.com",
   "mode": "front_page",
-  "fetched_at": "2026-12-12T07:18:13.481Z",
+  "fetched_at": "2026-12-12T15:41:43.234Z",
   "items": [
     {
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "score": 1943,
-      "comments": 935,
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "created_at": "2026-12-11T12:28:05Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50852005",
-      "type": "story"
-    },
-    {
       "title": "GPT-6.3 Astra",
-      "score": 1339,
-      "comments": 744,
+      "score": 1597,
+      "comments": 879,
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "created_at": "2026-12-11T18:57:48Z",
       "hn_url": "https://news.ycombinator.com/item?id=50857431",
       "type": "story"
     },
     {
-      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-      "score": 553,
-      "comments": 315,
-      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-      "created_at": "2026-12-11T18:09:45Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50856761",
-      "type": "story"
-    },
-    {
-      "title": "A Statement from Cryptography Researchers",
-      "score": 407,
-      "comments": 121,
-      "url": "https://cryptography-letter.ai",
-      "created_at": "2026-12-11T13:13:34Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50852427",
-      "type": "story"
-    },
-    {
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "score": 375,
-      "comments": 166,
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "created_at": "2026-12-11T21:12:51Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50859326",
-      "type": "story"
-    },
-    {
-      "title": "Jank is being renamed to ClojureNative",
-      "score": 353,
-      "comments": 68,
-      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-      "created_at": "2026-12-11T18:53:40Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50857365",
-      "type": "story"
-    },
-    {
       "title": "Portable Markdown – A PDF Alternative",
-      "score": 340,
-      "comments": 148,
+      "score": 500,
+      "comments": 224,
       "url": "https://portablemarkdown.com",
       "created_at": "2026-12-11T21:32:56Z",
       "hn_url": "https://news.ycombinator.com/item?id=50859578",
       "type": "story"
     },
     {
-      "title": "Radius",
-      "score": 275,
-      "comments": 193,
-      "url": "https://earendil.com/posts/radius/",
-      "created_at": "2026-12-11T14:57:28Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50853931",
+      "title": "A Statement from Cryptography Researchers",
+      "score": 489,
+      "comments": 149,
+      "url": "https://cryptography-letter.ai",
+      "created_at": "2026-12-11T13:13:34Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50852427",
+      "type": "story"
+    },
+    {
+      "title": "How Diplomats See the World",
+      "score": 427,
+      "comments": 97,
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "created_at": "2026-12-12T01:09:04Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50861500",
+      "type": "story"
+    },
+    {
+      "title": "Jank is being renamed to ClojureNative",
+      "score": 418,
+      "comments": 77,
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "created_at": "2026-12-11T18:53:40Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50857365",
+      "type": "story"
+    },
+    {
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "score": 417,
+      "comments": 124,
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "created_at": "2026-12-12T06:09:21Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50863065",
       "type": "story"
     },
     {
       "title": "Detecting unreported random number generation in scientific papers",
-      "score": 263,
-      "comments": 45,
+      "score": 405,
+      "comments": 112,
       "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
       "created_at": "2026-12-11T21:40:53Z",
       "hn_url": "https://news.ycombinator.com/item?id=50859662",
@@ -86,53 +68,26 @@
     },
     {
       "title": "Cosmopolitan v5.0",
-      "score": 244,
-      "comments": 53,
+      "score": 353,
+      "comments": 90,
       "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
       "created_at": "2026-12-11T23:10:41Z",
       "hn_url": "https://news.ycombinator.com/item?id=50860580",
       "type": "story"
     },
     {
-      "title": "Crush v1.0",
-      "score": 216,
-      "comments": 129,
-      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-      "created_at": "2026-12-11T18:05:42Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50856699",
-      "type": "story"
-    },
-    {
       "title": "Show HN: I built a retro game console for my kids",
-      "score": 206,
-      "comments": 49,
+      "score": 326,
+      "comments": 82,
       "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
       "created_at": "2026-12-10T14:04:33Z",
       "hn_url": "https://news.ycombinator.com/item?id=50838363",
       "type": "story"
     },
     {
-      "title": "Lean is cool, but have you heard of Dafny?",
-      "score": 201,
-      "comments": 59,
-      "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-      "created_at": "2026-12-11T17:42:32Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50856392",
-      "type": "story"
-    },
-    {
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "score": 198,
-      "comments": 39,
-      "url": "https://arxiv.org/abs/2509.24372",
-      "created_at": "2026-12-11T17:12:56Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50855968",
-      "type": "story"
-    },
-    {
       "title": "Ask HN: Technical books for learning AI?",
-      "score": 192,
-      "comments": 90,
+      "score": 284,
+      "comments": 122,
       "url": "",
       "created_at": "2026-12-11T15:57:15Z",
       "hn_url": "https://news.ycombinator.com/item?id=50854831",
@@ -140,137 +95,182 @@
     },
     {
       "title": "My bike was stolen. I tracked it down and got it back",
-      "score": 181,
-      "comments": 185,
+      "score": 270,
+      "comments": 318,
       "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
       "created_at": "2026-12-06T22:56:38Z",
       "hn_url": "https://news.ycombinator.com/item?id=50788801",
       "type": "story"
     },
     {
-      "title": "A kind thing more people should do",
-      "score": 174,
-      "comments": 46,
-      "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
-      "created_at": "2026-12-11T21:23:24Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50859459",
-      "type": "story"
-    },
-    {
-      "title": "How Diplomats See the World",
-      "score": 158,
-      "comments": 39,
-      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-      "created_at": "2026-12-12T01:09:04Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50861500",
-      "type": "story"
-    },
-    {
-      "title": "PostHog got attacked and what we're doing about it",
-      "score": 145,
-      "comments": 87,
-      "url": "https://posthog.com/blog/posthog-attack-dec-2026",
-      "created_at": "2026-12-11T22:46:00Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50860362",
-      "type": "story"
-    },
-    {
-      "title": "Drones that land on live power lines and recharge from the magnetic field",
-      "score": 144,
-      "comments": 76,
-      "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
-      "created_at": "2026-12-11T15:26:35Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50854365",
-      "type": "story"
-    },
-    {
-      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
-      "score": 97,
-      "comments": 27,
-      "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
-      "created_at": "2026-12-11T18:23:01Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50856949",
-      "type": "story"
-    },
-    {
-      "title": "TensorFlow Enters Maintenance Mode",
-      "score": 80,
-      "comments": 19,
-      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
-      "created_at": "2026-12-11T23:26:07Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50860741",
-      "type": "story"
-    },
-    {
-      "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
-      "score": 59,
-      "comments": 62,
-      "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
-      "created_at": "2026-12-09T17:17:53Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50825488",
-      "type": "story"
-    },
-    {
-      "title": "France's first electronic instrument library to open in Saint-Denis",
-      "score": 50,
-      "comments": 7,
-      "url": "https://djmag.com/news/frances-first-electronic-instrument-library-open-saint-denis",
-      "created_at": "2026-12-08T10:53:37Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50806671",
-      "type": "story"
-    },
-    {
-      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-      "score": 49,
-      "comments": 19,
-      "url": "https://eraofai.org/",
-      "created_at": "2026-12-12T01:34:36Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50861666",
-      "type": "story"
-    },
-    {
       "title": "Notes on the TRACE Act",
-      "score": 37,
-      "comments": 11,
+      "score": 211,
+      "comments": 74,
       "url": "https://neilmacintyre.com/posts/trace-act/",
       "created_at": "2026-12-12T05:16:54Z",
       "hn_url": "https://news.ycombinator.com/item?id=50862859",
       "type": "story"
     },
     {
-      "title": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
-      "score": 20,
-      "comments": 2,
-      "url": "https://blue-continuum.com/the-invention-of-immortality",
-      "created_at": "2026-12-12T02:04:11Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50861843",
+      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+      "score": 190,
+      "comments": 94,
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "created_at": "2026-12-12T10:14:16Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50864336",
       "type": "story"
     },
     {
-      "title": "Interoperable Context",
+      "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
+      "score": 177,
+      "comments": 167,
+      "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
+      "created_at": "2026-12-09T17:17:53Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50825488",
+      "type": "story"
+    },
+    {
+      "title": "What's new in TensorFlow 2.22",
+      "score": 158,
+      "comments": 40,
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "created_at": "2026-12-11T23:26:07Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50860741",
+      "type": "story"
+    },
+    {
+      "title": "What the Old Internet Was and Why It Was Better",
+      "score": 78,
+      "comments": 67,
+      "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+      "created_at": "2026-12-12T11:29:24Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50864711",
+      "type": "story"
+    },
+    {
+      "title": "Show HN: Building a Peer to Peer \"Internet\"",
+      "score": 77,
+      "comments": 44,
+      "url": "https://github.com/plainprince/pwb",
+      "created_at": "2026-12-12T10:35:10Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50864434",
+      "type": "story"
+    },
+    {
+      "title": "Majority of proposed data centres in Texas do not have customers",
+      "score": 71,
+      "comments": 30,
+      "url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
+      "created_at": "2026-12-12T11:27:47Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50864702",
+      "type": "story"
+    },
+    {
+      "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
+      "score": 45,
+      "comments": 5,
+      "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
+      "created_at": "2026-12-11T14:46:17Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50853798",
+      "type": "story"
+    },
+    {
+      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+      "score": 42,
+      "comments": 11,
+      "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+      "created_at": "2026-12-12T10:20:18Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50864368",
+      "type": "story"
+    },
+    {
+      "title": "The Swamp of Brilliant Ideas",
+      "score": 40,
+      "comments": 7,
+      "url": "https://ssg.dev/the-swamp-of-brilliant-ideas/",
+      "created_at": "2026-12-10T14:00:07Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50838312",
+      "type": "story"
+    },
+    {
+      "title": "A brief story about file formats and shipping containers",
+      "score": 39,
+      "comments": 2,
+      "url": "https://www.amplifypartners.com/blog-posts/a-brief-story-about-file-formats-and-shipping-containers",
+      "created_at": "2026-12-08T17:23:30Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50811287",
+      "type": "story"
+    },
+    {
+      "title": "Theorems That Scale",
+      "score": 35,
+      "comments": 6,
+      "url": "https://theorem.dev/blog/theorems-that-scale/",
+      "created_at": "2026-12-09T22:08:26Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50829712",
+      "type": "story"
+    },
+    {
+      "title": "Which UK city leaves you with the most money after rent?",
+      "score": 34,
+      "comments": 28,
+      "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+      "created_at": "2026-12-12T12:44:34Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50865159",
+      "type": "story"
+    },
+    {
+      "title": "What are your favorite niche books?",
+      "score": 19,
+      "comments": 13,
+      "url": "",
+      "created_at": "2026-12-12T14:19:14Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50865757",
+      "type": "story"
+    },
+    {
+      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+      "score": 14,
+      "comments": 5,
+      "url": "https://github.com/Azzurriii/egron",
+      "created_at": "2026-12-12T14:06:24Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50865651",
+      "type": "story"
+    },
+    {
+      "title": "Topology and Homotopy Groups of Spheres",
       "score": 6,
       "comments": 1,
-      "url": "https://interoperable-context.org/en/letter",
-      "created_at": "2026-12-12T05:00:39Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50862783",
+      "url": "https://tobilehman.com/math/homotopy/",
+      "created_at": "2026-12-09T21:39:32Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50829295",
       "type": "story"
     },
     {
-      "title": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
-      "score": 5,
+      "title": "Where We Live, and Where We Don't",
+      "score": 6,
       "comments": 0,
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "created_at": "2026-12-12T06:09:21Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50863065",
+      "url": "https://wherewelive.bogachev.fr/",
+      "created_at": "2026-12-12T15:10:30Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50866224",
       "type": "story"
     },
     {
-      "title": "Show HN: ExoJIT: define and run fused kernels in Python",
+      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
       "score": 4,
-      "comments": 0,
-      "url": "https://xdsl.dev/blog/2026/11/22/exojit/",
-      "created_at": "2026-12-06T22:03:40Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50788308",
+      "comments": 1,
+      "url": "https://github.com/dadanobel/ptolemy",
+      "created_at": "2026-12-12T14:46:13Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50866006",
+      "type": "story"
+    },
+    {
+      "title": "I almost got free McDonald's for life",
+      "score": 3,
+      "comments": 1,
+      "url": "https://tahag.dev/posts/mcdelivery-almost-free-order-bug",
+      "created_at": "2026-12-10T06:33:39Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50834397",
       "type": "story"
     }
   ]

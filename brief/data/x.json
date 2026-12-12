@@ -12,15 +12,141 @@
     "emollick",
     "karpathy"
   ],
-  "fetched_at": "2026-12-12T07:18:33.003Z",
+  "fetched_at": "2026-12-12T15:41:59.864Z",
   "items": [
+    {
+      "text": "RT @npew: It's been remarkable to see the bitter lesson play out for robotics over the past couple of months. 2027 will be the year the ag…",
+      "url": "https://x.com/steipete/status/2131748733012607012",
+      "timestamp": 1797083478000,
+      "favouriteCount": 0,
+      "repostCount": 15,
+      "viewCount": 4130,
+      "handle": "steipete"
+    },
+    {
+      "text": "RT @isaac_saas: I love when people say, \"I did 3 months worth of work with my agents yesterday!\" Bruh, you did 1 day's worth of work. This…",
+      "url": "https://x.com/steipete/status/2131748467488026814",
+      "timestamp": 1797083415000,
+      "favouriteCount": 0,
+      "repostCount": 267,
+      "viewCount": 3695,
+      "handle": "steipete"
+    },
+    {
+      "text": "RT @LimestoneHQ: Half the companies we talk to already fired an AI agency this year. When we open the codebase during the post-mortem, it…",
+      "url": "https://x.com/mardehaym/status/2131747035468730800",
+      "timestamp": 1797083073000,
+      "favouriteCount": 0,
+      "repostCount": 21,
+      "viewCount": 422,
+      "handle": "mardehaym"
+    },
+    {
+      "text": "RT @mardehaym: The death of bullshit companies is finally happening. For decades, consulting and outsourcing firms got paid for headcount…",
+      "url": "https://x.com/mardehaym/status/2131745172417650985",
+      "timestamp": 1797082629000,
+      "favouriteCount": 0,
+      "repostCount": 8,
+      "viewCount": 0,
+      "handle": "mardehaym"
+    },
+    {
+      "text": "RT @mardehaym: Context is 80% of whether an AI agent works in production. Get the context layer right, and you stop burning tokens on bigg…",
+      "url": "https://x.com/mardehaym/status/2131744531548938475",
+      "timestamp": 1797082476000,
+      "favouriteCount": 0,
+      "repostCount": 21,
+      "viewCount": 0,
+      "handle": "mardehaym"
+    },
+    {
+      "text": "The death of bullshit companies is finally happening. For decades, consulting and outsourcing firms got paid for headcount and political cover. AI just broke the math on both, and the new wave of vendors replacing them isn't any better: → The legacy giants. HR businesses dressed up as expertise…",
+      "url": "https://x.com/mardehaym/status/2131735874975228345",
+      "timestamp": 1797080412000,
+      "favouriteCount": 35,
+      "repostCount": 8,
+      "viewCount": 6027,
+      "handle": "mardehaym"
+    },
+    {
+      "text": "GPT 6.3 is probably the most creative model to ever exist My first impressions: https://t.co/sdH8s899uA",
+      "url": "https://x.com/gregisenberg/status/2131718236643143837",
+      "timestamp": 1797076207000,
+      "favouriteCount": 378,
+      "repostCount": 23,
+      "viewCount": 31716,
+      "handle": "gregisenberg"
+    },
+    {
+      "text": "It’s interesting that almost all the arguments being made against the open access to AI today could’ve been made about the open access to the internet in 1993. its founding fathers made it their mission to keep the internet open and accessible to everyone. “Fortunately, nobody owns the Internet,…",
+      "url": "https://x.com/Hesamation/status/2131701297053077978",
+      "timestamp": 1797072168000,
+      "favouriteCount": 55,
+      "repostCount": 7,
+      "viewCount": 2305,
+      "handle": "Hesamation"
+    },
+    {
+      "text": "United States of Anthropic https://t.co/bqZX8rW5E1",
+      "url": "https://x.com/dnapway/status/2131575918141591862",
+      "timestamp": 1797068394000,
+      "favouriteCount": 38,
+      "repostCount": 2,
+      "viewCount": 2093,
+      "handle": "Hesamation"
+    },
+    {
+      "text": "RT @claudeskills101: Most people use Claude like a search box and never find the other 14 sections of what it can do. This cheat sheet runs…",
+      "url": "https://x.com/claudeskills101/status/2131683129480130686",
+      "timestamp": 1797067837000,
+      "favouriteCount": 0,
+      "repostCount": 1,
+      "viewCount": 0,
+      "handle": "claudeskills101"
+    },
+    {
+      "text": "Context is 80% of whether an AI agent works in production. Get the context layer right, and you stop burning tokens on bigger models that miss basic business rules. Here are 6 stages of a production context layer that gets agents shipping reliable work, using one example: /1 Sources (human-owned)…",
+      "url": "https://x.com/mardehaym/status/2131664860916466001",
+      "timestamp": 1797063481000,
+      "favouriteCount": 141,
+      "repostCount": 21,
+      "viewCount": 12435,
+      "handle": "mardehaym"
+    },
+    {
+      "text": "anyone building any app with search at all should drop in @bramus' https://t.co/qfRQGcTRR9 component immediately. https://t.co/GydmDkcnJM",
+      "url": "https://x.com/swyx/status/2131660072971342019",
+      "timestamp": 1797062340000,
+      "favouriteCount": 213,
+      "repostCount": 7,
+      "viewCount": 14375,
+      "handle": "swyx"
+    },
+    {
+      "text": "Please kill this format before it spreads. _________________________________ | one line of really excited text | | | | website address with no context|",
+      "url": "https://x.com/emollick/status/2131653110409900220",
+      "timestamp": 1797060680000,
+      "favouriteCount": 230,
+      "repostCount": 6,
+      "viewCount": 24408,
+      "handle": "emollick"
+    },
+    {
+      "text": "It is a remarkable thing that we invented a scientific discovery machine just as the era of human scientific discovery was starting to wind down.",
+      "url": "https://x.com/emollick/status/2131652297524658570",
+      "timestamp": 1797060486000,
+      "favouriteCount": 621,
+      "repostCount": 66,
+      "viewCount": 22379,
+      "handle": "emollick"
+    },
     {
       "text": "RT @delitzer: TIL you can turn off the annoying ref codes appended to links when you share posts: Settings and privacy > Privacy and safet…",
       "url": "https://x.com/steipete/status/2131646106220343326",
       "timestamp": 1797059010000,
       "favouriteCount": 0,
-      "repostCount": 32,
-      "viewCount": 2336,
+      "repostCount": 86,
+      "viewCount": 5427,
       "handle": "steipete"
     },
     {
@@ -28,8 +154,8 @@
       "url": "https://x.com/swyx/status/2131620185786462399",
       "timestamp": 1797052830000,
       "favouriteCount": 0,
-      "repostCount": 3,
-      "viewCount": 709,
+      "repostCount": 4,
+      "viewCount": 1063,
       "handle": "swyx"
     },
     {
@@ -37,17 +163,17 @@
       "url": "https://x.com/mardehaym/status/2131614622356836540",
       "timestamp": 1797051504000,
       "favouriteCount": 0,
-      "repostCount": 20,
-      "viewCount": 376,
+      "repostCount": 21,
+      "viewCount": 616,
       "handle": "mardehaym"
     },
     {
       "text": "One year later exactly, Astra 6.3 in Persistent mode with the same two prompts: \"create a visually interesting shader that can run in twigl-dot-app make it like an infinite city of neo-gothic towers partially drowned in a stormy ocean with large waves\" and \"make it better\" https://t.co/k7Z0L2eUpu",
       "url": "https://x.com/emollick/status/2131606595498893821",
       "timestamp": 1797049590000,
-      "favouriteCount": 312,
-      "repostCount": 17,
-      "viewCount": 21305,
+      "favouriteCount": 681,
+      "repostCount": 30,
+      "viewCount": 44855,
       "handle": "emollick"
     },
     {
@@ -56,16 +182,16 @@
       "timestamp": 1797047768000,
       "favouriteCount": 0,
       "repostCount": 3,
-      "viewCount": 284,
+      "viewCount": 397,
       "handle": "vasuman"
     },
     {
       "text": "So the Overhang between what the current models can do as of today and how long it will be until that full capability is actually exploited in the economy has to be over a decade right now. That is, even if AI development stopped today, we would have years of massive change.",
       "url": "https://x.com/emollick/status/2131578937717539270",
       "timestamp": 1797042996000,
-      "favouriteCount": 687,
-      "repostCount": 42,
-      "viewCount": 26528,
+      "favouriteCount": 1191,
+      "repostCount": 83,
+      "viewCount": 45535,
       "handle": "emollick"
     },
     {
@@ -74,7 +200,7 @@
       "timestamp": 1797041918000,
       "favouriteCount": 0,
       "repostCount": 15,
-      "viewCount": 4345,
+      "viewCount": 5538,
       "handle": "steipete"
     },
     {
@@ -82,7 +208,7 @@
       "url": "https://x.com/vasuman/status/2131573356466200761",
       "timestamp": 1797041665000,
       "favouriteCount": 0,
-      "repostCount": 11,
+      "repostCount": 14,
       "viewCount": 0,
       "handle": "vasuman"
     },
@@ -91,8 +217,8 @@
       "url": "https://x.com/steipete/status/2131558572891000937",
       "timestamp": 1797038140000,
       "favouriteCount": 0,
-      "repostCount": 1562,
-      "viewCount": 4324,
+      "repostCount": 1620,
+      "viewCount": 5341,
       "handle": "steipete"
     },
     {
@@ -100,8 +226,8 @@
       "url": "https://x.com/steipete/status/2131558002331390062",
       "timestamp": 1797038004000,
       "favouriteCount": 0,
-      "repostCount": 244,
-      "viewCount": 4101,
+      "repostCount": 299,
+      "viewCount": 5075,
       "handle": "steipete"
     },
     {
@@ -110,7 +236,7 @@
       "timestamp": 1797037285000,
       "favouriteCount": 0,
       "repostCount": 2,
-      "viewCount": 887,
+      "viewCount": 1068,
       "handle": "swyx"
     },
     {
@@ -119,16 +245,16 @@
       "timestamp": 1797037282000,
       "favouriteCount": 0,
       "repostCount": 3,
-      "viewCount": 787,
+      "viewCount": 962,
       "handle": "swyx"
     },
     {
       "text": "Enterprise AI is anything but a solved problem. On the one hand, there’s labs you can buy models (and agent builders, and memory, and evals, and connectors, and engineers) from. On the other hand, there’s open source models that are almost good enough, and will be soon. But committing to OpenAI or…",
       "url": "https://x.com/vasuman/status/2131554735304114430",
       "timestamp": 1797037225000,
-      "favouriteCount": 53,
-      "repostCount": 3,
-      "viewCount": 3799,
+      "favouriteCount": 102,
+      "repostCount": 6,
+      "viewCount": 6055,
       "handle": "vasuman"
     },
     {
@@ -136,17 +262,17 @@
       "url": "https://x.com/steipete/status/2131554467132879122",
       "timestamp": 1797037161000,
       "favouriteCount": 0,
-      "repostCount": 86,
-      "viewCount": 4418,
+      "repostCount": 120,
+      "viewCount": 5388,
       "handle": "steipete"
     },
     {
       "text": "this is true. in just 5 MONTHS they reversed the roles of the threat and the victim. >closed models attacked HF >closed models refused to help >HF defended itself using open models >HF postmortem: open models are key to cyber defense > now they wanna restrict open models on HF…",
       "url": "https://x.com/Hesamation/status/2131541993616441705",
       "timestamp": 1797034188000,
-      "favouriteCount": 68,
-      "repostCount": 9,
-      "viewCount": 2407,
+      "favouriteCount": 183,
+      "repostCount": 39,
+      "viewCount": 4463,
       "handle": "Hesamation"
     },
     {
@@ -154,135 +280,9 @@
       "url": "https://x.com/vasuman/status/2131535639166550388",
       "timestamp": 1797032673000,
       "favouriteCount": 0,
-      "repostCount": 2,
-      "viewCount": 412,
-      "handle": "vasuman"
-    },
-    {
-      "text": "btw pls leave reviews on apple for your favorite podcasters, theres like 90 reviews between us and the top in our category and every big spike comes from a review drive",
-      "url": "https://x.com/swyx/status/2131516958864724288",
-      "timestamp": 1797028219000,
-      "favouriteCount": 32,
       "repostCount": 3,
-      "viewCount": 6147,
-      "handle": "swyx"
-    },
-    {
-      "text": "https://t.co/1eF0OXWKnv",
-      "url": "https://x.com/vasuman/status/2131514709157560367",
-      "timestamp": 1797027682000,
-      "favouriteCount": 102,
-      "repostCount": 11,
-      "viewCount": 17065,
+      "viewCount": 491,
       "handle": "vasuman"
-    },
-    {
-      "text": "persistent reasoning is way better than /goal",
-      "url": "https://x.com/steipete/status/2131510053069087090",
-      "timestamp": 1797026572000,
-      "favouriteCount": 1237,
-      "repostCount": 38,
-      "viewCount": 120721,
-      "handle": "steipete"
-    },
-    {
-      "text": "only on this website: https://t.co/r9aF6ZmJyA",
-      "url": "https://x.com/Hesamation/status/2131508608089354506",
-      "timestamp": 1797026228000,
-      "favouriteCount": 5050,
-      "repostCount": 271,
-      "viewCount": 142516,
-      "handle": "Hesamation"
-    },
-    {
-      "text": "RT @lukOlejnik: The U.S. SAFE AI Act is a de facto ban on open-weight AI models. The original creator stays fully responsible for damages,…",
-      "url": "https://x.com/Hesamation/status/2131506406713069835",
-      "timestamp": 1797025703000,
-      "favouriteCount": 0,
-      "repostCount": 782,
-      "viewCount": 427,
-      "handle": "Hesamation"
-    },
-    {
-      "text": "i asked GPT 6.3 Astra to come up with a $10M ARR business and demo it on a product that doesn’t exist. it sketched a soda can, designed the packaging, built a store, wrote this tweet and made 108 ads in 3 languages at 0:26 it catches a mistake on its own site and fixes it. https://t.co/XBjKqLYDyC",
-      "url": "https://x.com/gregisenberg/status/2131501087408407006",
-      "timestamp": 1797024435000,
-      "favouriteCount": 601,
-      "repostCount": 21,
-      "viewCount": 76713,
-      "handle": "gregisenberg"
-    },
-    {
-      "text": "RT @claudeligula: Hello, I am Dario Amodei's horse and I would like to clarify my role at Anthropic and my future role in the coming restru…",
-      "url": "https://x.com/steipete/status/2131486808538247328",
-      "timestamp": 1797021030000,
-      "favouriteCount": 0,
-      "repostCount": 2980,
-      "viewCount": 5072,
-      "handle": "steipete"
-    },
-    {
-      "text": "RT @lucasmeijer: Here’s my “cognitive ergonomics” talk I did in San Francisco. (4 ai dog years ago :)",
-      "url": "https://x.com/swyx/status/2131483414901789168",
-      "timestamp": 1797020221000,
-      "favouriteCount": 0,
-      "repostCount": 5,
-      "viewCount": 1028,
-      "handle": "swyx"
-    },
-    {
-      "text": "RT @openclaw: It's so good, even @theo likes it! 😂 Try GPT-6.3 Astra now in OpenClaw. 🦞 https://t.co/YGt5meu30E",
-      "url": "https://x.com/openclaw/status/2131479848019530056",
-      "timestamp": 1797019411000,
-      "favouriteCount": 0,
-      "repostCount": 16,
-      "viewCount": 3592,
-      "handle": "steipete"
-    },
-    {
-      "text": "RT @theo: GPT-6.3 Astra is the best model ever made. It fixed my complaints and also broke my brain. https://t.co/QBawr70SSR",
-      "url": "https://x.com/theo/status/2131469258349818179",
-      "timestamp": 1797018579000,
-      "favouriteCount": 0,
-      "repostCount": 371,
-      "viewCount": 4800,
-      "handle": "steipete"
-    },
-    {
-      "text": "RT @claudeskills101: Find your coding agent on the chart. how much are you overpaying? https://t.co/bt7igsvWYg",
-      "url": "https://x.com/claudeskills101/status/2131442381547577770",
-      "timestamp": 1797018064000,
-      "favouriteCount": 0,
-      "repostCount": 2,
-      "viewCount": 0,
-      "handle": "claudeskills101"
-    },
-    {
-      "text": "I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 & is far more pleasant. For a fun example, here it made a procedurally generated evolving fantasy city with an economy, individuals, quests, relationships & more. https://t.co/jP6jzj83xU…",
-      "url": "https://x.com/emollick/status/2131471744556802165",
-      "timestamp": 1797017439000,
-      "favouriteCount": 830,
-      "repostCount": 39,
-      "viewCount": 51540,
-      "handle": "emollick"
-    },
-    {
-      "text": "RT @general_compute: today General Compute is launching https://t.co/WsX1NUQmrO: ultrafast inference for cyber defense, built for red and b…",
-      "url": "https://x.com/vasuman/status/2131452385147158834",
-      "timestamp": 1797012823000,
-      "favouriteCount": 0,
-      "repostCount": 87,
-      "viewCount": 648,
-      "handle": "vasuman"
-    },
-    {
-      "text": "Find your coding agent on the chart. how much are you overpaying? https://t.co/bt7igsvWYg",
-      "url": "https://x.com/claudeskills101/status/2131442381547577770",
-      "timestamp": 1797010438000,
-      "favouriteCount": 9,
-      "repostCount": 2,
-      "viewCount": 3237,
-      "handle": "claudeskills101"
     }
   ]
 }

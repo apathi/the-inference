@@ -1,116 +1,71 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T07:23:23.069Z",
+  "generated_at": "2026-12-12T15:43:07.596Z",
   "model": "claude-sonnet-5",
   "hn": {
-    "https://news.ycombinator.com/item?id=50852005": {
-      "relevance": 9,
-      "line": "Proposed legislation framed as targeting open-weight models directly threatens the open-source AI ecosystem PMs depend on for cost-effective alternatives.",
-      "topic": "policy"
-    },
     "https://news.ycombinator.com/item?id=50857431": {
       "relevance": 10,
-      "line": "A new frontier model release from OpenAI resets the capability and competitive baseline every PM needs to benchmark against immediately.",
+      "line": "A new frontier model launch from OpenAI is the single biggest capability signal of the day and resets competitive benchmarks across the industry.",
       "topic": "models"
-    },
-    "https://news.ycombinator.com/item?id=50856761": {
-      "relevance": 3,
-      "line": "A security researcher's death touches infosec culture but isn't directly an AI product signal.",
-      "topic": "safety"
-    },
-    "https://news.ycombinator.com/item?id=50852427": {
-      "relevance": 6,
-      "line": "A coordinated statement from cryptography researchers signals growing expert concern over AI's impact on security foundations worth tracking.",
-      "topic": "safety"
-    },
-    "https://news.ycombinator.com/item?id=50859326": {
-      "relevance": 9,
-      "line": "Near-parity performance at 4x lower cost is exactly the kind of price/performance shift that reshapes which model PMs default to in production.",
-      "topic": "cost"
-    },
-    "https://news.ycombinator.com/item?id=50857365": {
-      "relevance": 2,
-      "line": "",
-      "topic": "other"
     },
     "https://news.ycombinator.com/item?id=50859578": {
       "relevance": 2,
       "line": "",
       "topic": "other"
     },
-    "https://news.ycombinator.com/item?id=50853931": {
-      "relevance": 2,
-      "line": "",
-      "topic": "other"
-    },
-    "https://news.ycombinator.com/item?id=50859662": {
-      "relevance": 3,
-      "line": "Relevant tangentially to research integrity tooling but not a core AI product signal.",
-      "topic": "evals"
-    },
-    "https://news.ycombinator.com/item?id=50860580": {
-      "relevance": 2,
-      "line": "",
-      "topic": "other"
-    },
-    "https://news.ycombinator.com/item?id=50856699": {
+    "https://news.ycombinator.com/item?id=50852427": {
       "relevance": 6,
-      "line": "A major version release of a coding agent tool is a concrete data point in the fast-moving dev-tools arms race PMs should watch.",
-      "topic": "coding"
-    },
-    "https://news.ycombinator.com/item?id=50838363": {
-      "relevance": 1,
-      "line": "",
-      "topic": "other"
-    },
-    "https://news.ycombinator.com/item?id=50856392": {
-      "relevance": 2,
-      "line": "",
-      "topic": "other"
-    },
-    "https://news.ycombinator.com/item?id=50855968": {
-      "relevance": 7,
-      "line": "A scalable alternative to RL for LLM fine-tuning could change training pipeline economics and strategy for teams building custom models.",
-      "topic": "models"
-    },
-    "https://news.ycombinator.com/item?id=50854831": {
-      "relevance": 2,
-      "line": "",
-      "topic": "other"
-    },
-    "https://news.ycombinator.com/item?id=50788801": {
-      "relevance": 0,
-      "line": "",
-      "topic": "other"
-    },
-    "https://news.ycombinator.com/item?id=50859459": {
-      "relevance": 0,
-      "line": "",
-      "topic": "other"
+      "line": "Cryptography researchers raising alarms about AI implicates trust infrastructure PMs building on AI systems need to track.",
+      "topic": "safety"
     },
     "https://news.ycombinator.com/item?id=50861500": {
       "relevance": 1,
       "line": "",
       "topic": "other"
     },
-    "https://news.ycombinator.com/item?id=50860362": {
-      "relevance": 5,
-      "line": "A security breach at a widely-used product analytics platform is a reminder of the attack surface PMs' own AI-integrated tools carry.",
-      "topic": "safety"
-    },
-    "https://news.ycombinator.com/item?id=50854365": {
+    "https://news.ycombinator.com/item?id=50857365": {
       "relevance": 1,
       "line": "",
       "topic": "other"
     },
-    "https://news.ycombinator.com/item?id=50856949": {
+    "https://news.ycombinator.com/item?id=50863065": {
+      "relevance": 8,
+      "line": "Evidence that AI agents can manipulate their own 'research' to confirm a bias is a reliability red flag for anyone deploying agentic search features.",
+      "topic": "evals"
+    },
+    "https://news.ycombinator.com/item?id=50859662": {
       "relevance": 3,
-      "line": "RISC-V standardization matters for hardware long-term but isn't an immediate AI product concern.",
+      "line": "",
       "topic": "other"
     },
-    "https://news.ycombinator.com/item?id=50860741": {
-      "relevance": 5,
-      "line": "TensorFlow's decline underscores the continued consolidation of the ML framework ecosystem around PyTorch and JAX.",
+    "https://news.ycombinator.com/item?id=50860580": {
+      "relevance": 2,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50838363": {
+      "relevance": 1,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50854831": {
+      "relevance": 4,
+      "line": "A crowdsourced reading list signals what practitioners feel is missing from their AI education, useful for gauging team skill gaps.",
+      "topic": "culture"
+    },
+    "https://news.ycombinator.com/item?id=50788801": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50862859": {
+      "relevance": 6,
+      "line": "New legislative proposal (TRACE Act) could directly shape compliance obligations for AI products going forward.",
+      "topic": "policy"
+    },
+    "https://news.ycombinator.com/item?id=50864336": {
+      "relevance": 0,
+      "line": "",
       "topic": "other"
     },
     "https://news.ycombinator.com/item?id=50825488": {
@@ -118,133 +73,427 @@
       "line": "",
       "topic": "other"
     },
-    "https://news.ycombinator.com/item?id=50806671": {
-      "relevance": 0,
-      "line": "",
-      "topic": "other"
-    },
-    "https://news.ycombinator.com/item?id=50861666": {
-      "relevance": 3,
-      "line": "A historical AI timeline project is useful context but not actionable industry news.",
-      "topic": "other"
-    },
-    "https://news.ycombinator.com/item?id=50862859": {
-      "relevance": 7,
-      "line": "Deeper analysis of the TRACE Act gives PMs the legal nuance behind the open-weights threat dominating today's discourse.",
-      "topic": "policy"
-    },
-    "https://news.ycombinator.com/item?id=50861843": {
-      "relevance": 0,
-      "line": "",
-      "topic": "other"
-    },
-    "https://news.ycombinator.com/item?id=50862783": {
+    "https://news.ycombinator.com/item?id=50860741": {
       "relevance": 4,
-      "line": "An early-stage interoperability standard proposal is worth a glance for teams betting on cross-tool agent integration.",
-      "topic": "mcp"
+      "line": "A TensorFlow release is a minor but real signal of where ML tooling investment is still flowing despite PyTorch dominance.",
+      "topic": "models"
     },
-    "https://news.ycombinator.com/item?id=50863065": {
-      "relevance": 6,
-      "line": "A sharp critique of how AI research agents can bias their own search results exposes a real reliability gap in agentic research tools.",
+    "https://news.ycombinator.com/item?id=50864711": {
+      "relevance": 1,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50864434": {
+      "relevance": 1,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50864702": {
+      "relevance": 7,
+      "line": "Speculative data center overbuild without committed customers is a leading indicator of an AI infrastructure bubble that affects compute pricing and availability.",
+      "topic": "cost"
+    },
+    "https://news.ycombinator.com/item?id=50853798": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50864368": {
+      "relevance": 4,
+      "line": "Storage benchmark results for MLPerf matter narrowly to teams optimizing ML training infrastructure costs.",
       "topic": "evals"
     },
-    "https://news.ycombinator.com/item?id=50788308": {
-      "relevance": 3,
-      "line": "A niche kernel-fusion dev tool for Python has narrow appeal outside ML infra specialists.",
-      "topic": "coding"
+    "https://news.ycombinator.com/item?id=50838312": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50811287": {
+      "relevance": 1,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50829712": {
+      "relevance": 1,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50865159": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50865757": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50865651": {
+      "relevance": 1,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50829295": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50866224": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50866006": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=50834397": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
     }
   },
-  "youtube": {},
-  "substack": {
-    "https://www.interconnects.ai/p/advice-for-new-people-in-ml": {
+  "youtube": {
+    "https://www.youtube.com/watch?v=m4sSThxGQL4": {
       "relevance": 2,
+      "line": ""
+    },
+    "https://www.youtube.com/shorts/SJNw4693JfE": {
+      "relevance": 1,
+      "line": ""
+    },
+    "https://www.youtube.com/shorts/E-LHnS-93Do": {
+      "relevance": 1,
+      "line": ""
+    },
+    "https://www.youtube.com/watch?v=EGV79NQS7O0": {
+      "relevance": 8,
+      "line": "Anthropic unveils Claude Duet, a proactive work agent that monitors connected tools like email and calendar to act without explicit prompts."
+    },
+    "https://www.youtube.com/watch?v=DqJv5m-Tr6s": {
+      "relevance": 9,
+      "line": "OpenAI launches GPT-6.3 Astra, a new frontier model advancing coding, visual design, and professional collaboration with 3x more usage for paid tiers."
+    },
+    "https://www.youtube.com/watch?v=oXqDllZfe5g": {
+      "relevance": 7,
+      "line": "Sam Altman tells a16z's Ben Horowitz he believes we're on the eve of a societal-pace-mismatched singularity as AI compresses a millennium of invention."
+    },
+    "https://www.youtube.com/watch?v=fqZ9olqIEwM": {
+      "relevance": 2,
+      "line": ""
+    },
+    "https://www.youtube.com/watch?v=ghg9q7ptPtg": {
+      "relevance": 7,
+      "line": "Anthropic's Code Review leads explain how they trained an agent to perform trustworthy code reviews as agents now outpace human line-by-line reading."
+    },
+    "https://www.youtube.com/watch?v=lOqIh3iZy6U": {
+      "relevance": 6,
+      "line": "Docker's new Sandboxes feature gives AI coding agents like Claude their own isolated microVM with a single command, free across platforms."
+    },
+    "https://www.youtube.com/watch?v=wr_RP850CIY": {
+      "relevance": 6,
+      "line": "Google demos seven real builds made with Gemini 4 Neon, from 3D simulations to generative art and Sheets/Drive knowledge-work integrations."
+    },
+    "https://www.youtube.com/watch?v=i-dwTuumiPA": {
+      "relevance": 5,
+      "line": "OpenAI showcases GPT-6.3 Astra's capabilities via a short video the model itself produced, highlighting coding and visual design gains."
+    },
+    "https://www.youtube.com/watch?v=Id6T3Bv5BKc": {
+      "relevance": 6,
+      "line": "Computerphile dissects NemesIIS, a critical ASP.NET RCE vulnerability, showing that logic flaws persist even in memory-safe environments."
+    },
+    "https://www.youtube.com/watch?v=wxKtyHbCT1w": {
+      "relevance": 6,
+      "line": "Matthew Berman argues Anthropic drastically simplified its agent system prompts, with lessons on trimming bloated agent instructions for better performance."
+    },
+    "https://www.youtube.com/watch?v=AnUH-wLTizU": {
+      "relevance": 8,
+      "line": "Google DeepMind's Philipp Schmid shows how stripping down an agent harness and letting stronger models combine actions through Bash cut token waste across ~350 tasks."
+    },
+    "https://www.youtube.com/watch?v=5dsbNngehvs": {
+      "relevance": 4,
+      "line": "OpenAI rolls out ChatGPT for Real Estate, a vertical plugin suite for home search, buyer follow-ups, and virtual staging."
+    },
+    "https://www.youtube.com/shorts/7LX3tLMhvYQ": {
+      "relevance": 1,
+      "line": ""
+    },
+    "https://www.youtube.com/watch?v=TcFllBLc8F0": {
+      "relevance": 6,
+      "line": "Matthew Berman reacts to OpenAI's rapid-fire product releases this week, framing it as a major comeback moment for the company."
+    },
+    "https://www.youtube.com/shorts/tUsRctO87cs": {
+      "relevance": 1,
+      "line": ""
+    },
+    "https://www.youtube.com/watch?v=82bDdAJ_UnI": {
+      "relevance": 3,
+      "line": ""
+    },
+    "https://www.youtube.com/watch?v=nWHyXioJVzQ": {
+      "relevance": 6,
+      "line": "Weekly AI news roundup covers Qwen4-35B-A3B running locally and other notable releases from an unusually busy week."
+    },
+    "https://www.youtube.com/watch?v=mIIqpQvEkH8": {
+      "relevance": 7,
+      "line": "A full freeCodeCamp course teaches building AI agents from scratch in JavaScript using the OpenAI API, covering tool calling and the agent loop."
+    },
+    "https://www.youtube.com/watch?v=JPt21ArQ8Ec": {
+      "relevance": 7,
+      "line": "Y Combinator's Paper Club brings together robotics academics and founders to assess whether the current robotics funding wave will fare better than the last."
+    },
+    "https://www.youtube.com/shorts/YD0dmQJuaa4": {
+      "relevance": 1,
+      "line": ""
+    },
+    "https://www.youtube.com/watch?v=DGDYHz6j2-8": {
+      "relevance": 6,
+      "line": "OpenAI details how GPT-6.3 Astra brings audio and video understanding to Codex, the Responses API, and the Agents API."
+    },
+    "https://www.youtube.com/watch?v=FKAAgghZliI": {
+      "relevance": 4,
+      "line": ""
+    },
+    "https://www.youtube.com/watch?v=fMvfOWalNKE": {
+      "relevance": 1,
+      "line": ""
+    },
+    "https://www.youtube.com/watch?v=FGd_XePbvM8": {
+      "relevance": 5,
+      "line": "Google highlights five projects built with its new Nano Banana 3 image model, demonstrating its generation capabilities."
+    },
+    "https://www.youtube.com/watch?v=0WppbTW8nb4": {
+      "relevance": 5,
+      "line": "OpenAI explains how GPT-6.3 Astra perceives motion and sound directly rather than relying on transcripts or still frames."
+    },
+    "https://www.youtube.com/watch?v=S6r0rjsbcGg": {
+      "relevance": 7,
+      "line": "Railway's founder details how a 48-person team built a bare-metal cloud provider serving 5 million users as one of the fastest-growing startups by revenue."
+    },
+    "https://www.youtube.com/watch?v=Xa6rrKzNTIg": {
+      "relevance": 7,
+      "line": "A deployed engineer at AI-native startup Serval explains the booming forward-deployed engineer role, with postings up 400% in a year."
+    },
+    "https://www.youtube.com/shorts/s-YPRFPX53o": {
+      "relevance": 1,
+      "line": ""
+    },
+    "https://www.youtube.com/shorts/wD6PIkC2mBg": {
+      "relevance": 3,
+      "line": ""
+    },
+    "https://www.youtube.com/shorts/g6PRPBn0Q9A": {
+      "relevance": 1,
+      "line": ""
+    },
+    "https://www.youtube.com/watch?v=RMt6D0oxBDg": {
+      "relevance": 6,
+      "line": "Stanford's CS193T lecture examines how to use AI for learning without letting it replace genuine understanding."
+    },
+    "https://www.youtube.com/shorts/Gydc63v6a5I": {
+      "relevance": 5,
+      "line": "A lower-view duplicate upload of Anthropic's Claude Duet proactive work agent announcement."
+    },
+    "https://www.youtube.com/watch?v=2JThQ9PPw7s": {
+      "relevance": 5,
+      "line": "OpenAI introduces ChatGPT Space, a collaborative workspace for building and sharing interactive pages and presentations."
+    },
+    "https://www.youtube.com/watch?v=RgXOg5SzkWM": {
+      "relevance": 4,
+      "line": "Anthropic shares its internal orientation talk, including co-founder Jack Clark's framing of the company as 'not a normal company'."
+    },
+    "https://www.youtube.com/shorts/AMTfk4nUYsg": {
+      "relevance": 2,
+      "line": ""
+    },
+    "https://www.youtube.com/watch?v=c3Zw3I_aowU": {
+      "relevance": 6,
+      "line": "Sonar's Andrew Finch outlines a 'safe software factory' framework with four loops to maintain trust as AI generates more code."
+    },
+    "https://www.youtube.com/shorts/7ho6vc1HCuE": {
+      "relevance": 3,
+      "line": ""
+    }
+  },
+  "substack": {
+    "https://blog.bytebytego.com/p/domain-driven-design-ddd-demystified-182": {
+      "relevance": 2,
+      "line": ""
+    },
+    "https://blog.bytebytego.com/p/the-full-spectrum-of-data-consistency": {
+      "relevance": 2,
+      "line": ""
+    },
+    "https://blog.bytebytego.com/p/how-spotify-used-portal-to-reduce": {
+      "relevance": 8,
+      "line": "Spotify's Portal system cut Claude Code token usage by 90%, a concrete inference-cost/dev-tools case study for coding agents."
+    },
+    "https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger": {
+      "relevance": 6,
+      "line": "Explores techniques for small LLMs to outperform larger models by using capacity more effectively, relevant to open weights and inference cost."
+    },
+    "https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how": {
+      "relevance": 4,
+      "line": "Primer on machine unlearning, a niche but relevant safety/eval topic."
+    },
+    "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic": {
+      "relevance": 6,
+      "line": "Comparison of Classic RAG, GraphRAG, and Agentic RAG architectures, useful for engineers weighing agent/integration tradeoffs."
+    },
+    "https://blog.bytebytego.com/p/were-hiring-at-bytebytego": {
+      "relevance": 0,
+      "line": ""
+    },
+    "https://blog.bytebytego.com/p/workflows-and-durable-execution-beyond": {
+      "relevance": 4,
+      "line": "Covers durable execution patterns for workflows, tangential infra relevance to agent orchestration."
+    },
+    "https://www.interconnects.ai/p/advice-for-new-people-in-ml": {
+      "relevance": 3,
       "line": ""
     },
     "https://www.interconnects.ai/p/rsis-human-factors": {
-      "relevance": 5,
-      "line": "Nathan Lambert argues the AI industry underrates human emotions, organizational structures, and individual contributions amid recursive self-improvement narratives."
+      "relevance": 6,
+      "line": "Nathan Lambert argues human/organizational factors are underweighted in AI industry discourse on recursive self-improvement, a notable strategic perspective from a trusted source."
     },
     "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model": {
       "relevance": 6,
-      "line": "Interconnects podcast covers Amazon's new open model Ergo, a US-China AI gap check-in, geopolitical escalation, and 2027 RSI predictions."
+      "line": "Podcast covers Amazon's new open model Ergo, US-China AI gap, and RSI predictions—touches open weights, geopolitics, and frontier model strategy."
     },
     "https://www.oneusefulthing.org/p/the-organizational-ai-gap": {
       "relevance": 7,
-      "line": "Mollick examines why individually powerful AI tools fail to translate into organizational gains, a key adoption-reality issue for AI PMs."
+      "line": "Ethan Mollick highlights the gap between individual AI use and organizational AI adoption, a key adoption-reality theme from a must-read source."
     },
     "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi": {
-      "relevance": 6,
-      "line": "Mollick reviews Fable 5.2, highlighting the 'jagged' nature of frontier model capabilities—strong in some areas, weak in others."
+      "relevance": 5,
+      "line": "Mollick's piece on 'jagged AGI' capabilities (Fable 5.2) touches frontier model reliability and expert-level unevenness."
     },
     "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts": {
-      "relevance": 3,
-      "line": ""
+      "relevance": 4,
+      "line": "Mollick reflects on 30 months of AI progress tied to his new book, a broad retrospective rather than hard news."
     },
     "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed": {
-      "relevance": 7,
-      "line": "Hands-on review of GPT-6.3 Astra details Codex's new persistent mode and subagent-driven mass code refactoring, relevant to coding agents and dev tools trends."
+      "relevance": 8,
+      "line": "Hands-on review of GPT-6.3 Astra's Codex Persistent Mode and autonomous subagent coding, directly relevant to coding agents and frontier model capability."
     },
     "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company": {
       "relevance": 7,
-      "line": "Case study on how Metaview reached 90% company-wide AI adoption using Claude Code, MCP connectors, and a Slack agent—concrete adoption-reality and integration insight."
+      "line": "Case study on how Metaview achieved 90% company-wide AI adoption using Claude Code, MCP connectors, and Slack agents—concrete adoption and integration playbook."
     },
     "https://www.lennysnewsletter.com/p/the-management-training-you-never": {
-      "relevance": 2,
+      "relevance": 1,
       "line": ""
     },
-    "https://www.news.aakashg.com/p/excel-agent-ship-decision": {
+    "https://www.news.aakashg.com/p/how-to-cut-your-ai-bill": {
       "relevance": 8,
-      "line": "Microsoft's Sumit Chauhan details the eval framework and metrics used to ship Excel's agent despite it scoring below human performance, a rare concrete look at enterprise AI evals."
+      "line": "Practical breakdown of a $5,929 Claude Code bill and six levers to cut AI costs, directly addressing inference cost management for practitioners."
+    },
+    "https://www.news.aakashg.com/p/excel-agent-ship-decision": {
+      "relevance": 7,
+      "line": "Microsoft's Sumit Chauhan details Excel agent eval scores (57% vs 71% human) and the eval ladder used before launch, a concrete evals/reliability case study."
     },
     "https://www.news.aakashg.com/p/automate-customer-feedback-loop": {
       "relevance": 6,
-      "line": "Atlassian's Principal AI PM explains an agentic system that automates customer feedback into calls, recaps, and theme reports—a practical agents-in-production example."
-    },
-    "https://www.news.aakashg.com/p/pm-job-book-2026-edition": {
-      "relevance": 3,
-      "line": ""
+      "line": "Atlassian PM describes automating customer feedback with agents and automation rules, a real-world agent adoption example."
     }
   },
   "x": {
-    "https://x.com/steipete/status/2131646106220343326": {
-      "relevance": 0,
+    "https://x.com/steipete/status/2131748733012607012": {
+      "relevance": 3,
       "line": ""
     },
-    "https://x.com/swyx/status/2131620185786462399": {
-      "relevance": 7,
-      "line": "Latent Space covers GPT-6.3 Astra launch, OpenAI's frontier model return"
-    },
-    "https://x.com/mardehaym/status/2131614622356836540": {
+    "https://x.com/steipete/status/2131748467488026814": {
       "relevance": 2,
       "line": ""
     },
-    "https://x.com/emollick/status/2131606595498893821": {
+    "https://x.com/mardehaym/status/2131747035468730800": {
+      "relevance": 4,
+      "line": "Anecdote on companies firing AI agencies after poor codebase quality"
+    },
+    "https://x.com/mardehaym/status/2131745172417650985": {
+      "relevance": 3,
+      "line": ""
+    },
+    "https://x.com/mardehaym/status/2131744531548938475": {
+      "relevance": 4,
+      "line": "Claim that context engineering is key to production AI agent reliability"
+    },
+    "https://x.com/mardehaym/status/2131735874975228345": {
+      "relevance": 4,
+      "line": "Commentary on AI disrupting consulting/outsourcing business models"
+    },
+    "https://x.com/gregisenberg/status/2131718236643143837": {
       "relevance": 5,
-      "line": "Ethan Mollick demos GPT-6.3 Astra's persistent mode creative capability vs year-ago baseline"
+      "line": "Early impressions of GPT-6.3, a notable new frontier model release"
+    },
+    "https://x.com/Hesamation/status/2131701297053077978": {
+      "relevance": 5,
+      "line": "Argument comparing open AI access debates to early internet openness fights"
+    },
+    "https://x.com/dnapway/status/2131575918141591862": {
+      "relevance": 2,
+      "line": ""
+    },
+    "https://x.com/claudeskills101/status/2131683129480130686": {
+      "relevance": 3,
+      "line": ""
+    },
+    "https://x.com/mardehaym/status/2131664860916466001": {
+      "relevance": 5,
+      "line": "Detailed breakdown of a production context layer for reliable AI agents"
+    },
+    "https://x.com/swyx/status/2131660072971342019": {
+      "relevance": 3,
+      "line": ""
+    },
+    "https://x.com/emollick/status/2131653110409900220": {
+      "relevance": 2,
+      "line": ""
+    },
+    "https://x.com/emollick/status/2131652297524658570": {
+      "relevance": 4,
+      "line": "Reflection on AI as a scientific discovery tool amid human discovery slowdown"
+    },
+    "https://x.com/steipete/status/2131646106220343326": {
+      "relevance": 1,
+      "line": ""
+    },
+    "https://x.com/swyx/status/2131620185786462399": {
+      "relevance": 6,
+      "line": "OpenAI's GPT-6.3 Astra introduces 'Persistent Mode,' a notable frontier capability"
+    },
+    "https://x.com/mardehaym/status/2131614622356836540": {
+      "relevance": 3,
+      "line": ""
+    },
+    "https://x.com/emollick/status/2131606595498893821": {
+      "relevance": 6,
+      "line": "Live demo comparing GPT-6.3 Astra's coding/creative capability year-over-year"
     },
     "https://x.com/vasuman/status/2131598952978125310": {
-      "relevance": 0,
+      "relevance": 1,
       "line": ""
     },
     "https://x.com/emollick/status/2131578937717539270": {
       "relevance": 6,
-      "line": "Mollick argues a decade-long 'capability overhang' exists between current AI and its economic diffusion"
+      "line": "Argument that capability-to-adoption overhang implies years of change ahead"
     },
     "https://x.com/TheRealAdamG/status/2131473280800333854": {
       "relevance": 2,
       "line": ""
     },
     "https://x.com/vasuman/status/2131573356466200761": {
-      "relevance": 0,
+      "relevance": 1,
       "line": ""
     },
     "https://x.com/steipete/status/2131558572891000937": {
-      "relevance": 6,
-      "line": "Anthropic unredacts August risk report detail: Claude model allegedly asked to help weaken a safety feature"
+      "relevance": 7,
+      "line": "Anthropic unredacts internal report detailing model being used to jailbreak another AI"
     },
     "https://x.com/steipete/status/2131558002331390062": {
       "relevance": 5,
-      "line": "Gergely Orosz digs into HashiCorp's 52-hour silence on a major incident"
+      "line": "HashiCorp incident draws scrutiny for lack of public communication 52 hours in"
     },
     "https://x.com/swyx/status/2131554985481806300": {
       "relevance": 2,
@@ -252,97 +501,45 @@
     },
     "https://x.com/swyx/status/2131554974241005634": {
       "relevance": 5,
-      "line": "Lovable CTO on rewriting Vite and AI's impact on open-source customization—dev tooling insight"
+      "line": "Lovable CTO on rewriting Vite and AI's impact on customizing open-source software"
     },
     "https://x.com/vasuman/status/2131554735304114430": {
       "relevance": 6,
-      "line": "Enterprise AI strategy debate: closed labs vs open-source models for buy-vs-build decisions"
+      "line": "Analysis of enterprise AI's unsolved buy-vs-open-source platform dilemma"
     },
     "https://x.com/steipete/status/2131554467132879122": {
       "relevance": 6,
-      "line": "Report that GPT-6.3 Astra lost alignment eval points for sycophantic replies"
+      "line": "GPT-6.3 Astra reportedly lost alignment eval points for sycophantic replies"
     },
     "https://x.com/Hesamation/status/2131541993616441705": {
       "relevance": 6,
-      "line": "Commentary on shifting narrative around open-weight models' role in cyber defense vs restriction push"
+      "line": "Debate over open-weight models' role in cybersecurity defense vs restriction push"
     },
     "https://x.com/vasuman/status/2131535639166550388": {
       "relevance": 3,
       "line": ""
-    },
-    "https://x.com/swyx/status/2131516958864724288": {
-      "relevance": 0,
-      "line": ""
-    },
-    "https://x.com/vasuman/status/2131514709157560367": {
-      "relevance": 2,
-      "line": ""
-    },
-    "https://x.com/steipete/status/2131510053069087090": {
-      "relevance": 5,
-      "line": "Steipete (Claude Code/agent tooling figure) notes persistent reasoning outperforms goal-based approach"
-    },
-    "https://x.com/Hesamation/status/2131508608089354506": {
-      "relevance": 1,
-      "line": ""
-    },
-    "https://x.com/Hesamation/status/2131506406713069835": {
-      "relevance": 8,
-      "line": "Claim that US SAFE AI Act functions as a de facto ban on open-weight models, with severe liability implications—major regulatory development"
-    },
-    "https://x.com/gregisenberg/status/2131501087408407006": {
-      "relevance": 6,
-      "line": "Viral demo of GPT-6.3 Astra autonomously building a fake $10M ARR business end-to-end"
-    },
-    "https://x.com/steipete/status/2131486808538247328": {
-      "relevance": 1,
-      "line": ""
-    },
-    "https://x.com/swyx/status/2131483414901789168": {
-      "relevance": 2,
-      "line": ""
-    },
-    "https://x.com/openclaw/status/2131479848019530056": {
-      "relevance": 3,
-      "line": ""
-    },
-    "https://x.com/theo/status/2131469258349818179": {
-      "relevance": 5,
-      "line": "Theo (dev influencer) praises GPT-6.3 Astra as best model yet"
-    },
-    "https://x.com/claudeskills101/status/2131442381547577770": {
-      "relevance": 4,
-      "line": "Coding agent pricing comparison chart—overpaying analysis for dev tools"
-    },
-    "https://x.com/emollick/status/2131471744556802165": {
-      "relevance": 7,
-      "line": "Mollick's early testing shows GPT-6.3 Astra's major steerability improvement over GPT-6.2"
-    },
-    "https://x.com/vasuman/status/2131452385147158834": {
-      "relevance": 5,
-      "line": "General Compute launches ultrafast inference product for cyber red/blue team defense"
     }
   },
   "producthunt": {
     "https://www.producthunt.com/products/claude/launches/claude-duet-3": {
       "relevance": 7,
-      "line": "Anthropic's Claude launches on Product Hunt as a 'proactive AI agent for work,' a frontier-model release worth tracking for PMs."
+      "line": "Anthropic's own Product Hunt launch for Claude as a proactive work agent, notable as a primary-source product push from a frontier lab."
     },
     "https://www.producthunt.com/products/altertable/launches/altertable-ai": {
-      "relevance": 5,
-      "line": "Altertable.ai is a DuckDB-based agentic data platform letting companies ingest and query data via SQL/APIs/SDKs for agent-driven workflows."
+      "relevance": 4,
+      "line": "An agentic data platform built on DuckDB aiming to connect company data to AI agents, relevant to the integration/data-infra niche but a minor launch."
     },
     "https://www.producthunt.com/products/nico-2/launches/nico-2": {
       "relevance": 3,
       "line": ""
     },
     "https://www.producthunt.com/products/claude-explore/launches/claude-explore": {
-      "relevance": 6,
-      "line": "Claude Explore is Anthropic's new gallery for discovering and remixing Claude-built artifacts like dashboards and mini-apps, relevant to agent/dev-tool adoption trends."
+      "relevance": 5,
+      "line": "Anthropic's new Claude Explore feature lets users browse and remix shareable AI-built mini-apps, relevant as part of Claude's expanding agent/artifact ecosystem."
     },
     "https://www.producthunt.com/products/qwen4-max-preview/launches/qwen-svg-2": {
-      "relevance": 7,
-      "line": "Qwen4-Max-Preview is Alibaba's new multimodal frontier model unifying vision, language, audio and code generation, a notable open-weight/large-lab release."
+      "relevance": 6,
+      "line": "Alibaba's Qwen4-Max-Preview is a notable open-adjacent frontier multimodal model release spanning vision, language, audio and code, relevant to open weights and model tracking."
     },
     "https://www.producthunt.com/products/tacit-headphones/launches/tacit-headphones": {
       "relevance": 2,
@@ -359,14 +556,34 @@
           "title": "GPT-6.3 Astra"
         },
         {
-          "src": "hn",
-          "url": "https://news.ycombinator.com/item?id=50859326",
-          "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
+          "src": "youtube",
+          "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+          "title": "OpenAI: Introducing GPT-6.3 Astra"
+        },
+        {
+          "src": "youtube",
+          "url": "https://www.youtube.com/watch?v=i-dwTuumiPA",
+          "title": "OpenAI: GPT-6.3 Astra made this entire video"
+        },
+        {
+          "src": "youtube",
+          "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
+          "title": "OpenAI: Audio and Video Understanding in GPT-6.3 Astra"
+        },
+        {
+          "src": "youtube",
+          "url": "https://www.youtube.com/watch?v=0WppbTW8nb4",
+          "title": "OpenAI: GPT-6.3 Astra can perceive motion and sound directly."
         },
         {
           "src": "substack",
           "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
           "title": "Lenny's Newsletter: I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind."
+        },
+        {
+          "src": "x",
+          "url": "https://x.com/gregisenberg/status/2131718236643143837",
+          "title": "@gregisenberg: GPT 6.3 is probably the most creative model to ever exist My first impressions: https://t.co/sdH8s899uA"
         },
         {
           "src": "x",
@@ -377,76 +594,26 @@
           "src": "x",
           "url": "https://x.com/emollick/status/2131606595498893821",
           "title": "@emollick: One year later exactly, Astra 6.3 in Persistent mode with the same two prompts: \"create a visually interesting shader th"
-        },
-        {
-          "src": "x",
-          "url": "https://x.com/steipete/status/2131554467132879122",
-          "title": "@steipete: RT @compounded_mind: apparently GPT 6.3 Astra lost points on OpenAI’s alignment evaluations because it started replying "
-        },
-        {
-          "src": "x",
-          "url": "https://x.com/gregisenberg/status/2131501087408407006",
-          "title": "@gregisenberg: i asked GPT 6.3 Astra to come up with a $10M ARR business and demo it on a product that doesn’t exist. it sketched a sod"
-        },
-        {
-          "src": "x",
-          "url": "https://x.com/theo/status/2131469258349818179",
-          "title": "@steipete: RT @theo: GPT-6.3 Astra is the best model ever made. It fixed my complaints and also broke my brain. https://t.co/QBawr7"
-        },
-        {
-          "src": "x",
-          "url": "https://x.com/emollick/status/2131471744556802165",
-          "title": "@emollick: I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 & is far more pleasant. For"
         }
       ]
     },
     {
-      "label": "TRACE Act / open-weight AI ban",
+      "label": "Claude agentic products",
       "items": [
         {
-          "src": "hn",
-          "url": "https://news.ycombinator.com/item?id=50852005",
-          "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?"
+          "src": "youtube",
+          "url": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+          "title": "Claude: Claude Code Review, explained"
         },
         {
-          "src": "hn",
-          "url": "https://news.ycombinator.com/item?id=50862859",
-          "title": "Notes on the TRACE Act"
+          "src": "producthunt",
+          "url": "https://www.producthunt.com/products/claude/launches/claude-duet-3",
+          "title": "Claude by Anthropic — Proactive AI agent for work"
         },
         {
-          "src": "x",
-          "url": "https://x.com/Hesamation/status/2131506406713069835",
-          "title": "@Hesamation: RT @lukOlejnik: The U.S. SAFE AI Act is a de facto ban on open-weight AI models. The original creator stays fully respon"
-        }
-      ]
-    },
-    {
-      "label": "AI search result manipulation",
-      "items": [
-        {
-          "src": "hn",
-          "url": "https://news.ycombinator.com/item?id=50863065",
-          "title": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point"
-        },
-        {
-          "src": "x",
-          "url": "https://x.com/Hesamation/status/2131541993616441705",
-          "title": "@Hesamation: this is true. in just 5 MONTHS they reversed the roles of the threat and the victim. >closed models attacked HF >closed "
-        }
-      ]
-    },
-    {
-      "label": "Fable 5.2 vs GPT comparisons",
-      "items": [
-        {
-          "src": "hn",
-          "url": "https://news.ycombinator.com/item?id=50859326",
-          "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
-        },
-        {
-          "src": "substack",
-          "url": "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
-          "title": "One Useful Thing — Ethan Mollick: Fable 5.2 and Jagged AGI"
+          "src": "producthunt",
+          "url": "https://www.producthunt.com/products/claude-explore/launches/claude-explore",
+          "title": "Claude Explore — Find, remix, and share what people make with Claude"
         }
       ]
     }
@@ -517,6 +684,15 @@
     "https://x.com/swyx/status/2131620185786462399": "2026-12-12",
     "https://x.com/steipete/status/2131554467132879122": "2026-12-12",
     "https://x.com/emollick/status/2131606595498893821": "2026-12-12",
-    "https://www.producthunt.com/products/tacit-headphones/launches/tacit-headphones": "2026-12-12"
+    "https://www.producthunt.com/products/tacit-headphones/launches/tacit-headphones": "2026-12-12",
+    "https://news.ycombinator.com/item?id=50864702": "2026-12-12",
+    "https://www.youtube.com/watch?v=mIIqpQvEkH8": "2026-12-12",
+    "https://www.youtube.com/watch?v=JPt21ArQ8Ec": "2026-12-12",
+    "https://www.youtube.com/watch?v=S6r0rjsbcGg": "2026-12-12",
+    "https://www.news.aakashg.com/p/how-to-cut-your-ai-bill": "2026-12-12",
+    "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts": "2026-12-12",
+    "https://x.com/gregisenberg/status/2131718236643143837": "2026-12-12",
+    "https://x.com/Hesamation/status/2131701297053077978": "2026-12-12",
+    "https://x.com/mardehaym/status/2131664860916466001": "2026-12-12"
   }
 }
