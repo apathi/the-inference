@@ -26,7 +26,7 @@ function envVal(key){
 const APIFY_TOKEN = envVal("APIFY_TOKEN");
 const NOTION_KEY = envVal("NOTION_API_KEY");
 
-async function getJSON(url, opts){ const r = await fetch(url, opts); if (!r.ok) throw new Error(`HTTP ${r.status} ${url.slice(0, 70)}`); return r.json(); }
+async function getJSON(url, opts){ const r = await fetch(url, opts); if (!r.ok) throw new Error(`HTTP ${r.status} ${url.slice(0, 55)} — ${(await r.text()).replace(/\s+/g, " ").slice(0, 200)}`); return r.json(); }
 async function getText(url){ const r = await fetch(url); if (!r.ok) throw new Error(`HTTP ${r.status} ${url.slice(0, 70)}`); return r.text(); }
 
 async function runActor(actorId, input){
