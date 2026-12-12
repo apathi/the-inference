@@ -1,31 +1,31 @@
 {
   "source": "maximedupre~product-hunt-scraper",
-  "fetched_at": "2026-12-12T04:15:34.675Z",
+  "fetched_at": "2026-12-12T07:22:41.615Z",
   "items": [
-    {
-      "name": "Altertable.ai",
-      "tagline": "The agentic platform that puts your company data to work",
-      "url": "https://www.producthunt.com/products/altertable/launches/altertable-ai",
-      "upvotes": 320,
-      "comments": 84,
-      "rank": 1,
-      "description": "Altertable is an AI-native data platform built on DuckDB for agents, apps, and humans. Ingest records and files through SQL, APIs, or existing pipelines. Capture product events with SDKs, and send logs, traces, and metrics through OpenTelemetry. Federate queries across your databases, warehouses, and S3 buckets, leaving the data where it lives. Join ingested and external data with the same SQL engine. Add metrics, semantic models, and docs as shared context for agents and humans."
-    },
     {
       "name": "Claude by Anthropic",
       "tagline": "Proactive AI agent for work",
       "url": "https://www.producthunt.com/products/claude/launches/claude-duet-3",
-      "upvotes": 315,
-      "comments": 21,
-      "rank": 2,
+      "upvotes": 334,
+      "comments": 23,
+      "rank": 1,
       "description": "We're an AI research company that builds reliable, interpretable, and steerable AI systems. Our first product is Claude, an AI assistant for tasks at any scale."
+    },
+    {
+      "name": "Altertable.ai",
+      "tagline": "The agentic platform that puts your company data to work",
+      "url": "https://www.producthunt.com/products/altertable/launches/altertable-ai",
+      "upvotes": 329,
+      "comments": 90,
+      "rank": 2,
+      "description": "Altertable is an AI-native data platform built on DuckDB for agents, apps, and humans. Ingest records and files through SQL, APIs, or existing pipelines. Capture product events with SDKs, and send logs, traces, and metrics through OpenTelemetry. Federate queries across your databases, warehouses, and S3 buckets, leaving the data where it lives. Join ingested and external data with the same SQL engine. Add metrics, semantic models, and docs as shared context for agents and humans."
     },
     {
       "name": "Nico",
       "tagline": "AI desktop buddy. Share your screen, talk about anything.",
       "url": "https://www.producthunt.com/products/nico-2/launches/nico-2",
-      "upvotes": 252,
-      "comments": 44,
+      "upvotes": 303,
+      "comments": 50,
       "rank": 3,
       "description": "Nico is your AI desktop buddy on Mac. Share your screen, talk about anything. She sees what you're working on, points things out, and is always up for a chat. Hold a key and ask, circle what you mean, or drop a file on her. No copy-pasting, no explaining, no prompts to write."
     },
@@ -33,8 +33,8 @@
       "name": "Claude Explore",
       "tagline": "Find, remix, and share what people make with Claude",
       "url": "https://www.producthunt.com/products/claude-explore/launches/claude-explore",
-      "upvotes": 189,
-      "comments": 5,
+      "upvotes": 198,
+      "comments": 6,
       "rank": 4,
       "description": "Explore is a new home for artifacts: the dashboards, calculators, trackers and mini-apps people build just by describing them to Claude. Browse what coworkers have shared on your company's page, or a hand-picked public gallery from Anthropic staff and invited creators. Found something close to what you need? Hit \"Make your own\" for a private copy, then tell Claude what to change. No code required. In beta on web and desktop."
     },
@@ -42,19 +42,19 @@
       "name": "Qwen4-Max-Preview",
       "tagline": "Unified Vision, Language & Audio Generation Through Code",
       "url": "https://www.producthunt.com/products/qwen4-max-preview/launches/qwen-svg-2",
-      "upvotes": 129,
+      "upvotes": 134,
       "comments": 2,
       "rank": 5,
       "description": "Qwen4-Max-Preview is Alibaba’s advanced AI model designed for complex reasoning, coding, and multimodal understanding. It helps developers and creators work with text, images, video, and AI-powered tools through a unified AI experience."
     },
     {
-      "name": "Hronika",
-      "tagline": "Version control for AI agents",
-      "url": "https://www.producthunt.com/products/hronika/launches/hronika",
-      "upvotes": 116,
-      "comments": 21,
+      "name": "Tacit Headphones",
+      "tagline": "Headphones that turn silently mouthed words into AI prompts",
+      "url": "https://www.producthunt.com/products/tacit-headphones/launches/tacit-headphones",
+      "upvotes": 119,
+      "comments": 5,
       "rank": 6,
-      "description": "Hronika saves every inference and tool call as a checkpoint. If your agent’s context gets messy or too long, you can step back to an earlier checkpoint."
+      "description": "Tacit makes over-ear headphones with Silent Speech: you mouth words without sound, and radio sensors in each earcup detect lip, tongue and jaw movement and turn it into text, an AI prompt or a command. They also have ANC, transparency mode, 38 mm drivers and Bluetooth 5.4. The Founder Edition is $499, with a $99 refundable deposit. Shipping is planned for fall 2027, to the continental U.S. only."
     }
   ]
 }
