@@ -43,6 +43,7 @@ jobs:
         run: |
           mkdir -p _site
           cp brief/out/brief.html _site/index.html
+          cp brief/privacy.html _site/privacy.html
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
