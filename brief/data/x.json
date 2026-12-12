@@ -1,15 +1,288 @@
 {
-  "source": "scraper_one/x-profile-posts-scraper",
-  "fetched_at": "2026-12-09T04:30:35Z",
+  "source": "altimis~scweet",
+  "handles": [
+    "steipete",
+    "gregisenberg",
+    "claudeskills101",
+    "Hesamation",
+    "mardehaym",
+    "vasuman",
+    "AndrewYNg",
+    "swyx",
+    "emollick",
+    "karpathy"
+  ],
+  "fetched_at": "2026-12-12T04:03:39.765Z",
   "items": [
-    {"text":"Every house with kids has one person who remembers everything. A sociologist broke that mental load into four steps: notice, weigh options, decide, follow up. What caught my eye about SuperNori: the agent got its own email, phone, computer and wallet — so it does the noticing and following-up. 200K+ families, 93% subscribe. The family agent that wins is whichever gets the school emails first.","url":"https://x.com/aakashgupta/status/2130469504430006418","timestamp":1796778486000,"favouriteCount":8,"repostCount":1,"viewCount":3091,"handle":"aakashgupta"},
-    {"text":"What is happening in math is certainly a von Neumann Singularity (accelerating change that breaks old human ways of working) & seems to be a Vingean Singularity too: proofs we can verify but not understand. What fields are next? When?","url":"https://x.com/emollick/status/2130195896524836962","timestamp":1796713253000,"favouriteCount":2477,"repostCount":215,"viewCount":150047,"handle":"emollick"},
-    {"text":"I haven't seen enough discussion on the introduction of inline experiences in answers from ChatGPT, Claude, and Gemini. Little graphical simulations to illustrate points was a long-time pedagogical dream, but now it is just normal.","url":"https://x.com/emollick/status/2129688734102913200","timestamp":1796592336000,"favouriteCount":974,"repostCount":54,"viewCount":59564,"handle":"emollick"},
-    {"text":"Deep Dive on Grok Bot 1.0: what happens when everyone on the team gets a bot. Tell your bot to go talk to a coworker's bot in Slack, figure out the change, and come back with a PR. 11,000 PRs in a month, maybe <20% were new features.","url":"https://x.com/swyx/status/2128724609763877013","timestamp":1796362471000,"favouriteCount":946,"repostCount":89,"viewCount":273052,"handle":"swyx"},
-    {"text":"Frustrating thing about Google is they have a mix of models everywhere in their products, all in different harnesses, mostly unidentified. Means people don't get to see the frontier — they hit some bit of Gemini 3 Flash or old Gemini Live embedded somewhere.","url":"https://x.com/emollick/status/2129415167314370846","timestamp":1796527113000,"favouriteCount":929,"repostCount":13,"viewCount":84173,"handle":"emollick"},
-    {"text":"The two curves I think about every time I see arguments about building narrow solutions around the cheapest AI model that can do the work today: intelligence lowers your error rate (compounds over long tasks), and models get ~13× cheaper/year. Don't extrapolate today's cost trade-off forward.","url":"https://x.com/emollick/status/2129636554201022496","timestamp":1796579895000,"favouriteCount":540,"repostCount":53,"viewCount":51419,"handle":"emollick"},
-    {"text":"New paper from our Lab: after six months studying scaffolding to let AI make games, AIs got good enough that our work wasn't needed. Our first Pre-Obsoleted Report of promising research lapped by AI.","url":"https://x.com/emollick/status/2130337565706420430","timestamp":1796747030000,"favouriteCount":531,"repostCount":39,"viewCount":44983,"handle":"emollick"},
-    {"text":"The Case for AI Systems Engineering. 'Software is solved' / 'Taste is the bottleneck' — cool but fundamentally unserious! AI Engineering needs a systems approach, the way ML Engineering built real credibility over time.","url":"https://x.com/swyx/status/2129719320594812968","timestamp":1796599628000,"favouriteCount":331,"repostCount":20,"viewCount":28562,"handle":"swyx"},
-    {"text":"Personal field notes from AIE + NeurIPS Sydney 2026: 42% more submissions than 2025; big move from RL papers back to fundamentals (architectures, pretraining, interpretability); DeepSeek dominance; benchmarks moving public→private. 'What's next for agents' — bots and engines.","url":"https://x.com/swyx/status/2130021565748429019","timestamp":1796671689000,"favouriteCount":217,"repostCount":15,"viewCount":27159,"handle":"swyx"}
+    {
+      "text": "RT @EXM7777: this is a VERY important read",
+      "url": "https://x.com/vasuman/status/2131598952978125310",
+      "timestamp": 1797047768000,
+      "favouriteCount": 0,
+      "repostCount": 1,
+      "viewCount": 139,
+      "handle": "vasuman"
+    },
+    {
+      "text": "So the Overhang between what the current models can do as of today and how long it will be until that full capability is actually exploited in the economy has to be over a decade right now. That is, even if AI development stopped today, we would have years of massive change.",
+      "url": "https://x.com/emollick/status/2131578937717539270",
+      "timestamp": 1797042996000,
+      "favouriteCount": 368,
+      "repostCount": 24,
+      "viewCount": 14559,
+      "handle": "emollick"
+    },
+    {
+      "text": "RT @TheRealAdamG: This is an o3 moment for me. https://t.co/woPJWiACmF",
+      "url": "https://x.com/TheRealAdamG/status/2131473280800333854",
+      "timestamp": 1797041918000,
+      "favouriteCount": 0,
+      "repostCount": 14,
+      "viewCount": 3316,
+      "handle": "steipete"
+    },
+    {
+      "text": "RT @vasuman: https://t.co/1eF0OXWKnv",
+      "url": "https://x.com/vasuman/status/2131573356466200761",
+      "timestamp": 1797041665000,
+      "favouriteCount": 0,
+      "repostCount": 10,
+      "viewCount": 0,
+      "handle": "vasuman"
+    },
+    {
+      "text": "RT @dummerspast39: Anthropic just unredacted a story from their August risk report. Anthropic asked Claude Mythos Preview to help nerf Fab…",
+      "url": "https://x.com/steipete/status/2131558572891000937",
+      "timestamp": 1797038140000,
+      "favouriteCount": 0,
+      "repostCount": 1523,
+      "viewCount": 3523,
+      "handle": "steipete"
+    },
+    {
+      "text": "RT @GergelyOrosz: Well, if you want to know why HashiCorp is issuing zero public updates 52 hours into this incident, I have the details:…",
+      "url": "https://x.com/steipete/status/2131558002331390062",
+      "timestamp": 1797038004000,
+      "favouriteCount": 0,
+      "repostCount": 213,
+      "viewCount": 3360,
+      "handle": "steipete"
+    },
+    {
+      "text": "RT @OdeDevs: Great engineers tend to get grossed out when they first think of a \"services business\". Ode CTO Eddie Siegel felt the same w…",
+      "url": "https://x.com/swyx/status/2131554985481806300",
+      "timestamp": 1797037285000,
+      "favouriteCount": 0,
+      "repostCount": 2,
+      "viewCount": 738,
+      "handle": "swyx"
+    },
+    {
+      "text": "RT @clipsbyaditi: Lovable CTO Fabian : Why we rewrote Vite in a week, and why AI is about to change how companies customize open-source sof…",
+      "url": "https://x.com/swyx/status/2131554974241005634",
+      "timestamp": 1797037282000,
+      "favouriteCount": 0,
+      "repostCount": 2,
+      "viewCount": 640,
+      "handle": "swyx"
+    },
+    {
+      "text": "Enterprise AI is anything but a solved problem. On the one hand, there’s labs you can buy models (and agent builders, and memory, and evals, and connectors, and engineers) from. On the other hand, there’s open source models that are almost good enough, and will be soon. But committing to OpenAI or…",
+      "url": "https://x.com/vasuman/status/2131554735304114430",
+      "timestamp": 1797037225000,
+      "favouriteCount": 37,
+      "repostCount": 1,
+      "viewCount": 2706,
+      "handle": "vasuman"
+    },
+    {
+      "text": "RT @compounded_mind: apparently GPT 6.3 Astra lost points on OpenAI’s alignment evaluations because it started replying to users with “got…",
+      "url": "https://x.com/steipete/status/2131554467132879122",
+      "timestamp": 1797037161000,
+      "favouriteCount": 0,
+      "repostCount": 74,
+      "viewCount": 3658,
+      "handle": "steipete"
+    },
+    {
+      "text": "this is true. in just 5 MONTHS they reversed the roles of the threat and the victim. >closed models attacked HF >closed models refused to help >HF defended itself using open models >HF postmortem: open models are key to cyber defense > now they wanna restrict open models on HF…",
+      "url": "https://x.com/Hesamation/status/2131541993616441705",
+      "timestamp": 1797034188000,
+      "favouriteCount": 34,
+      "repostCount": 5,
+      "viewCount": 1842,
+      "handle": "Hesamation"
+    },
+    {
+      "text": "RT @eptwts: it's insane how companies aren't even a little hesitant to lock themselves into one platform... you should own all your data &…",
+      "url": "https://x.com/vasuman/status/2131535639166550388",
+      "timestamp": 1797032673000,
+      "favouriteCount": 0,
+      "repostCount": 2,
+      "viewCount": 362,
+      "handle": "vasuman"
+    },
+    {
+      "text": "btw pls leave reviews on apple for your favorite podcasters, theres like 90 reviews between us and the top in our category and every big spike comes from a review drive",
+      "url": "https://x.com/swyx/status/2131516958864724288",
+      "timestamp": 1797028219000,
+      "favouriteCount": 26,
+      "repostCount": 3,
+      "viewCount": 5484,
+      "handle": "swyx"
+    },
+    {
+      "text": "https://t.co/1eF0OXWKnv",
+      "url": "https://x.com/vasuman/status/2131514709157560367",
+      "timestamp": 1797027682000,
+      "favouriteCount": 82,
+      "repostCount": 10,
+      "viewCount": 12210,
+      "handle": "vasuman"
+    },
+    {
+      "text": "persistent reasoning is way better than /goal",
+      "url": "https://x.com/steipete/status/2131510053069087090",
+      "timestamp": 1797026572000,
+      "favouriteCount": 979,
+      "repostCount": 30,
+      "viewCount": 97638,
+      "handle": "steipete"
+    },
+    {
+      "text": "only on this website: https://t.co/r9aF6ZmJyA",
+      "url": "https://x.com/Hesamation/status/2131508608089354506",
+      "timestamp": 1797026228000,
+      "favouriteCount": 3953,
+      "repostCount": 216,
+      "viewCount": 113019,
+      "handle": "Hesamation"
+    },
+    {
+      "text": "RT @lukOlejnik: The U.S. SAFE AI Act is a de facto ban on open-weight AI models. The original creator stays fully responsible for damages,…",
+      "url": "https://x.com/Hesamation/status/2131506406713069835",
+      "timestamp": 1797025703000,
+      "favouriteCount": 0,
+      "repostCount": 732,
+      "viewCount": 388,
+      "handle": "Hesamation"
+    },
+    {
+      "text": "i asked GPT 6.3 Astra to come up with a $10M ARR business and demo it on a product that doesn’t exist. it sketched a soda can, designed the packaging, built a store, wrote this tweet and made 108 ads in 3 languages at 0:26 it catches a mistake on its own site and fixes it. https://t.co/XBjKqLYDyC",
+      "url": "https://x.com/gregisenberg/status/2131501087408407006",
+      "timestamp": 1797024435000,
+      "favouriteCount": 524,
+      "repostCount": 18,
+      "viewCount": 68264,
+      "handle": "gregisenberg"
+    },
+    {
+      "text": "RT @claudeligula: Hello, I am Dario Amodei's horse and I would like to clarify my role at Anthropic and my future role in the coming restru…",
+      "url": "https://x.com/steipete/status/2131486808538247328",
+      "timestamp": 1797021030000,
+      "favouriteCount": 0,
+      "repostCount": 2623,
+      "viewCount": 4750,
+      "handle": "steipete"
+    },
+    {
+      "text": "RT @lucasmeijer: Here’s my “cognitive ergonomics” talk I did in San Francisco. (4 ai dog years ago :)",
+      "url": "https://x.com/swyx/status/2131483414901789168",
+      "timestamp": 1797020221000,
+      "favouriteCount": 0,
+      "repostCount": 4,
+      "viewCount": 964,
+      "handle": "swyx"
+    },
+    {
+      "text": "RT @openclaw: It's so good, even @theo likes it! 😂 Try GPT-6.3 Astra now in OpenClaw. 🦞 https://t.co/YGt5meu30E",
+      "url": "https://x.com/openclaw/status/2131479848019530056",
+      "timestamp": 1797019411000,
+      "favouriteCount": 0,
+      "repostCount": 15,
+      "viewCount": 3391,
+      "handle": "steipete"
+    },
+    {
+      "text": "RT @theo: GPT-6.3 Astra is the best model ever made. It fixed my complaints and also broke my brain. https://t.co/QBawr70SSR",
+      "url": "https://x.com/theo/status/2131469258349818179",
+      "timestamp": 1797018579000,
+      "favouriteCount": 0,
+      "repostCount": 352,
+      "viewCount": 4531,
+      "handle": "steipete"
+    },
+    {
+      "text": "RT @claudeskills101: Find your coding agent on the chart. how much are you overpaying? https://t.co/bt7igsvWYg",
+      "url": "https://x.com/claudeskills101/status/2131442381547577770",
+      "timestamp": 1797018064000,
+      "favouriteCount": 0,
+      "repostCount": 2,
+      "viewCount": 0,
+      "handle": "claudeskills101"
+    },
+    {
+      "text": "I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 & is far more pleasant. For a fun example, here it made a procedurally generated evolving fantasy city with an economy, individuals, quests, relationships & more. https://t.co/jP6jzj83xU…",
+      "url": "https://x.com/emollick/status/2131471744556802165",
+      "timestamp": 1797017439000,
+      "favouriteCount": 798,
+      "repostCount": 37,
+      "viewCount": 47158,
+      "handle": "emollick"
+    },
+    {
+      "text": "RT @general_compute: today General Compute is launching https://t.co/WsX1NUQmrO: ultrafast inference for cyber defense, built for red and b…",
+      "url": "https://x.com/vasuman/status/2131452385147158834",
+      "timestamp": 1797012823000,
+      "favouriteCount": 0,
+      "repostCount": 78,
+      "viewCount": 627,
+      "handle": "vasuman"
+    },
+    {
+      "text": "Find your coding agent on the chart. how much are you overpaying? https://t.co/bt7igsvWYg",
+      "url": "https://x.com/claudeskills101/status/2131442381547577770",
+      "timestamp": 1797010438000,
+      "favouriteCount": 8,
+      "repostCount": 2,
+      "viewCount": 3135,
+      "handle": "claudeskills101"
+    },
+    {
+      "text": "RT @mardehaym: Most PE boards are locking 2027 AI budgets with zero baseline. Every vendor pitch uses the same broken math: hours saved ti…",
+      "url": "https://x.com/mardehaym/status/2131441225492500757",
+      "timestamp": 1797010163000,
+      "favouriteCount": 0,
+      "repostCount": 10,
+      "viewCount": 0,
+      "handle": "mardehaym"
+    },
+    {
+      "text": "RT @LimestoneHQ: There are 6 steps to build your first AI agent so it can grow into a system: 1. Pick the one step your team retypes most,…",
+      "url": "https://x.com/mardehaym/status/2131439104017740017",
+      "timestamp": 1797009657000,
+      "favouriteCount": 0,
+      "repostCount": 19,
+      "viewCount": 621,
+      "handle": "mardehaym"
+    },
+    {
+      "text": "Details of $80M run rate mobile app startup that ONLY has 3 employees + a bunch of AI agents They spend $1700/day to run the AI agent fleet (GPT/Astra, Neon/Argon, Opus 5.5/Fable): https://t.co/xJCkA8lwcn",
+      "url": "https://x.com/gregisenberg/status/2131439065803444528",
+      "timestamp": 1797009648000,
+      "favouriteCount": 164,
+      "repostCount": 10,
+      "viewCount": 19465,
+      "handle": "gregisenberg"
+    },
+    {
+      "text": "Most PE boards are locking 2027 AI budgets with zero baseline. Every vendor pitch uses the same broken math: hours saved times loaded hourly rate equals EBITDA. That number never hits the P&L unless someone cancels a hire, cuts overtime, or pushes more volume through the same team. Here is the…",
+      "url": "https://x.com/mardehaym/status/2131438110722740615",
+      "timestamp": 1797009420000,
+      "favouriteCount": 21,
+      "repostCount": 10,
+      "viewCount": 4102,
+      "handle": "mardehaym"
+    }
   ]
 }

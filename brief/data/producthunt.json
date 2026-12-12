@@ -1,10 +1,60 @@
 {
   "source": "maximedupre~product-hunt-scraper",
-  "fetched_at": "2026-12-09T21:25:00Z",
+  "fetched_at": "2026-12-12T04:07:42.985Z",
   "items": [
-    {"name":"Solid","tagline":"Autonomymaxxing your business.","url":"https://www.producthunt.com/products/solid-3/launches/solid-10","upvotes":257,"comments":28,"rank":1,"description":"AI agents that build apps, automate workflows, set up their own machines, and own complex long-running work end-to-end."},
-    {"name":"Lenz","tagline":"The second pair of eyes for your ChatGPT & Claude work","url":"https://www.producthunt.com/products/lenz-2/launches/lenz-3","upvotes":255,"comments":62,"rank":2,"description":"Verifies factual statements against primary sources and checks that cited references exist and support the text."},
-    {"name":"Switch AI","tagline":"Your AI agents are now teammates in Slack or Teams","url":"https://www.producthunt.com/products/switch-11/launches/switch-ai","upvotes":250,"comments":27,"rank":3,"description":"Puts AI agents from any vendor to work with your team, with security guardrails and ROI tracking across Claude, OpenAI, LangChain, and more."},
-    {"name":"viktor.com","tagline":"Delegate outcomes, not tasks","url":"https://www.producthunt.com/products/viktor/launches/viktor-jobs","upvotes":173,"comments":33,"rank":4,"description":"One shared AI employee for your whole company — learns from Slack/Teams and 9,800+ apps, owns outcomes end-to-end."}
+    {
+      "name": "Altertable.ai",
+      "tagline": "The agentic platform that puts your company data to work",
+      "url": "https://www.producthunt.com/products/altertable/launches/altertable-ai",
+      "upvotes": 319,
+      "comments": 84,
+      "rank": 1,
+      "description": "Altertable is an AI-native data platform built on DuckDB for agents, apps, and humans. Ingest records and files through SQL, APIs, or existing pipelines. Capture product events with SDKs, and send logs, traces, and metrics through OpenTelemetry. Federate queries across your databases, warehouses, and S3 buckets, leaving the data where it lives. Join ingested and external data with the same SQL engine. Add metrics, semantic models, and docs as shared context for agents and humans."
+    },
+    {
+      "name": "Claude by Anthropic",
+      "tagline": "Proactive AI agent for work",
+      "url": "https://www.producthunt.com/products/claude/launches/claude-duet-3",
+      "upvotes": 314,
+      "comments": 21,
+      "rank": 2,
+      "description": "We're an AI research company that builds reliable, interpretable, and steerable AI systems. Our first product is Claude, an AI assistant for tasks at any scale."
+    },
+    {
+      "name": "Nico",
+      "tagline": "AI desktop buddy. Share your screen, talk about anything.",
+      "url": "https://www.producthunt.com/products/nico-2/launches/nico-2",
+      "upvotes": 251,
+      "comments": 44,
+      "rank": 3,
+      "description": "Nico is your AI desktop buddy on Mac. Share your screen, talk about anything. She sees what you're working on, points things out, and is always up for a chat. Hold a key and ask, circle what you mean, or drop a file on her. No copy-pasting, no explaining, no prompts to write."
+    },
+    {
+      "name": "Claude Explore",
+      "tagline": "Find, remix, and share what people make with Claude",
+      "url": "https://www.producthunt.com/products/claude-explore/launches/claude-explore",
+      "upvotes": 188,
+      "comments": 5,
+      "rank": 4,
+      "description": "Explore is a new home for artifacts: the dashboards, calculators, trackers and mini-apps people build just by describing them to Claude. Browse what coworkers have shared on your company's page, or a hand-picked public gallery from Anthropic staff and invited creators. Found something close to what you need? Hit \"Make your own\" for a private copy, then tell Claude what to change. No code required. In beta on web and desktop."
+    },
+    {
+      "name": "Qwen4-Max-Preview",
+      "tagline": "Unified Vision, Language & Audio Generation Through Code",
+      "url": "https://www.producthunt.com/products/qwen4-max-preview/launches/qwen-svg-2",
+      "upvotes": 129,
+      "comments": 2,
+      "rank": 5,
+      "description": "Qwen4-Max-Preview is Alibaba’s advanced AI model designed for complex reasoning, coding, and multimodal understanding. It helps developers and creators work with text, images, video, and AI-powered tools through a unified AI experience."
+    },
+    {
+      "name": "Hronika",
+      "tagline": "Version control for AI agents",
+      "url": "https://www.producthunt.com/products/hronika/launches/hronika",
+      "upvotes": 116,
+      "comments": 21,
+      "rank": 6,
+      "description": "Hronika saves every inference and tool call as a checkpoint. If your agent’s context gets messy or too long, you can step back to an earlier checkpoint."
+    }
   ]
 }
