@@ -114,12 +114,13 @@ async function pubFeeds(){
       const feeds = q.results
         .filter(p => p.properties.Active?.checkbox !== false)
         .map(p => ({ feed: p.properties["Feed URL"]?.url || "", name: tt(p.properties.Name),
-          tier: p.properties.Tier?.select?.name || "Standard" }))
+          tier: p.properties.Tier?.select?.name || "Standard",
+          section: p.properties.Section?.select?.name || "Newsletters" }))
         .filter(f => f.feed);
       if (feeds.length) return feeds;
     } catch {}
   }
-  return SOURCES.substack.urls.map(u => ({ feed: u.replace(/\/$/, "") + "/feed", name: "", tier: "Standard" }));
+  return SOURCES.substack.urls.map(u => ({ feed: u.replace(/\/$/, "") + "/feed", name: "", tier: "Standard", section: "Newsletters" }));
 }
 async function fetchSubstack(){
   const feeds = await pubFeeds();
@@ -127,10 +128,12 @@ async function fetchSubstack(){
   for (const f of feeds){
     try {
       const xml = await getText(f.feed);
-      for (const it of rssItems(xml).slice(0, SOURCES.substack.maxPostsPerNewsletter)){
+      // dedicated-section feeds show more of their backlog than the shared Newsletters pane
+      const per = f.section !== "Newsletters" ? 8 : SOURCES.substack.maxPostsPerNewsletter;
+      for (const it of rssItems(xml).slice(0, per)){
         all.push({ title: it.title, subtitle: it.description, url: it.link,
           publishedAt: it.pubDate ? new Date(it.pubDate).toISOString() : nowISO(),
-          reactionCount: 0, commentCount: 0, publication: f.name || it.channel, tier: f.tier });
+          reactionCount: 0, commentCount: 0, publication: f.name || it.channel, tier: f.tier, section: f.section });
       }
     } catch { /* skip a dead feed */ }
   }
@@ -281,19 +284,43 @@ async function fetchYouTube(){
   let subs = await ytSubscriptions(token);
   subs = await ytActiveChannels(subs);
   const cutoff = Date.now() - SOURCES.youtube.recentDays * 86400000;
-  const vids = [];
-  const feeds = await Promise.allSettled(subs.slice(0, SOURCES.youtube.maxChannels).map(async s => {
-    const xml = await getText(`https://www.youtube.com/feeds/videos.xml?channel_id=${s.channelId}`);
-    return ytVideos(xml, s.title).map(v => ({ ...v, channelId: s.channelId, tier: s.tier || "Standard" }));
-  }));
-  for (const f of feeds) if (f.status === "fulfilled")
-    for (const v of f.value) if (new Date(v.published).getTime() >= cutoff) vids.push(v);
+
+  // Channel RSS in small batches (a 68-wide burst gets rate-limited by
+  // youtube.com), with one retry pass for failures. Failures are COUNTED, not
+  // swallowed — zero items with many failures must never look like success.
+  const wanted = subs.slice(0, SOURCES.youtube.maxChannels);
+  const vids = []; let failed = [];
+  async function pull(list){
+    const stillFailed = [];
+    for (let i = 0; i < list.length; i += 8){
+      const batch = list.slice(i, i + 8);
+      const res = await Promise.allSettled(batch.map(async s => {
+        const xml = await getText(`https://www.youtube.com/feeds/videos.xml?channel_id=${s.channelId}`);
+        return ytVideos(xml, s.title).map(v => ({ ...v, channelId: s.channelId, tier: s.tier || "Standard" }));
+      }));
+      res.forEach((r, j) => {
+        if (r.status === "fulfilled"){ for (const v of r.value) if (new Date(v.published).getTime() >= cutoff) vids.push(v); }
+        else stillFailed.push(batch[j]);
+      });
+    }
+    return stillFailed;
+  }
+  failed = await pull(wanted);
+  if (failed.length){ await new Promise(r => setTimeout(r, 3000)); failed = await pull(failed); }
+  if (failed.length) console.error(`    (${failed.length}/${wanted.length} channel feeds failed after retry)`);
+
   // top candidates by RSS views → enrich with exact stats → drop Shorts
   let candidates = vids.sort((a, b) => (b.views - a.views) || (new Date(b.published) - new Date(a.published)))
     .slice(0, SOURCES.youtube.candidates + 20);
   try { candidates = await ytEnrich(token, candidates); }
   catch (e){ console.error(`    (stats enrich skipped — ${e.message.slice(0, 60)})`); }
   candidates = candidates.sort((a, b) => b.views - a.views).slice(0, SOURCES.youtube.candidates);
+
+  // Never overwrite good candidates with an empty set because fetching failed.
+  if (!candidates.length && failed.length > wanted.length / 2){
+    let prior = []; try { prior = JSON.parse(readFileSync(join(HERE, "data/youtube.json"), "utf8")).items || []; } catch {}
+    if (prior.length){ console.error(`    (feeds down — keeping ${prior.length} previous candidates)`); return prior.length; }
+  }
   write("youtube.json", { source: "youtube subscriptions + RSS + Data API", channels: subs.length, fetched_at: nowISO(), items: candidates });
   return candidates.length;
 }

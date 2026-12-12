@@ -213,11 +213,16 @@ const CLIENT = `
   var SECTIONS=[
     {title:"Hacker News",count:B.stats.cleared+" of "+B.stats.scanned+" kept",kind:"hn"},
     {title:"Product Hunt",kind:"feed",items:B.producthunt,empty:"Today's top launches on Product Hunt — ranked by upvotes."},
-    {title:"The Newsletters",kind:"feed",items:B.substack,empty:"Your Substack feeds plug in here — pulled each morning, trimmed to what is worth your coffee."},
+    {title:"The Newsletters",kind:"feed",items:B.substack,empty:"Your Substack feeds plug in here — pulled each morning, trimmed to what is worth your coffee."}
+  ];
+  (B.extraSections||[]).forEach(function(s){
+    SECTIONS.push({title:s.title,kind:"feed",items:s.items,empty:"New posts land here each morning."});
+  });
+  SECTIONS.push(
     {title:"The Feed",kind:"feed",items:B.x,empty:"The handful of X accounts you keep tabs on, scraped via a dedicated Actor — without opening the app."},
     {title:"The Screening Room",kind:"feed",items:B.youtube,empty:"Top recent videos from the channels you follow on YouTube."},
     {title:"The Job Wire",count:"Dec Who’s Hiring",kind:"feed",items:B.jobs,empty:"AI & product roles from HN’s monthly Who’s Hiring thread."}
-  ];
+  );
   var host=document.getElementById("sections");
   SECTIONS.forEach(function(sec){
     var items=sec.items||[];
@@ -290,13 +295,21 @@ function curate(items, src, urlOf, { min = 4, cap = 10 } = {}){
 }
 
 const subRaw = loadItems("data/substack.json").sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt));
-const substack = curate(subRaw, "substack", s => s.url, { min: 4, cap: SOURCES.substack.show || 12 })
-  .map(({ it: s, line }) => ({
-    title: s.title, href: s.url, kicker: s.publication,
-    dom: line || s.publication + " · " + shortDate(s.publishedAt),
-    n1: s.publication, n2: shortDate(s.publishedAt),
-    sig: null,
-  }));
+const pubDisplay = ({ it: s, line }) => ({
+  title: s.title, href: s.url, kicker: s.publication,
+  dom: line || s.publication + " · " + shortDate(s.publishedAt),
+  n1: s.publication, n2: shortDate(s.publishedAt),
+  sig: null,
+});
+// publications routed to their own pane via the Notion "Section" property
+const substack = curate(subRaw.filter(s => (s.section || "Newsletters") === "Newsletters"),
+  "substack", s => s.url, { min: 4, cap: SOURCES.substack.show || 12 }).map(pubDisplay);
+const extraSections = [...new Set(subRaw.map(s => s.section).filter(s => s && s !== "Newsletters"))]
+  .map(name => ({
+    title: name,
+    items: curate(subRaw.filter(s => s.section === name), "substack", s => s.url, { min: 0, cap: 8 }).map(pubDisplay),
+  }))
+  .filter(sec => sec.items.length);
 
 const xRaw = loadItems("data/x.json").sort((a, b) => b.timestamp - a.timestamp);
 const maxLikes = Math.max(1, ...xRaw.map(t => t.favouriteCount || 0));
@@ -444,7 +457,7 @@ const BRIEF = {
     side: flagged.slice(1, 3).map(s => ({ ...s, dek: dek(s), also: alsoFor(s) })),
   },
   kept, topicsOrder, maxPoints,
-  substack, x: xfeed, jobs, producthunt, youtube,
+  substack, extraSections, x: xfeed, jobs, producthunt, youtube,
 };
 
 // ── render ────────────────────────────────────────────────────────────────

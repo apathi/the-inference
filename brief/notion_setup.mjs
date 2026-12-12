@@ -100,6 +100,7 @@ const ids = {
     Medium: sel("Substack", "RSS", "Blog"),
     Active: { checkbox: {} },
     Tier: sel("Must-read", "Trusted", "Standard"),
+    Section: sel("Newsletters", "ByteByteGo"),   // route a publication to its own pane
     Added: { created_time: {} },
   }),
 };

@@ -59,7 +59,7 @@ One isolated page, **The Inference — Control**, with six databases:
 - **Inbox** — things you send in (Reels, articles, uploads) to surface/process
 - **Bookmarks** — saved reads
 - **To-dos** — tasks
-- **YouTube Channels** / **X Accounts** / **Publications** — the follow lists, every medium in one place. Toggle `Active` to curate; set `Tier` (Must-watch / Trusted / Standard) to weight a source's authority in ranking. New YouTube subscriptions are auto-tagged `Category` + `Tier` by Claude; non-tech ones are muted automatically (your manual edits always stick).
+- **YouTube Channels** / **X Accounts** / **Publications** — the follow lists, every medium in one place. Toggle `Active` to curate; set `Tier` (Must-watch / Trusted / Standard) to weight a source's authority in ranking. A publication's `Section` routes it to its own pane in the brief (e.g. ByteByteGo) — add a row, pick a section name, done. New YouTube subscriptions are auto-tagged `Category` + `Tier` by Claude; non-tech ones are muted automatically (your manual edits always stick).
 
 Edit lists in Notion's apps; the brief reads them each morning. No code change to add/remove a source.
 
