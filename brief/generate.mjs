@@ -424,9 +424,15 @@ function dek(s){
 const srcName = { hn: "HN", youtube: "YouTube", substack: "Newsletters", x: "X", producthunt: "Product Hunt" };
 function alsoFor(s){
   const mine = [s.hn_url, s.url].filter(Boolean);
-  for (const c of ed.clusters || [])
-    if (c.items.some(i => mine.includes(i.url)))
-      return c.items.filter(i => !mine.includes(i.url)).map(i => ({ src: srcName[i.src] || i.src, url: i.url }));
+  for (const c of ed.clusters || []){
+    if (!c.items.some(i => mine.includes(i.url))) continue;
+    const seen = new Set(), out = [];   // one link per source
+    for (const i of c.items){
+      if (mine.includes(i.url) || seen.has(i.src)) continue;
+      seen.add(i.src); out.push({ src: srcName[i.src] || i.src, url: i.url });
+    }
+    return out;
+  }
   return [];
 }
 
