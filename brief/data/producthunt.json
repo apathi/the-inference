@@ -1,12 +1,12 @@
 {
   "source": "maximedupre~product-hunt-scraper",
-  "fetched_at": "2026-12-12T04:07:42.985Z",
+  "fetched_at": "2026-12-12T04:15:34.675Z",
   "items": [
     {
       "name": "Altertable.ai",
       "tagline": "The agentic platform that puts your company data to work",
       "url": "https://www.producthunt.com/products/altertable/launches/altertable-ai",
-      "upvotes": 319,
+      "upvotes": 320,
       "comments": 84,
       "rank": 1,
       "description": "Altertable is an AI-native data platform built on DuckDB for agents, apps, and humans. Ingest records and files through SQL, APIs, or existing pipelines. Capture product events with SDKs, and send logs, traces, and metrics through OpenTelemetry. Federate queries across your databases, warehouses, and S3 buckets, leaving the data where it lives. Join ingested and external data with the same SQL engine. Add metrics, semantic models, and docs as shared context for agents and humans."
@@ -15,7 +15,7 @@
       "name": "Claude by Anthropic",
       "tagline": "Proactive AI agent for work",
       "url": "https://www.producthunt.com/products/claude/launches/claude-duet-3",
-      "upvotes": 314,
+      "upvotes": 315,
       "comments": 21,
       "rank": 2,
       "description": "We're an AI research company that builds reliable, interpretable, and steerable AI systems. Our first product is Claude, an AI assistant for tasks at any scale."
@@ -24,7 +24,7 @@
       "name": "Nico",
       "tagline": "AI desktop buddy. Share your screen, talk about anything.",
       "url": "https://www.producthunt.com/products/nico-2/launches/nico-2",
-      "upvotes": 251,
+      "upvotes": 252,
       "comments": 44,
       "rank": 3,
       "description": "Nico is your AI desktop buddy on Mac. Share your screen, talk about anything. She sees what you're working on, points things out, and is always up for a chat. Hold a key and ask, circle what you mean, or drop a file on her. No copy-pasting, no explaining, no prompts to write."
@@ -33,7 +33,7 @@
       "name": "Claude Explore",
       "tagline": "Find, remix, and share what people make with Claude",
       "url": "https://www.producthunt.com/products/claude-explore/launches/claude-explore",
-      "upvotes": 188,
+      "upvotes": 189,
       "comments": 5,
       "rank": 4,
       "description": "Explore is a new home for artifacts: the dashboards, calculators, trackers and mini-apps people build just by describing them to Claude. Browse what coworkers have shared on your company's page, or a hand-picked public gallery from Anthropic staff and invited creators. Found something close to what you need? Hit \"Make your own\" for a private copy, then tell Claude what to change. No code required. In beta on web and desktop."

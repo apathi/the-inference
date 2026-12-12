@@ -1,12 +1,12 @@
 {
   "source": "hn.algolia.com",
   "mode": "front_page",
-  "fetched_at": "2026-12-12T04:03:21.595Z",
+  "fetched_at": "2026-12-12T04:10:50.872Z",
   "items": [
     {
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
       "score": 1866,
-      "comments": 909,
+      "comments": 908,
       "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
       "created_at": "2026-12-11T12:28:05Z",
       "hn_url": "https://news.ycombinator.com/item?id=50852005",
@@ -14,8 +14,8 @@
     },
     {
       "title": "GPT-6.3 Astra",
-      "score": 1217,
-      "comments": 687,
+      "score": 1220,
+      "comments": 689,
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "created_at": "2026-12-11T18:57:48Z",
       "hn_url": "https://news.ycombinator.com/item?id=50857431",
@@ -23,7 +23,7 @@
     },
     {
       "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-      "score": 518,
+      "score": 519,
       "comments": 291,
       "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
       "created_at": "2026-12-11T18:09:45Z",
@@ -33,7 +33,7 @@
     {
       "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
       "score": 380,
-      "comments": 280,
+      "comments": 282,
       "url": "https://twitter.com/jcenters/status/2131159012800626885",
       "created_at": "2026-12-11T16:36:22Z",
       "hn_url": "https://news.ycombinator.com/item?id=50855390",
@@ -68,7 +68,7 @@
     },
     {
       "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "score": 292,
+      "score": 295,
       "comments": 121,
       "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
       "created_at": "2026-12-11T21:12:51Z",
@@ -122,8 +122,8 @@
     },
     {
       "title": "Detecting unreported random number generation in scientific papers",
-      "score": 174,
-      "comments": 21,
+      "score": 177,
+      "comments": 22,
       "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
       "created_at": "2026-12-11T21:40:53Z",
       "hn_url": "https://news.ycombinator.com/item?id=50859662",
@@ -131,7 +131,7 @@
     },
     {
       "title": "Cosmopolitan v5.0",
-      "score": 166,
+      "score": 168,
       "comments": 39,
       "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
       "created_at": "2026-12-11T23:10:41Z",
@@ -159,7 +159,7 @@
     {
       "title": "My bike was stolen. I tracked it down and got it back",
       "score": 125,
-      "comments": 140,
+      "comments": 142,
       "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
       "created_at": "2026-12-06T22:56:38Z",
       "hn_url": "https://news.ycombinator.com/item?id=50788801",
@@ -176,7 +176,7 @@
     },
     {
       "title": "A kind thing more people should do",
-      "score": 117,
+      "score": 118,
       "comments": 32,
       "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
       "created_at": "2026-12-11T21:23:24Z",
@@ -222,7 +222,7 @@
     {
       "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
       "score": 39,
-      "comments": 35,
+      "comments": 37,
       "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
       "created_at": "2026-12-09T17:17:53Z",
       "hn_url": "https://news.ycombinator.com/item?id=50825488",
