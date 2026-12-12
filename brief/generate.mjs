@@ -209,6 +209,7 @@ const CLIENT = `
     {title:"Product Hunt",kind:"feed",items:B.producthunt,empty:"Today's top launches on Product Hunt — ranked by upvotes."},
     {title:"The Newsletters",kind:"feed",items:B.substack,empty:"Your Substack feeds plug in here — pulled each morning, trimmed to what is worth your coffee."},
     {title:"The Feed",kind:"feed",items:B.x,empty:"The handful of X accounts you keep tabs on, scraped via a dedicated Actor — without opening the app."},
+    {title:"The Screening Room",kind:"feed",items:B.youtube,empty:"Top recent videos from the channels you follow on YouTube."},
     {title:"The Job Wire",count:"Dec Who’s Hiring",kind:"feed",items:B.jobs,empty:"AI & product roles from HN’s monthly Who’s Hiring thread."}
   ];
   var host=document.getElementById("sections");
@@ -302,6 +303,15 @@ const producthunt = phRaw.map(p => ({
   sig: Math.max(6, Math.round((p.upvotes || 0) / maxUp * 100)),
 }));
 
+const ytRaw = loadItems("data/youtube.json");
+const maxV = Math.max(1, ...ytRaw.map(v => v.views || 0));
+const youtube = ytRaw.map(v => ({
+  title: v.title, href: v.url, kicker: v.channel || "YouTube",
+  dom: v.published ? new Date(v.published).toLocaleDateString("en-US", { month: "short", day: "numeric" }) : "",
+  n1: v.views ? "▶ " + v.views.toLocaleString() : "▶ new", n2: v.views ? "views" : "",
+  sig: Math.max(6, Math.round((v.views || 0) / maxV * 100)),
+}));
+
 // LLM classification/relevance/dek, keyed by hn_url (from classify.mjs)
 let llm = {};
 try { llm = JSON.parse(readFileSync(join(HERE, "data/classify.json"), "utf8")); } catch {}
@@ -393,7 +403,7 @@ const BRIEF = {
     side: flagged.slice(1, 3).map(s => ({ ...s, dek: dek(s) })),
   },
   kept, topicsOrder, maxPoints,
-  substack, x: xfeed, jobs, producthunt,
+  substack, x: xfeed, jobs, producthunt, youtube,
 };
 
 // ── render ────────────────────────────────────────────────────────────────

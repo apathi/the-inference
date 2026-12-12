@@ -26,10 +26,14 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Fetch sources (Apify)
+      - name: Fetch sources
         run: node brief/fetch.mjs
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          NOTION_API_KEY: ${{ secrets.NOTION_API_KEY }}
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
 
       - name: Classify + write deks (Claude)
         run: node brief/classify.mjs

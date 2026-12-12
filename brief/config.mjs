@@ -75,6 +75,7 @@ export const SOURCES = {
               ] },
   jobs:     { max: 12 },  // from HN's monthly "Who is hiring?" thread (via the hn actor)
   producthunt: { actor: "maximedupre~product-hunt-scraper", target: "daily", sortBy: "ranking", max: 6 },
+  youtube:  { recentDays: 7, keep: 10, maxChannels: 60 },  // channels auto-detected from your subscriptions
 };
 
 export const SCORING = {

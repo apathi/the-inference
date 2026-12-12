@@ -1,61 +1,61 @@
 {
-  "source": "gentle_cloud/hacker-news-scraper (story_comments)",
+  "source": "hn.algolia.com",
   "thread": "Ask HN: Who is hiring? (December 2026)",
   "thread_url": "https://news.ycombinator.com/item?id=50716606",
-  "fetched_at": "2026-12-09T04:32:47Z",
+  "fetched_at": "2026-12-12T02:19:06.171Z",
   "items": [
     {
-      "company": "Literal Labs",
-      "role": "Full Stack, FDE, ML Eng, ML Researcher, DevOps",
-      "location": "REMOTE(UK / EU)",
-      "type": "",
-      "salary": "REMOTE(UK / EU)",
-      "url": "https://news.ycombinator.com/item?id=50743008",
-      "relevant": true
-    },
-    {
-      "company": "Artificial Analysis",
-      "role": "https://artificialanalysis.ai",
-      "location": "Full Stack Engineer, ML Engineer, Member of Technical Staff",
-      "type": "",
-      "salary": "Full Stack Engineer, ML Engineer, Member of Technical Staff",
-      "url": "https://news.ycombinator.com/item?id=50738834",
-      "relevant": true
-    },
-    {
-      "company": "Veridue",
-      "role": "AI Product Engineer, M&A",
-      "location": "London (hybrid)",
+      "company": "Tasig",
+      "role": "Founding engineer, as an owner",
+      "location": "REMOTE (US; East Coast time preferred)",
       "type": "",
       "salary": "",
-      "url": "https://news.ycombinator.com/item?id=50800554",
+      "url": "https://news.ycombinator.com/item?id=50716612",
       "relevant": true
     },
     {
-      "company": "Stride",
-      "role": "Head of AI",
-      "location": "Manchester, UK",
+      "company": "WireScreen (Series A)",
+      "role": "Senior Software Engineer (Backend) & Senior Machine Learning Engineer",
+      "location": "NYC - hybrid",
       "type": "Full-time",
-      "salary": "Manchester, UK",
-      "url": "https://news.ycombinator.com/item?id=50807923",
+      "salary": "$180k-$225k + equity",
+      "url": "https://news.ycombinator.com/item?id=50716658",
       "relevant": true
     },
     {
-      "company": "Straitly",
-      "role": "Paid Market Research Tester",
-      "location": "REMOTE (US/Canada)",
-      "type": "Freelance/Contract",
-      "salary": "$30-40/hr",
-      "url": "https://news.ycombinator.com/item?id=50791313",
-      "relevant": true
-    },
-    {
-      "company": "AI Sound Lab (4M music producers)",
-      "role": "Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres)",
-      "location": "REMOTE",
-      "type": "Full-time (Contractor)",
+      "company": "Pensa",
+      "role": "Full Time",
+      "location": "Founding AI/ML Lead",
+      "type": "",
       "salary": "",
-      "url": "https://news.ycombinator.com/item?id=50785111",
+      "url": "https://news.ycombinator.com/item?id=50716680",
+      "relevant": true
+    },
+    {
+      "company": "Starbridge",
+      "role": "Multiple roles",
+      "location": "NYC",
+      "type": "Full-time",
+      "salary": "",
+      "url": "https://news.ycombinator.com/item?id=50716888",
+      "relevant": true
+    },
+    {
+      "company": "Mesmer (YC P25)",
+      "role": "Founding Engineer",
+      "location": "Berlin",
+      "type": "",
+      "salary": "€100–140k + 0.5–1% equity",
+      "url": "https://news.ycombinator.com/item?id=50716965",
+      "relevant": true
+    },
+    {
+      "company": "Provectus",
+      "role": "Senior Forward Deployed AI Architect (Claude, AWS)",
+      "location": "New York, NY; open to NYC metro, NJ, CT, Philadelphia area",
+      "type": "Full-time",
+      "salary": "$180k-$250k base + bonus, OTE up to $300k",
+      "url": "https://news.ycombinator.com/item?id=50717006",
       "relevant": true
     },
     {
@@ -63,53 +63,53 @@
       "role": "AI Engineer",
       "location": "REMOTE (AMER or EMEA time zones)",
       "type": "Full-time Mastra is the open-source TypeScript framework for building AI agents (agents, workflows, memory, evals, tracing). From the team behind Gatsby, YC-backed, https://github.com/mastra-ai/mastra",
-      "salary": "Full-time Mastra is the open-source TypeScript framework for building AI agents (agents, workflows, memory, evals, tracing). From the team behind Gatsby, YC-backed, https://github.com/mastra-ai/mastra",
+      "salary": "",
       "url": "https://news.ycombinator.com/item?id=50717119",
       "relevant": true
     },
     {
-      "company": "Distru (https://www.distru.com)",
-      "role": "AI Product Engineer",
-      "location": "VP of Product (AI focus)",
-      "type": "Full-Time Distru is transforming into an AI Native ERP with best in class headless integrations. We are currently the #1 ERP in the cannabis industry. $3.5B in annual GMV flows through our platform, and most of the top cannabis brands and distributors in the US run their entire operation on us to stay compliant. We're profitable, stable, and growing. No runway anxiety, and we're reinvesting deeply into our AI transformation. We are building our product into an AI first ERP with a headless suite, MCP, unified data layer, and agents built for commerce. AI is at an inflection point for enterprise use cases and the System of Record (SOR) has never been more valuable. We want to build the best all in one AI stack for commerce operations.",
-      "salary": "Full-Time Distru is transforming into an AI Native ERP with best in class headless integrations. We are currently the #1 ERP in the cannabis industry. $3.5B in annual GMV flows through our platform, and most of the top cannabis brands and distributors in the US run their entire operation on us to stay compliant. We're profitable, stable, and growing. No runway anxiety, and we're reinvesting deeply into our AI transformation. We are building our product into an AI first ERP with a headless suite, MCP, unified data layer, and agents built for commerce. AI is at an inflection point for enterprise use cases and the System of Record (SOR) has never been more valuable. We want to build the best all in one AI stack for commerce operations.",
-      "url": "https://news.ycombinator.com/item?id=50718897",
+      "company": "*Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists",
+      "role": "Remote (US)*",
+      "location": "",
+      "type": "",
+      "salary": "",
+      "url": "https://news.ycombinator.com/item?id=50717205",
       "relevant": true
     },
     {
-      "company": "Hightouch",
-      "role": "Multiple Roles",
-      "location": "Remote (US or Canada)",
+      "company": "Pond AI",
+      "role": "Head of Engineering (founding-level)",
+      "location": "Onsite",
       "type": "Full-time",
-      "salary": "$180,000 - $400,000 USD + equity Hightouch is building an AI platform for marketing and growth teams. It’s not just about the LLM hype though!",
-      "url": "https://news.ycombinator.com/item?id=50718533",
+      "salary": "",
+      "url": "https://news.ycombinator.com/item?id=50717643",
       "relevant": true
     },
     {
-      "company": "PostHog",
+      "company": "Beacon AI",
+      "role": "3 days hybrid in San Carlos, CA",
+      "location": "Apply: https://beaconai.co/careers",
+      "type": "",
+      "salary": "",
+      "url": "https://news.ycombinator.com/item?id=50718089",
+      "relevant": true
+    },
+    {
+      "company": "Perpetual Automata",
+      "role": "Research, ML, infra, systems, GTM, ops",
+      "location": "ONSITE",
+      "type": "Full-time",
+      "salary": "up to $300k + equity",
+      "url": "https://news.ycombinator.com/item?id=50718260",
+      "relevant": true
+    },
+    {
+      "company": "Lyra",
       "role": "Full-Time",
-      "location": "Technical CSMs, SRE, PM (Observability), AI Research Engineer, Technical Support Engineers, Motion Graphics Designer",
+      "location": "Hybrid Remote/SF (US Citizenship Required)",
       "type": "",
       "salary": "",
-      "url": "https://news.ycombinator.com/item?id=50720459",
-      "relevant": true
-    },
-    {
-      "company": "Bantor",
-      "role": "Full Time",
-      "location": "Boston / New York (U.S. Work Authorization Required)",
-      "type": "",
-      "salary": "Boston / New York (U.S. Work Authorization Required)",
-      "url": "https://news.ycombinator.com/item?id=50735147",
-      "relevant": true
-    },
-    {
-      "company": "Eureka DevSecOps",
-      "role": "Founding Head of Growth Marketing",
-      "location": "Vancouver, BC or REMOTE (Canada)",
-      "type": "Contract → paid role as we fund",
-      "salary": "",
-      "url": "https://news.ycombinator.com/item?id=50758564",
+      "url": "https://news.ycombinator.com/item?id=50718427",
       "relevant": true
     }
   ]

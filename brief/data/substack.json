@@ -1,18 +1,114 @@
 {
-  "source": "automation-lab/substack-scraper",
-  "fetched_at": "2026-12-09T04:29:41Z",
+  "source": "substack RSS",
+  "fetched_at": "2026-12-12T02:19:07.498Z",
   "items": [
-    {"title":"I Agentified My Entire Customer Feedback Loop, with Atlassian Principal AI PM Avinoam Zelenko","subtitle":"Avinoam Zelenko gets 3 to 4 customer calls a day without recruiting anyone. Here's how.","url":"https://www.news.aakashg.com/p/automate-customer-feedback-loop","publishedAt":"2026-12-07T23:58:05.030Z","reactionCount":19,"commentCount":10,"publication":"Product Growth"},
-    {"title":"I Rewrote My Entire PM Job Book for You","subtitle":"Everything I've learned from coaching 160+ PMs through their job searches.","url":"https://www.news.aakashg.com/p/pm-job-book-2026-edition","publishedAt":"2026-12-05T00:36:24.109Z","reactionCount":66,"commentCount":0,"publication":"Product Growth"},
-    {"title":"The Ultimate Guide to ChatGPT Plugins, with the guy who made $500K ARR off them","subtitle":"Pietro Schirano (ex-Anthropic), CEO of MagicPath, teaches you ChatGPT plugins.","url":"https://www.news.aakashg.com/p/build-chatgpt-plugin","publishedAt":"2026-12-03T00:32:32.118Z","reactionCount":24,"commentCount":7,"publication":"Product Growth"},
-    {"title":"The management training you never got","subtitle":"Introducing the Management Prism: nine sentences that assess the skills you need to be a great manager","url":"https://www.lennysnewsletter.com/p/the-management-training-you-never","publishedAt":"2026-12-08T14:31:17.801Z","reactionCount":264,"commentCount":0,"publication":"Lenny's Newsletter"},
-    {"title":"Be brief. Be brilliant. Be gone.","subtitle":"How to communicate effectively to executives in high-stakes situations","url":"https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone","publishedAt":"2026-12-01T14:03:50.420Z","reactionCount":354,"commentCount":2,"publication":"Lenny's Newsletter"},
-    {"title":"35 premium tools free for a year—now with OpenRouter, LangChain, Sentry, TextExpander","subtitle":"Over $40,000 in value, exclusively for Lenny's Newsletter subscribers","url":"https://www.lennysnewsletter.com/p/35-premium-tools-free-for-a-yearnow","publishedAt":"2026-11-17T18:02:02.477Z","reactionCount":235,"commentCount":21,"publication":"Lenny's Newsletter"},
-    {"title":"The Organizational AI Gap","subtitle":"Single-player AIs in a multiplayer world","url":"https://www.oneusefulthing.org/p/the-organizational-ai-gap","publishedAt":"2026-11-30T22:03:20.402Z","reactionCount":1173,"commentCount":218,"publication":"One Useful Thing"},
-    {"title":"Fable 5.2 and Jagged AGI","subtitle":"General, often expert, and sometimes jagged","url":"https://www.oneusefulthing.org/p/fable-52-and-jagged-agi","publishedAt":"2026-11-09T19:04:26.112Z","reactionCount":1564,"commentCount":272,"publication":"One Useful Thing"},
-    {"title":"30 Months on the Exponential (in Charts)","subtitle":"My new book is out today... what happened since the last one","url":"https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts","publishedAt":"2026-10-20T15:57:59.290Z","reactionCount":831,"commentCount":150,"publication":"One Useful Thing"},
-    {"title":"RSI's human factors","subtitle":"How human emotions, organizations, and contributions are under-appreciated by the AI industry.","url":"https://www.interconnects.ai/p/rsis-human-factors","publishedAt":"2026-12-07T22:01:39.262Z","reactionCount":77,"commentCount":13,"publication":"Interconnects AI"},
-    {"title":"Podcast #21: Amazon's Ergo Open Model, US-China Gap, Escalating Geopolitics, 2027 RSI Predictions","subtitle":"","url":"https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model","publishedAt":"2026-12-02T19:56:47.519Z","reactionCount":31,"commentCount":5,"publication":"Interconnects AI"},
-    {"title":"My recent talks on the state of post-training & open models","subtitle":"Some things I've spent a lot of time on in the last few months.","url":"https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post","publishedAt":"2026-11-30T14:15:28.461Z","reactionCount":54,"commentCount":10,"publication":"Interconnects AI"}
+    {
+      "title": "How to Measure Your AI Features, with Sumit Chauhan, EVP of Microsoft Office",
+      "subtitle": "",
+      "url": "https://www.news.aakashg.com/p/excel-agent-ship-decision",
+      "publishedAt": "2026-12-10T14:04:15.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Product Growth"
+    },
+    {
+      "title": "I Agentified My Entire Customer Feedback Loop, with Atlassian Principal AI PM Avinoam Zelenko",
+      "subtitle": "",
+      "url": "https://www.news.aakashg.com/p/automate-customer-feedback-loop",
+      "publishedAt": "2026-12-07T23:58:05.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Product Growth"
+    },
+    {
+      "title": "I Rewrote My Entire PM Job Book for You",
+      "subtitle": "",
+      "url": "https://www.news.aakashg.com/p/pm-job-book-2026-edition",
+      "publishedAt": "2026-12-05T00:36:24.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Product Growth"
+    },
+    {
+      "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+      "subtitle": "",
+      "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+      "publishedAt": "2026-12-11T19:15:38.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Lenny's Newsletter"
+    },
+    {
+      "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew",
+      "subtitle": "",
+      "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+      "publishedAt": "2026-12-09T13:02:44.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Lenny's Newsletter"
+    },
+    {
+      "title": "The management training you never got",
+      "subtitle": "",
+      "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+      "publishedAt": "2026-12-08T14:31:17.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Lenny's Newsletter"
+    },
+    {
+      "title": "The Organizational AI Gap",
+      "subtitle": "",
+      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "publishedAt": "2026-11-30T22:03:20.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "One Useful Thing"
+    },
+    {
+      "title": "Fable 5.2 and Jagged AGI",
+      "subtitle": "",
+      "url": "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
+      "publishedAt": "2026-11-09T19:04:26.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "One Useful Thing"
+    },
+    {
+      "title": "30 Months on the Exponential (in Charts)",
+      "subtitle": "",
+      "url": "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+      "publishedAt": "2026-10-20T15:57:59.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "One Useful Thing"
+    },
+    {
+      "title": "Advice for new people in ML",
+      "subtitle": "",
+      "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+      "publishedAt": "2026-12-11T14:29:50.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Interconnects AI"
+    },
+    {
+      "title": "RSI's human factors",
+      "subtitle": "",
+      "url": "https://www.interconnects.ai/p/rsis-human-factors",
+      "publishedAt": "2026-12-07T22:01:39.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Interconnects AI"
+    },
+    {
+      "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+      "subtitle": "",
+      "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+      "publishedAt": "2026-12-02T19:56:47.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Interconnects AI"
+    }
   ]
 }
