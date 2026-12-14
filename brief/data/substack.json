@@ -1,8 +1,19 @@
 {
   "source": "publications RSS",
   "feeds": 5,
-  "fetched_at": "2026-12-13T05:45:09.432Z",
+  "fetched_at": "2026-12-14T05:22:03.813Z",
   "items": [
+    {
+      "title": "Free workshop: How to Evaluate an AI Agent (Muse)",
+      "subtitle": "If there is one thing we can teach people, it s that writing evals is probably the most important thing. Mike Krieger (Anthropic CPO)",
+      "url": "https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an",
+      "publishedAt": "2026-12-13T17:11:33.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "ByteByteGo",
+      "tier": "Trusted",
+      "section": "ByteByteGo"
+    },
     {
       "title": "EP236: 9 Popular MCP Servers Every Engineer Should Know",
       "subtitle": "MCP gives your agent access to external tools. This is powerful because more tools often translate to more capability.",
@@ -81,17 +92,6 @@
       "section": "ByteByteGo"
     },
     {
-      "title": "We're hiring at ByteByteGo",
-      "subtitle": "We re hiring at ByteByteGo!",
-      "url": "https://blog.bytebytego.com/p/were-hiring-at-bytebytego",
-      "publishedAt": "2026-12-04T16:02:11.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "ByteByteGo",
-      "tier": "Trusted",
-      "section": "ByteByteGo"
-    },
-    {
       "title": "Advice for new people in ML",
       "subtitle": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
       "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
@@ -158,6 +158,17 @@
       "section": "Newsletters"
     },
     {
+      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+      "subtitle": "Listen now (77 mins) | Jeff Patton on ditching the user story template, dancing bearware, and the two things every great product team does",
+      "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "publishedAt": "2026-12-13T13:31:59.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Lenny's Newsletter",
+      "tier": "Must-read",
+      "section": "Newsletters"
+    },
+    {
       "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
       "subtitle": "Community Wisdom 309",
       "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
@@ -173,17 +184,6 @@
       "subtitle": "Watch now (34 mins) | My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why OpenAI won me back.",
       "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
       "publishedAt": "2026-12-11T19:15:38.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Lenny's Newsletter",
-      "tier": "Must-read",
-      "section": "Newsletters"
-    },
-    {
-      "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew",
-      "subtitle": "Watch now (39 mins) | Nick Mayhew (Metaview) walks through the Claude Code setup, MCP connector, and Slack agent that took his company from sub-20% to 90% AI adoption in under a year",
-      "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
-      "publishedAt": "2026-12-09T13:02:44.000Z",
       "reactionCount": 0,
       "commentCount": 0,
       "publication": "Lenny's Newsletter",
