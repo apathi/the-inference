@@ -1,8 +1,19 @@
 {
   "source": "publications RSS",
   "feeds": 5,
-  "fetched_at": "2026-12-14T05:22:03.813Z",
+  "fetched_at": "2026-12-15T11:44:59.165Z",
   "items": [
+    {
+      "title": "How OpenAI Built ChatGPT’s Ad Stack: An Intro to Chat-Based Ad Systems",
+      "subtitle": "We spoke with Ritendra Datta and Karthik Gopalratnam, Members of Technical Staff at OpenAI, who worked on the system and wrote OpenAI s engineering post about it.",
+      "url": "https://blog.bytebytego.com/p/how-openai-built-chatgpts-ad-stack",
+      "publishedAt": "2026-12-14T16:30:43.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "ByteByteGo",
+      "tier": "Trusted",
+      "section": "ByteByteGo"
+    },
     {
       "title": "Free workshop: How to Evaluate an AI Agent (Muse)",
       "subtitle": "If there is one thing we can teach people, it s that writing evals is probably the most important thing. Mike Krieger (Anthropic CPO)",
@@ -81,15 +92,15 @@
       "section": "ByteByteGo"
     },
     {
-      "title": "EP235: Classic RAG, GraphRAG & Agentic RAG",
-      "subtitle": "Over to you: Do you think GraphRAG or Agentic RAG is worth the additional complexity?",
-      "url": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
-      "publishedAt": "2026-12-05T16:30:58.000Z",
+      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+      "subtitle": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "publishedAt": "2026-12-14T13:46:03.000Z",
       "reactionCount": 0,
       "commentCount": 0,
-      "publication": "ByteByteGo",
+      "publication": "Interconnects — Nathan Lambert",
       "tier": "Trusted",
-      "section": "ByteByteGo"
+      "section": "Newsletters"
     },
     {
       "title": "Advice for new people in ML",
@@ -107,17 +118,6 @@
       "subtitle": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
       "url": "https://www.interconnects.ai/p/rsis-human-factors",
       "publishedAt": "2026-12-07T22:01:39.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Interconnects — Nathan Lambert",
-      "tier": "Trusted",
-      "section": "Newsletters"
-    },
-    {
-      "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
-      "subtitle": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.",
-      "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
-      "publishedAt": "2026-12-02T19:56:47.000Z",
       "reactionCount": 0,
       "commentCount": 0,
       "publication": "Interconnects — Nathan Lambert",
@@ -158,6 +158,17 @@
       "section": "Newsletters"
     },
     {
+      "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+      "subtitle": "Your weekly listens from How I AI, part of the Lenny s Podcast Network",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+      "publishedAt": "2026-12-14T16:01:57.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Lenny's Newsletter",
+      "tier": "Must-read",
+      "section": "Newsletters"
+    },
+    {
       "title": "A grounding conversation on what AI is not changing | Jeff Patton",
       "subtitle": "Listen now (77 mins) | Jeff Patton on ditching the user story template, dancing bearware, and the two things every great product team does",
       "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
@@ -173,17 +184,6 @@
       "subtitle": "Community Wisdom 309",
       "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
       "publishedAt": "2026-12-12T16:54:41.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Lenny's Newsletter",
-      "tier": "Must-read",
-      "section": "Newsletters"
-    },
-    {
-      "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
-      "subtitle": "Watch now (34 mins) | My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why OpenAI won me back.",
-      "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
-      "publishedAt": "2026-12-11T19:15:38.000Z",
       "reactionCount": 0,
       "commentCount": 0,
       "publication": "Lenny's Newsletter",
