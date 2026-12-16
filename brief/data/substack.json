@@ -1,8 +1,19 @@
 {
   "source": "publications RSS",
   "feeds": 5,
-  "fetched_at": "2026-12-16T07:13:41.240Z",
+  "fetched_at": "2026-12-16T22:25:33.198Z",
   "items": [
+    {
+      "title": "How Uber Evaluates A Million Agentic Skill Calls Every Month",
+      "subtitle": "In this article, we ll look at how Uber improved AI agent skills.",
+      "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+      "publishedAt": "2026-12-16T16:30:39.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "ByteByteGo",
+      "tier": "Trusted",
+      "section": "ByteByteGo"
+    },
     {
       "title": "Inside Microsoft’s AI Agent Platform",
       "subtitle": "Stop attackers from exploiting your AI apps (Sponsored)",
@@ -74,17 +85,6 @@
       "subtitle": "In this article, we ll look at how Spotify built Portal to handle this.",
       "url": "https://blog.bytebytego.com/p/how-spotify-used-portal-to-reduce",
       "publishedAt": "2026-12-09T16:31:01.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "ByteByteGo",
-      "tier": "Trusted",
-      "section": "ByteByteGo"
-    },
-    {
-      "title": "How Can a Small LLM Outsmart a Bigger Model",
-      "subtitle": "How can a smaller model do so? How can we help a model use its limited capacity in an effective manner? This is what we re going to understand in this article.",
-      "url": "https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger",
-      "publishedAt": "2026-12-08T16:30:50.000Z",
       "reactionCount": 0,
       "commentCount": 0,
       "publication": "ByteByteGo",
@@ -191,6 +191,17 @@
       "section": "Newsletters"
     },
     {
+      "title": "The Rise of the Full-Stack Builder",
+      "subtitle": "My closing keynote at Opsera's AI-SDLC Summit: how PM, design and engineering merge into the product builder, and the team OS I use to start Monday.",
+      "url": "https://www.news.aakashg.com/p/product-builder-keynote",
+      "publishedAt": "2026-12-16T18:37:28.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Product Growth — Aakash Gupta",
+      "tier": "Must-read",
+      "section": "Newsletters"
+    },
+    {
       "title": "The Roadmap to Becoming a Product Builder (PB)",
       "subtitle": "PMs are becoming product builders. Who's hiring, what they pay, real case studies, the interviews, and a 12-course roadmap for any background.",
       "url": "https://www.news.aakashg.com/p/product-builder-roadmap-2027",
@@ -206,17 +217,6 @@
       "subtitle": "I priced 30 days of my Claude Code use at $5,929 on a $200 plan. Here's how to baseline your AI bill and the six levers that cut it without losing quality.",
       "url": "https://www.news.aakashg.com/p/how-to-cut-your-ai-bill",
       "publishedAt": "2026-12-12T09:14:01.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Product Growth — Aakash Gupta",
-      "tier": "Must-read",
-      "section": "Newsletters"
-    },
-    {
-      "title": "How to Measure Your AI Features, with Sumit Chauhan, EVP of Microsoft Office",
-      "subtitle": "Microsoft's Sumit Chauhan shipped Excel's agent at 57% when humans score 71%. The eval ladder before launch and the 3 numbers she reads every week after.",
-      "url": "https://www.news.aakashg.com/p/excel-agent-ship-decision",
-      "publishedAt": "2026-12-10T14:04:15.000Z",
       "reactionCount": 0,
       "commentCount": 0,
       "publication": "Product Growth — Aakash Gupta",
