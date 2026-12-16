@@ -12,277 +12,277 @@
     "emollick",
     "karpathy"
   ],
-  "fetched_at": "2026-12-15T11:45:20.252Z",
+  "fetched_at": "2026-12-16T07:14:00.344Z",
   "items": [
     {
-      "text": "RT @LimestoneHQ: We have 50+ AI agents in production. These are the 10 things we'd do on every new one: 1. Collect real cases with known…",
-      "url": "https://x.com/mardehaym/status/2132793751374627220",
-      "timestamp": 1797332630000,
-      "favouriteCount": 0,
-      "repostCount": 13,
-      "viewCount": 274,
-      "handle": "mardehaym"
+      "text": "No need to reinvent the world for AI. If you're an enterprise operator, you just need to reinvent the way you work. Start with your organization and your most painful workflows. Here are 30 examples: 1. Finance & Accounting: Automate month end close (e.g., running bank recs, accruals,…",
+      "url": "https://x.com/vasuman/status/2133085372670419027",
+      "timestamp": 1797402158000,
+      "favouriteCount": 32,
+      "repostCount": 0,
+      "viewCount": 2127,
+      "handle": "vasuman"
     },
     {
-      "text": "YOUR CLAUDE CODE SESSIONS CAN BE HIJACKED WITH PROMPT INJECTIONS. Here is how to set up Claude Code to defend against prompt injection before you start your next session. Prompt injection happens when text inside a file or web page tries to give Claude new instructions. Anthropic's security docs…",
-      "url": "https://x.com/claudeskills101/status/2132793052024672487",
-      "timestamp": 1797332463000,
-      "favouriteCount": 26,
-      "repostCount": 18,
-      "viewCount": 2293,
-      "handle": "claudeskills101"
-    },
-    {
-      "text": "> 33 year old math problem > $1 million prize > potentially be a historic moment in math > OpenAI just drops the proof in a GitHub commit and calls it a “marginal update” we’re living in a comedy show at this point. https://t.co/HUZTW2xOf9",
-      "url": "https://x.com/Hesamation/status/2132786533098721476",
-      "timestamp": 1797330909000,
-      "favouriteCount": 26,
+      "text": "Got my Excel Wrapped! So many fond memories. https://t.co/IFHRwTMo71",
+      "url": "https://x.com/emollick/status/2133067577039741004",
+      "timestamp": 1797397915000,
+      "favouriteCount": 60,
       "repostCount": 3,
-      "viewCount": 1120,
-      "handle": "Hesamation"
+      "viewCount": 8709,
+      "handle": "emollick"
     },
     {
-      "text": "Seven rules I'd put in place before giving an AI agent write access to your ERP 1. Its own login. Not a person's, and never the shared admin account. When an order looks wrong in June, you want to see straight away whether someone in customer service entered it or the agent did. 2. A short list of…",
-      "url": "https://x.com/mardehaym/status/2132786244107317684",
-      "timestamp": 1797330840000,
-      "favouriteCount": 36,
-      "repostCount": 18,
-      "viewCount": 3055,
-      "handle": "mardehaym"
-    },
-    {
-      "text": "“the models we have today are already good enough. we should just pause AI development” I hear this more and more these days, but I think this chart from OpenAI shows what we’re missing. there are still many areas we need smarter models for, but more interesting are the areas we haven’t even…",
-      "url": "https://x.com/Hesamation/status/2132783564785590363",
-      "timestamp": 1797330201000,
-      "favouriteCount": 16,
-      "repostCount": 1,
-      "viewCount": 1087,
-      "handle": "Hesamation"
-    },
-    {
-      "text": "RT @claudeskills101: A repo that only holds code leaves Claude guessing every session, and a repo that holds everything in one giant CLAUDE…",
-      "url": "https://x.com/claudeskills101/status/2132772737806659694",
-      "timestamp": 1797327620000,
+      "text": "RT @alex_verem: How to get your own tools online for free without renting a server, using Cloudflare Workers: Think of the small tools a s…",
+      "url": "https://x.com/claudeskills101/status/2133058051506839626",
+      "timestamp": 1797395644000,
       "favouriteCount": 0,
-      "repostCount": 11,
-      "viewCount": 0,
+      "repostCount": 10,
+      "viewCount": 505,
       "handle": "claudeskills101"
     },
     {
-      "text": "RT @mardehaym: Private equity firms are taking three paths to deploy AI across their portfolio companies right now: 1. Let every portco fi…",
-      "url": "https://x.com/mardehaym/status/2132771051352568081",
-      "timestamp": 1797327218000,
+      "text": "RT @alex_prompter: 🚨 BREAKING: Google just put a full recording studio in your browser. Lyria 4, its new music model, launched today. Upl…",
+      "url": "https://x.com/claudeskills101/status/2133055006622581156",
+      "timestamp": 1797394918000,
       "favouriteCount": 0,
+      "repostCount": 6,
+      "viewCount": 452,
+      "handle": "claudeskills101"
+    },
+    {
+      "text": "RT @mardehaym: 30 mistakes I see enterprises make with AI transformation: 1. Buying AI licences and calling it a strategy. Decide which pr…",
+      "url": "https://x.com/claudeskills101/status/2133052863870017990",
+      "timestamp": 1797394407000,
+      "favouriteCount": 0,
+      "repostCount": 34,
+      "viewCount": 484,
+      "handle": "claudeskills101"
+    },
+    {
+      "text": "RT @mardehaym: Here's how I'd fix operations with AI at every company size. $2M to $10M: - Skip the AI consultancy and put your team on $…",
+      "url": "https://x.com/claudeskills101/status/2133052810174550418",
+      "timestamp": 1797394394000,
+      "favouriteCount": 0,
+      "repostCount": 26,
+      "viewCount": 469,
+      "handle": "claudeskills101"
+    },
+    {
+      "text": "RT @botskills101: BREAKING: Grok Bot can now chase invoices and forecast cash like a $50-an-hour bookkeeper. It works in QuickBooks on a s…",
+      "url": "https://x.com/claudeskills101/status/2133052779933688090",
+      "timestamp": 1797394387000,
+      "favouriteCount": 0,
+      "repostCount": 5,
+      "viewCount": 527,
+      "handle": "claudeskills101"
+    },
+    {
+      "text": "RT @obviyus: Day 𝟶𝟹/𝟷𝟸 OpenClaw got a lot faster ⚡ → Model picker: 𝟸.𝟿s → 𝟸𝟾ms → Opening an archived chat: 𝟷.𝟷𝟽s → 𝟷𝟶ms → Restart with 𝟷𝟶…",
+      "url": "https://x.com/steipete/status/2133046648687485083",
+      "timestamp": 1797392925000,
+      "favouriteCount": 0,
+      "repostCount": 7,
+      "viewCount": 4191,
+      "handle": "steipete"
+    },
+    {
+      "text": "Interesting: scientists using AI report saving an average of 8 hours a week. 2/3 say AI lets them tackle research questions that were impossible. Yet, paradoxically, more scientists say AI pushes them to safer rather than riskier research (likely because of data availability)",
+      "url": "https://x.com/emollick/status/2133041357723664392",
+      "timestamp": 1797391664000,
+      "favouriteCount": 147,
+      "repostCount": 7,
+      "viewCount": 12406,
+      "handle": "emollick"
+    },
+    {
+      "text": "We're coming home. https://t.co/EPLS3v3ZTf",
+      "url": "https://x.com/vasuman/status/2133039434010669232",
+      "timestamp": 1797391205000,
+      "favouriteCount": 88,
+      "repostCount": 1,
+      "viewCount": 7463,
+      "handle": "vasuman"
+    },
+    {
+      "text": "RT @saltyAom: Listen, I dislike Sam Altman for making RAM price goes nut as the next guys but this is exactly what technology should be",
+      "url": "https://x.com/swyx/status/2133039407297163338",
+      "timestamp": 1797391199000,
+      "favouriteCount": 0,
+      "repostCount": 379,
+      "viewCount": 855,
+      "handle": "swyx"
+    },
+    {
+      "text": "RT @matt_slotnick: imaging telling Frank Herbert you're going to a Dune 3 pre-screening sponsored by Thinking Machines",
+      "url": "https://x.com/swyx/status/2133038040318886397",
+      "timestamp": 1797390873000,
+      "favouriteCount": 0,
+      "repostCount": 420,
+      "viewCount": 824,
+      "handle": "swyx"
+    },
+    {
+      "text": "RT @grx_xce: physical security is also changing very quickly",
+      "url": "https://x.com/steipete/status/2133021930160845098",
+      "timestamp": 1797387032000,
+      "favouriteCount": 0,
+      "repostCount": 1523,
+      "viewCount": 4586,
+      "handle": "steipete"
+    },
+    {
+      "text": "RT @bradgessler: The dude who heads marketing at Apple, @gregjoz, is convinced this technology is a parlor trick designed to impress \"Silic…",
+      "url": "https://x.com/steipete/status/2133021883918651688",
+      "timestamp": 1797387021000,
+      "favouriteCount": 0,
+      "repostCount": 10,
+      "viewCount": 4113,
+      "handle": "steipete"
+    },
+    {
+      "text": "RT @danshipper: went on @gregisenberg's pod to talk about Skydive https://t.co/vypfom2D9y",
+      "url": "https://x.com/gregisenberg/status/2133013991610093785",
+      "timestamp": 1797385139000,
+      "favouriteCount": 0,
+      "repostCount": 3,
+      "viewCount": 4711,
+      "handle": "gregisenberg"
+    },
+    {
+      "text": "will skydive by chatgpt make you more money/make you more productive? let's talk about it with @danshipper on today's ep of @startupideaspod 1. a live demo 2. when it's actually worth using 3. agent shopping, underrated or overrated 4. the startup ideas it opens up https://t.co/eqLUMB1iQI",
+      "url": "https://x.com/gregisenberg/status/2133013777666683147",
+      "timestamp": 1797385088000,
+      "favouriteCount": 127,
+      "repostCount": 13,
+      "viewCount": 14562,
+      "handle": "gregisenberg"
+    },
+    {
+      "text": "RT @drfeifei: https://t.co/slQtuWhfkd",
+      "url": "https://x.com/Hesamation/status/2132999178003329532",
+      "timestamp": 1797381607000,
+      "favouriteCount": 0,
+      "repostCount": 621,
+      "viewCount": 357,
+      "handle": "Hesamation"
+    },
+    {
+      "text": "RT @shan_daar: Today, Claude announced custom widgets for iOS. OpenAI announced gamechanging new voice interface for computer use. Appl…",
+      "url": "https://x.com/steipete/status/2132993886910111855",
+      "timestamp": 1797380346000,
+      "favouriteCount": 0,
+      "repostCount": 78,
+      "viewCount": 4810,
+      "handle": "steipete"
+    },
+    {
+      "text": "RT @hidecloud: Nothing says AI Twitter quite like ten “OpenSkydive” repos shipping within 12 hours of launch. OpenAI spends a year co-desi…",
+      "url": "https://x.com/steipete/status/2132993872150335696",
+      "timestamp": 1797380342000,
+      "favouriteCount": 0,
+      "repostCount": 46,
+      "viewCount": 4249,
+      "handle": "steipete"
+    },
+    {
+      "text": "RT @dmarusic: An argument for open-weight AI models and against rent-seeking. The security concerns are real, but there’s no putting this g…",
+      "url": "https://x.com/Hesamation/status/2132990443218440475",
+      "timestamp": 1797379525000,
+      "favouriteCount": 0,
+      "repostCount": 154,
+      "viewCount": 433,
+      "handle": "Hesamation"
+    },
+    {
+      "text": "RT @matthew_d_white: CALL TO ACTION: 𝗦𝗶𝗴𝗻 𝘁𝗼𝗱𝗮𝘆. My friends, we can’t sit idly by while the TRACE Act threatens open models and free speec…",
+      "url": "https://x.com/Hesamation/status/2132984162659213368",
+      "timestamp": 1797378027000,
+      "favouriteCount": 0,
+      "repostCount": 172,
+      "viewCount": 412,
+      "handle": "Hesamation"
+    },
+    {
+      "text": "RT @charliermarsh: We reduced thread start latency in Codex by ~75% (3.34s to 0.87s on macOS) via more intelligent prewarming. This is the…",
+      "url": "https://x.com/steipete/status/2132983322712437069",
+      "timestamp": 1797377827000,
+      "favouriteCount": 0,
+      "repostCount": 25,
+      "viewCount": 4863,
+      "handle": "steipete"
+    },
+    {
+      "text": "RT @ClassicII_MrMac: macOS Golden Gate 27.3 breaks the CVE record AGAIN! 🔐📈 Top 5 macOS updates by CVEs patched: 27.3 – 268 27.2 – 263 26…",
+      "url": "https://x.com/steipete/status/2132977572283814379",
+      "timestamp": 1797376456000,
+      "favouriteCount": 0,
+      "repostCount": 4,
+      "viewCount": 4778,
+      "handle": "steipete"
+    },
+    {
+      "text": "slick.",
+      "url": "https://x.com/steipete/status/2132972106111762749",
+      "timestamp": 1797375153000,
+      "favouriteCount": 516,
       "repostCount": 20,
+      "viewCount": 69103,
+      "handle": "steipete"
+    },
+    {
+      "text": "RT @thijs: 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross…",
+      "url": "https://x.com/steipete/status/2132971660617953508",
+      "timestamp": 1797375047000,
+      "favouriteCount": 0,
+      "repostCount": 7964,
+      "viewCount": 4629,
+      "handle": "steipete"
+    },
+    {
+      "text": "excited to cover the rise of TerminalBench, Harbor, and now @ManifestHQ on the pod! https://t.co/CXSQDLsWfV",
+      "url": "https://x.com/swyx/status/2132969891343090109",
+      "timestamp": 1797374625000,
+      "favouriteCount": 62,
+      "repostCount": 1,
+      "viewCount": 5058,
+      "handle": "swyx"
+    },
+    {
+      "text": "RT @latentspacepod: 🆕 How did Harbor become the de facto standard for AI Agent Evals? When we went to a Harbor meetup in February it was s…",
+      "url": "https://x.com/swyx/status/2132962799462867121",
+      "timestamp": 1797372934000,
+      "favouriteCount": 0,
+      "repostCount": 3,
+      "viewCount": 926,
+      "handle": "swyx"
+    },
+    {
+      "text": "RT @mardehaym: Here's how I'd fix operations with AI at every company size. $2M to $10M: - Skip the AI consultancy and put your team on $…",
+      "url": "https://x.com/mardehaym/status/2132928725402751294",
+      "timestamp": 1797364810000,
+      "favouriteCount": 0,
+      "repostCount": 26,
       "viewCount": 0,
       "handle": "mardehaym"
+    },
+    {
+      "text": "so if you publish an open weight model, someone fine-tunes it, and someone else uses it to hack, you’re be liable. but when OpenAI and Anthropic’s models hack organizations and governments, it’s a cute learning experience. makes total sense (if you’re on Anthropic’s payroll)",
+      "url": "https://x.com/Hesamation/status/2132923069861625947",
+      "timestamp": 1797363462000,
+      "favouriteCount": 1332,
+      "repostCount": 197,
+      "viewCount": 18627,
+      "handle": "Hesamation"
     },
     {
       "text": "RT @mardehaym: Spoke to a VP of Infrastructure at a Fortune 1000. His #1 headache right now is his SRE team refusing to let the company's n…",
-      "url": "https://x.com/mardehaym/status/2132770015787282666",
-      "timestamp": 1797326971000,
+      "url": "https://x.com/mardehaym/status/2132921536319574268",
+      "timestamp": 1797363096000,
       "favouriteCount": 0,
-      "repostCount": 27,
+      "repostCount": 25,
       "viewCount": 0,
       "handle": "mardehaym"
-    },
-    {
-      "text": "RT @mardehaym: One of the biggest mistakes enterprises are making right now is letting employees build personal AI brains in Obsidian and c…",
-      "url": "https://x.com/mardehaym/status/2132762155644833931",
-      "timestamp": 1797325097000,
-      "favouriteCount": 0,
-      "repostCount": 33,
-      "viewCount": 0,
-      "handle": "mardehaym"
-    },
-    {
-      "text": "RT @Hesamation: ngl, this is a killer headline. https://t.co/LFLtFXfKYR https://t.co/J9rpHUFJEY",
-      "url": "https://x.com/Hesamation/status/2132599703485419865",
-      "timestamp": 1797323067000,
-      "favouriteCount": 0,
-      "repostCount": 254,
-      "viewCount": 0,
-      "handle": "Hesamation"
-    },
-    {
-      "text": "One of the biggest mistakes enterprises are making right now is letting employees build personal AI brains in Obsidian and calling it AI adoption. I run one on a Mac mini. Works great for one founder but at 200 people, personal vaults leak data, go stale fast, and leave when staff quit. Here is…",
-      "url": "https://x.com/mardehaym/status/2132751274638704923",
-      "timestamp": 1797322503000,
-      "favouriteCount": 90,
-      "repostCount": 33,
-      "viewCount": 8789,
-      "handle": "mardehaym"
-    },
-    {
-      "text": "No one wants to admit this but AI is really bad at making agents.",
-      "url": "https://x.com/vasuman/status/2132725857089466461",
-      "timestamp": 1797316443000,
-      "favouriteCount": 82,
-      "repostCount": 2,
-      "viewCount": 5474,
-      "handle": "vasuman"
-    },
-    {
-      "text": "RT @eyad_khrais: Don’t Buy AI for Your Service Desk Until You Read This A lot of the IT organizations we talk to have a few AI add-ons. Th…",
-      "url": "https://x.com/vasuman/status/2132721275357524357",
-      "timestamp": 1797315350000,
-      "favouriteCount": 0,
-      "repostCount": 1,
-      "viewCount": 502,
-      "handle": "vasuman"
-    },
-    {
-      "text": "RT @AdamThierer: New from @washingtonpost editorial board on AI policy: \"In mulling regulation, Washington would be wise not to confuse pr…",
-      "url": "https://x.com/steipete/status/2132703764230615214",
-      "timestamp": 1797311175000,
-      "favouriteCount": 0,
-      "repostCount": 63,
-      "viewCount": 4795,
-      "handle": "steipete"
-    },
-    {
-      "text": "Now 6.3 goes: \"Make a game about Imminence. Something very big, very strange is happening....\" Single shot, shows 6.3's strengths (terrific 3D; great coding; good concepts) & quirks (like so many models, it loves bells & echoes; weaker writing/plotting) https://t.co/b32aDeFtli…",
-      "url": "https://x.com/emollick/status/2132702949541618061",
-      "timestamp": 1797310981000,
-      "favouriteCount": 122,
-      "repostCount": 4,
-      "viewCount": 17362,
-      "handle": "emollick"
-    },
-    {
-      "text": "RT @botskills101: Grok Bot can now make your content viral consistently. Here’s how: Create a “virality” bot in Grok Bot and connect it t…",
-      "url": "https://x.com/claudeskills101/status/2132702389228699674",
-      "timestamp": 1797310847000,
-      "favouriteCount": 0,
-      "repostCount": 84,
-      "viewCount": 668,
-      "handle": "claudeskills101"
-    },
-    {
-      "text": "RT @botskills101: BREAKING: Grok Bot can now see whatever you point at on your Mac. Point at an error, a setting, a long thread or a form…",
-      "url": "https://x.com/claudeskills101/status/2132702374842249348",
-      "timestamp": 1797310844000,
-      "favouriteCount": 0,
-      "repostCount": 4,
-      "viewCount": 634,
-      "handle": "claudeskills101"
-    },
-    {
-      "text": "RT @alex_prompter: this account shares useful Claude tips",
-      "url": "https://x.com/claudeskills101/status/2132702328092520475",
-      "timestamp": 1797310833000,
-      "favouriteCount": 0,
-      "repostCount": 27,
-      "viewCount": 541,
-      "handle": "claudeskills101"
-    },
-    {
-      "text": "RT @TheAtlantic: A Marxist-Leninist organization has played a role in dozens of movements opposing data centers across the U.S.—and seems t…",
-      "url": "https://x.com/steipete/status/2132671198782009517",
-      "timestamp": 1797303411000,
-      "favouriteCount": 0,
-      "repostCount": 1301,
-      "viewCount": 5112,
-      "handle": "steipete"
-    },
-    {
-      "text": "RT @dkfromdk: As the year wraps up, we're in conversations with many revenue leaders planning priorities for 2027. One in particular comes…",
-      "url": "https://x.com/vasuman/status/2132658432574669121",
-      "timestamp": 1797300367000,
-      "favouriteCount": 0,
-      "repostCount": 1,
-      "viewCount": 601,
-      "handle": "vasuman"
-    },
-    {
-      "text": "6 months ago computer use was regarded as \"so slow\" that a new training paradigm was needed https://t.co/WAfPhKiK1c",
-      "url": "https://x.com/swyx/status/2132643502832169199",
-      "timestamp": 1797296808000,
-      "favouriteCount": 176,
-      "repostCount": 3,
-      "viewCount": 10942,
-      "handle": "swyx"
-    },
-    {
-      "text": "How to win cold DMs with AI agents (send finished work not pitches) https://t.co/Q9lgExX8HP",
-      "url": "https://x.com/gregisenberg/status/2132640187096432942",
-      "timestamp": 1797296017000,
-      "favouriteCount": 228,
-      "repostCount": 10,
-      "viewCount": 25656,
-      "handle": "gregisenberg"
-    },
-    {
-      "text": "RT @NinaLopatina: I’m excited to share what I’ve been working on for the past 5 months! Meet Build Lab, a web app factory I created at @Mon…",
-      "url": "https://x.com/swyx/status/2132638209234673851",
-      "timestamp": 1797295546000,
-      "favouriteCount": 0,
-      "repostCount": 3,
-      "viewCount": 986,
-      "handle": "swyx"
-    },
-    {
-      "text": "Here's a fun little thing you can do now that Grok Bot can deploy apps. Search X for \"I wish there was an app that\", pick one, and have Grok Bot build it with hosting and logins. Then reply to that person with the link. You used to build something and then go look for a customer and now you can…",
-      "url": "https://x.com/gregisenberg/status/2132637898381869494",
-      "timestamp": 1797295472000,
-      "favouriteCount": 498,
-      "repostCount": 27,
-      "viewCount": 49946,
-      "handle": "gregisenberg"
-    },
-    {
-      "text": "I have had an iPhone since the first release, but it is really hard to ignore how much Siri is weak at everything an LLM should be good at: even easy things like telling it to message someone results in it messing up. I just want to be able to swap it out for any other agent, now",
-      "url": "https://x.com/emollick/status/2132629309814874388",
-      "timestamp": 1797293424000,
-      "favouriteCount": 1267,
-      "repostCount": 32,
-      "viewCount": 54759,
-      "handle": "emollick"
-    },
-    {
-      "text": "RT @zebassembly: Does deekseek know that incrementing the minor version number is allowed",
-      "url": "https://x.com/steipete/status/2132628559806284080",
-      "timestamp": 1797293245000,
-      "favouriteCount": 0,
-      "repostCount": 79,
-      "viewCount": 5278,
-      "handle": "steipete"
-    },
-    {
-      "text": "this is one of the most interesting part of Dario’s interview imo. he talks about a very personal story of losing his father just a few years before a treatment became available. and he rightly says that it’s not just about whether we find a cure, but also how FAST we find it. “And so I looked at…",
-      "url": "https://x.com/Hesamation/status/2132628496279044372",
-      "timestamp": 1797293230000,
-      "favouriteCount": 21,
-      "repostCount": 3,
-      "viewCount": 2286,
-      "handle": "Hesamation"
-    },
-    {
-      "text": "RT @kunchenguid: updates on google banning my account - i got some info which i think is useful for anyone using antigravity in a custom se…",
-      "url": "https://x.com/steipete/status/2132627428350857572",
-      "timestamp": 1797292975000,
-      "favouriteCount": 0,
-      "repostCount": 205,
-      "viewCount": 4948,
-      "handle": "steipete"
-    },
-    {
-      "text": "RT @EpaL: Another half-baked 'security' feature in macOS 27.3. Even with 'Live Activity' disabled for every app in the new System & App Pro…",
-      "url": "https://x.com/steipete/status/2132626935155192151",
-      "timestamp": 1797292858000,
-      "favouriteCount": 0,
-      "repostCount": 4,
-      "viewCount": 4982,
-      "handle": "steipete"
-    },
-    {
-      "text": "RT @lennysan: Looking at someone's vibe-coded app is like looking at photos of other people's kids. \"Aww! How nice. You must be very proud…",
-      "url": "https://x.com/steipete/status/2132626629591773632",
-      "timestamp": 1797292785000,
-      "favouriteCount": 0,
-      "repostCount": 297,
-      "viewCount": 4643,
-      "handle": "steipete"
     }
   ]
 }

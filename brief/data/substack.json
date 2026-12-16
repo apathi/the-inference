@@ -1,8 +1,19 @@
 {
   "source": "publications RSS",
   "feeds": 5,
-  "fetched_at": "2026-12-15T11:44:59.165Z",
+  "fetched_at": "2026-12-16T07:13:41.240Z",
   "items": [
+    {
+      "title": "Inside Microsoft’s AI Agent Platform",
+      "subtitle": "Stop attackers from exploiting your AI apps (Sponsored)",
+      "url": "https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform",
+      "publishedAt": "2026-12-15T16:30:50.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "ByteByteGo",
+      "tier": "Trusted",
+      "section": "ByteByteGo"
+    },
     {
       "title": "How OpenAI Built ChatGPT’s Ad Stack: An Intro to Chat-Based Ad Systems",
       "subtitle": "We spoke with Ritendra Datta and Karthik Gopalratnam, Members of Technical Staff at OpenAI, who worked on the system and wrote OpenAI s engineering post about it.",
@@ -81,15 +92,15 @@
       "section": "ByteByteGo"
     },
     {
-      "title": "What Is Machine Unlearning And How It Works",
-      "subtitle": "In this article, we re going to look at what machine unlearning is and how it works.",
-      "url": "https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how",
-      "publishedAt": "2026-12-07T16:31:03.000Z",
+      "title": "Can you trust Hugging Face downloads as a metric of success?",
+      "subtitle": "+ a constant acceleration in local model adoption across 2026.",
+      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "publishedAt": "2026-12-15T12:02:51.000Z",
       "reactionCount": 0,
       "commentCount": 0,
-      "publication": "ByteByteGo",
+      "publication": "Interconnects — Nathan Lambert",
       "tier": "Trusted",
-      "section": "ByteByteGo"
+      "section": "Newsletters"
     },
     {
       "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
@@ -107,17 +118,6 @@
       "subtitle": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
       "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
       "publishedAt": "2026-12-11T14:29:50.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Interconnects — Nathan Lambert",
-      "tier": "Trusted",
-      "section": "Newsletters"
-    },
-    {
-      "title": "RSI's human factors",
-      "subtitle": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
-      "url": "https://www.interconnects.ai/p/rsis-human-factors",
-      "publishedAt": "2026-12-07T22:01:39.000Z",
       "reactionCount": 0,
       "commentCount": 0,
       "publication": "Interconnects — Nathan Lambert",
@@ -158,6 +158,28 @@
       "section": "Newsletters"
     },
     {
+      "title": "I want your feedback",
+      "subtitle": "Take the 2026 readers survey fabulous prizes await!",
+      "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
+      "publishedAt": "2026-12-15T20:02:30.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Lenny's Newsletter",
+      "tier": "Must-read",
+      "section": "Newsletters"
+    },
+    {
+      "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+      "subtitle": "Listen now | How Google went from cooked to releasing the model of the year with Neon",
+      "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+      "publishedAt": "2026-12-15T13:31:52.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Lenny's Newsletter",
+      "tier": "Must-read",
+      "section": "Newsletters"
+    },
+    {
       "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
       "subtitle": "Your weekly listens from How I AI, part of the Lenny s Podcast Network",
       "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
@@ -169,24 +191,13 @@
       "section": "Newsletters"
     },
     {
-      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
-      "subtitle": "Listen now (77 mins) | Jeff Patton on ditching the user story template, dancing bearware, and the two things every great product team does",
-      "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
-      "publishedAt": "2026-12-13T13:31:59.000Z",
+      "title": "The Roadmap to Becoming a Product Builder (PB)",
+      "subtitle": "PMs are becoming product builders. Who's hiring, what they pay, real case studies, the interviews, and a 12-course roadmap for any background.",
+      "url": "https://www.news.aakashg.com/p/product-builder-roadmap-2027",
+      "publishedAt": "2026-12-15T17:56:41.000Z",
       "reactionCount": 0,
       "commentCount": 0,
-      "publication": "Lenny's Newsletter",
-      "tier": "Must-read",
-      "section": "Newsletters"
-    },
-    {
-      "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
-      "subtitle": "Community Wisdom 309",
-      "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
-      "publishedAt": "2026-12-12T16:54:41.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Lenny's Newsletter",
+      "publication": "Product Growth — Aakash Gupta",
       "tier": "Must-read",
       "section": "Newsletters"
     },
@@ -206,17 +217,6 @@
       "subtitle": "Microsoft's Sumit Chauhan shipped Excel's agent at 57% when humans score 71%. The eval ladder before launch and the 3 numbers she reads every week after.",
       "url": "https://www.news.aakashg.com/p/excel-agent-ship-decision",
       "publishedAt": "2026-12-10T14:04:15.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Product Growth — Aakash Gupta",
-      "tier": "Must-read",
-      "section": "Newsletters"
-    },
-    {
-      "title": "I Agentified My Entire Customer Feedback Loop, with Atlassian Principal AI PM Avinoam Zelenko",
-      "subtitle": "Atlassian PM Avinoam Zelenko turns every piece of customer feedback into a call, a recap and a weekly theme report, with three automation rules and two agents.",
-      "url": "https://www.news.aakashg.com/p/automate-customer-feedback-loop",
-      "publishedAt": "2026-12-07T23:58:05.000Z",
       "reactionCount": 0,
       "commentCount": 0,
       "publication": "Product Growth — Aakash Gupta",

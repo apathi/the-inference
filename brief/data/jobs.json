@@ -2,7 +2,7 @@
   "source": "hn.algolia.com",
   "thread": "Ask HN: Who is hiring? (December 2026)",
   "thread_url": "https://news.ycombinator.com/item?id=50716606",
-  "fetched_at": "2026-12-15T11:44:56.804Z",
+  "fetched_at": "2026-12-16T07:13:40.152Z",
   "items": [
     {
       "company": "Tasig",
@@ -104,12 +104,12 @@
       "relevant": true
     },
     {
-      "company": "Lyra",
-      "role": "Full-Time",
-      "location": "Hybrid Remote/SF (US Citizenship Required)",
-      "type": "",
-      "salary": "",
-      "url": "https://news.ycombinator.com/item?id=50718427",
+      "company": "Hightouch",
+      "role": "Multiple Roles",
+      "location": "Remote (US or Canada)",
+      "type": "Full-time",
+      "salary": "$180,000 - $400,000 USD + equity Hightouch is building an AI platform for marketing and growth teams. It’s not just about the LLM hype though!",
+      "url": "https://news.ycombinator.com/item?id=50718533",
       "relevant": true
     }
   ]
