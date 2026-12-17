@@ -1,8 +1,19 @@
 {
   "source": "publications RSS",
   "feeds": 5,
-  "fetched_at": "2026-12-16T22:25:33.198Z",
+  "fetched_at": "2026-12-17T19:26:19.213Z",
   "items": [
+    {
+      "title": "FanOut and FanIn: Two Shapes of Distribution",
+      "subtitle": "In this article, we re going to look at these patterns in more detail.",
+      "url": "https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution",
+      "publishedAt": "2026-12-17T16:30:41.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "ByteByteGo",
+      "tier": "Trusted",
+      "section": "ByteByteGo"
+    },
     {
       "title": "How Uber Evaluates A Million Agentic Skill Calls Every Month",
       "subtitle": "In this article, we ll look at how Uber improved AI agent skills.",
@@ -74,17 +85,6 @@
       "subtitle": "When you have an application that saves a change, what should happen next?",
       "url": "https://blog.bytebytego.com/p/the-full-spectrum-of-data-consistency",
       "publishedAt": "2026-12-10T16:31:00.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "ByteByteGo",
-      "tier": "Trusted",
-      "section": "ByteByteGo"
-    },
-    {
-      "title": "How Spotify Used Portal to Reduce Claude Code Tokens by 90%",
-      "subtitle": "In this article, we ll look at how Spotify built Portal to handle this.",
-      "url": "https://blog.bytebytego.com/p/how-spotify-used-portal-to-reduce",
-      "publishedAt": "2026-12-09T16:31:01.000Z",
       "reactionCount": 0,
       "commentCount": 0,
       "publication": "ByteByteGo",

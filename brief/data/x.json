@@ -12,277 +12,277 @@
     "emollick",
     "karpathy"
   ],
-  "fetched_at": "2026-12-16T22:25:51.800Z",
+  "fetched_at": "2026-12-17T19:26:38.503Z",
   "items": [
     {
-      "text": "RT @OSAIDefense: Senator, you’re treating downloadable software like manufactured goods. Open-weight AI models aren’t products rolling off…",
-      "url": "https://x.com/Hesamation/status/2133327490479448137",
-      "timestamp": 1797459883000,
-      "favouriteCount": 0,
-      "repostCount": 48,
-      "viewCount": 122,
-      "handle": "Hesamation"
-    },
-    {
-      "text": "RT @nkohari: \"All software companies are cooked, except my software company, which is unique and special and will never die\"",
-      "url": "https://x.com/steipete/status/2133314517228728643",
-      "timestamp": 1797456790000,
-      "favouriteCount": 0,
-      "repostCount": 38,
-      "viewCount": 2925,
-      "handle": "steipete"
-    },
-    {
-      "text": "RT @mardehaym: Here's how I'd fix operations with AI at every company size. $2M to $10M: - Skip the AI consultancy and put your team on $…",
-      "url": "https://x.com/mardehaym/status/2133291082972823843",
-      "timestamp": 1797451203000,
-      "favouriteCount": 0,
-      "repostCount": 27,
-      "viewCount": 0,
-      "handle": "mardehaym"
-    },
-    {
-      "text": "the irony is unreal… while there are calls to restrict open weight models in the name of safety, former head of safeguards research at Anthropic shares his sworn testimony: > Opus 4 shipped with safeguard vulnerabilities > safety concerns met with Slack emojis > security bar lowered 8 days before…",
-      "url": "https://x.com/Hesamation/status/2133289485358289111",
-      "timestamp": 1797450822000,
-      "favouriteCount": 19,
-      "repostCount": 2,
-      "viewCount": 1173,
-      "handle": "Hesamation"
-    },
-    {
-      "text": "RT @antoniosarosi: \"I'm gonna make so much money fixing AI slop these vibe-coders are introducing so many security issues someone has to fi…",
-      "url": "https://x.com/steipete/status/2133281537403814086",
-      "timestamp": 1797448927000,
+      "text": "RT @FakePsyho: Another data point showing how crazy AI progress has been over the past few months. I'm currently revisiting the AWTF2026 c…",
+      "url": "https://x.com/steipete/status/2133642487512420571",
+      "timestamp": 1797534984000,
       "favouriteCount": 0,
       "repostCount": 76,
-      "viewCount": 3975,
+      "viewCount": 2014,
       "handle": "steipete"
     },
     {
-      "text": "RT @claudeskills101: YOU DO NOT have to build Claude agents from scratch There are already more than 600 ready-made agents and skills on G…",
-      "url": "https://x.com/claudeskills101/status/2133273696358068368",
-      "timestamp": 1797447058000,
-      "favouriteCount": 0,
-      "repostCount": 2,
-      "viewCount": 0,
-      "handle": "claudeskills101"
-    },
-    {
-      "text": "RT @yanndubs: One of our main goals for 6.3 Astra was to combine the best of our ChatGPT and Codex models. That really improved the model’s…",
-      "url": "https://x.com/steipete/status/2133270539699617854",
-      "timestamp": 1797446305000,
-      "favouriteCount": 0,
-      "repostCount": 42,
-      "viewCount": 4084,
-      "handle": "steipete"
-    },
-    {
-      "text": "RT @LundukeJournal: The GIMP project has banned all AI contributions. “WARNING: no genAI-generated contents is allowed in any repository m…",
-      "url": "https://x.com/steipete/status/2133270196932714871",
-      "timestamp": 1797446223000,
-      "favouriteCount": 0,
-      "repostCount": 52,
-      "viewCount": 3925,
-      "handle": "steipete"
-    },
-    {
-      "text": "RT @morganlinton: This is pretty wild. Skydive is so crazy fast, it actually fooled Diogo, and he thought the video was sped up, so he wrot…",
-      "url": "https://x.com/steipete/status/2133270106801316242",
-      "timestamp": 1797446202000,
-      "favouriteCount": 0,
+      "text": "New paper by Dr. Meincke, a PI at my Lab: the kinds of ideas that AIs generate cluster around similar ideas. The GPT family & Gemini family are distinct areas, but open weights AIs have similar ideas to Claude. Combining models of different clusters helps https://t.co/sVT86LdlYJ…",
+      "url": "https://x.com/emollick/status/2133641926641668201",
+      "timestamp": 1797534851000,
+      "favouriteCount": 21,
       "repostCount": 4,
-      "viewCount": 3833,
-      "handle": "steipete"
+      "viewCount": 2938,
+      "handle": "emollick"
     },
     {
-      "text": "RT @claudeskills101: BREAKING: Claude can now build widgets for your iPhone or Android Home Screen. Describe one in a chat, add it to your…",
-      "url": "https://x.com/claudeskills101/status/2133268577419710915",
-      "timestamp": 1797445837000,
-      "favouriteCount": 0,
-      "repostCount": 1,
-      "viewCount": 0,
-      "handle": "claudeskills101"
-    },
-    {
-      "text": "Hot take: if an LLM is running more than 20% of the steps in your AI agent, it will fail in production. Everyone keeps saying better models will fix agent reliability. After shipping agentic systems inside real companies, I'm convinced reliability comes almost entirely from the boring software…",
-      "url": "https://x.com/mardehaym/status/2133250302224760898",
-      "timestamp": 1797441480000,
-      "favouriteCount": 77,
-      "repostCount": 14,
-      "viewCount": 10675,
-      "handle": "mardehaym"
-    },
-    {
-      "text": "just caught one of the weird bot accounts on our youtube leaking their prompt why do people do this? https://t.co/6Kr97NXVmK",
-      "url": "https://x.com/swyx/status/2133250191809712613",
-      "timestamp": 1797441454000,
-      "favouriteCount": 83,
-      "repostCount": 1,
-      "viewCount": 12533,
-      "handle": "swyx"
-    },
-    {
-      "text": "RT @mardehaym: The top 103 AI pain points enterprise and mid-market buyers face right now Tier 1: Most frequent execution and infrastructu…",
-      "url": "https://x.com/mardehaym/status/2133250136763752959",
-      "timestamp": 1797441441000,
-      "favouriteCount": 0,
-      "repostCount": 108,
-      "viewCount": 0,
-      "handle": "mardehaym"
-    },
-    {
-      "text": "RT @VoltaiOfficial: Our team invented the core methods the chip industry uses to do formal verification. Those methods were built for huma…",
-      "url": "https://x.com/vasuman/status/2133249103505264901",
-      "timestamp": 1797441194000,
-      "favouriteCount": 0,
-      "repostCount": 52,
-      "viewCount": 582,
-      "handle": "vasuman"
-    },
-    {
-      "text": "RT @claudeskills101: Most security scanners flood you with 500 warnings. This Claude Code skill gives you only the bugs an attacker could…",
-      "url": "https://x.com/claudeskills101/status/2133248529292464173",
-      "timestamp": 1797441057000,
+      "text": "RT @claudeskills101: BREAKING: This one prompt lets Opus 5.5 turn your projects into polished, editable videos. I ran it on Claude Code's…",
+      "url": "https://x.com/claudeskills101/status/2133641146685694101",
+      "timestamp": 1797534665000,
       "favouriteCount": 0,
       "repostCount": 3,
       "viewCount": 0,
       "handle": "claudeskills101"
     },
     {
-      "text": "RT @mardehaym: AI transformation leaders, thank me later. https://t.co/vQtVi0r55O",
-      "url": "https://x.com/mardehaym/status/2133247779443286070",
-      "timestamp": 1797440879000,
+      "text": "RT @hwchase17: 🐦‍⬛Mining coding agent traces with Raven-1 Raven-1 is a first of its kind \"trajectory model\" (optimized for analyzing agent…",
+      "url": "https://x.com/swyx/status/2133632620407964139",
+      "timestamp": 1797532632000,
       "favouriteCount": 0,
-      "repostCount": 36,
+      "repostCount": 12,
+      "viewCount": 496,
+      "handle": "swyx"
+    },
+    {
+      "text": "RT @rheags: I'm excited to share a preview of Flow, a voice to do more in your everyday life. So much of the magic of AI goes undiscovered…",
+      "url": "https://x.com/swyx/status/2133632502145384608",
+      "timestamp": 1797532604000,
+      "favouriteCount": 0,
+      "repostCount": 28,
+      "viewCount": 537,
+      "handle": "swyx"
+    },
+    {
+      "text": "RT @mardehaym: The top 103 production AI workflows that will move EBITDA in enterprise companies in 2027 Tier 1: Finance, close, cash conv…",
+      "url": "https://x.com/mardehaym/status/2133628577006666031",
+      "timestamp": 1797531668000,
+      "favouriteCount": 0,
+      "repostCount": 15,
       "viewCount": 0,
       "handle": "mardehaym"
     },
     {
-      "text": "A significant advance in Shakespeare scholarship discovered by a historian using Fable 5.2, just in case you thought sciences were the only field that would have a flow of new innovation.",
-      "url": "https://x.com/emollick/status/2133244264406823139",
-      "timestamp": 1797440041000,
-      "favouriteCount": 352,
-      "repostCount": 22,
-      "viewCount": 30603,
+      "text": "RT @claudeskills101: The most-starred Claude Code repo isn't the one devs actually build on. I mapped 25 free repos by stars vs forks so y…",
+      "url": "https://x.com/claudeskills101/status/2133625932183388214",
+      "timestamp": 1797531037000,
+      "favouriteCount": 0,
+      "repostCount": 3,
+      "viewCount": 0,
+      "handle": "claudeskills101"
+    },
+    {
+      "text": "WOW… didn’t think I’d live to see this day but Anthropic actually open sourced something: a biological sequence alignment algorithm called VIA-align. they’re going HARD after biology. https://t.co/60WrppPi9B",
+      "url": "https://x.com/Hesamation/status/2133625613802242301",
+      "timestamp": 1797530961000,
+      "favouriteCount": 17,
+      "repostCount": 2,
+      "viewCount": 1199,
+      "handle": "Hesamation"
+    },
+    {
+      "text": "If you think Claude always reads the CLAUDE.md file then you can’t be MORE WRONG. CLAUDE.md and skills give Claude instructions, but Claude Code does not enforce them. Hooks are commands that Claude Code runs by itself at fixed points, so they can check a rule even when Claude skips it. Below is…",
+      "url": "https://x.com/claudeskills101/status/2133625293529321819",
+      "timestamp": 1797530885000,
+      "favouriteCount": 7,
+      "repostCount": 1,
+      "viewCount": 1846,
+      "handle": "claudeskills101"
+    },
+    {
+      "text": "RT @claudeskills101: YOU DO NOT have to build Claude agents from scratch There are already more than 600 ready-made agents and skills on G…",
+      "url": "https://x.com/claudeskills101/status/2133620911408640026",
+      "timestamp": 1797529840000,
+      "favouriteCount": 0,
+      "repostCount": 18,
+      "viewCount": 0,
+      "handle": "claudeskills101"
+    },
+    {
+      "text": "The top 103 production AI workflows that will move EBITDA in enterprise companies in 2027 Tier 1: Finance, close, cash conversion, and post-M&A consolidation 1. Three-way AP matching: LLM parses PDF invoices while deterministic code reconciles line items against ERP purchase orders, receiving logs,…",
+      "url": "https://x.com/mardehaym/status/2133612692019851524",
+      "timestamp": 1797527881000,
+      "favouriteCount": 42,
+      "repostCount": 15,
+      "viewCount": 4956,
+      "handle": "mardehaym"
+    },
+    {
+      "text": "BREAKING: This one prompt lets Opus 5.5 turn your projects into polished, editable videos. I ran it on Claude Code's public repo, and Opus 5.5 built this 20-second video with my brand colors and character. Run it on your own project, and Claude → Reads your README, landing page and latest release…",
+      "url": "https://x.com/claudeskills101/status/2133608478874959879",
+      "timestamp": 1797526876000,
+      "favouriteCount": 10,
+      "repostCount": 3,
+      "viewCount": 2460,
+      "handle": "claudeskills101"
+    },
+    {
+      "text": "It is worth separating a lot of things we know about businesses into whether it is still relevant or a history of The Before Times. Even the models we have today lead to an Industrial Revolution-level change. Not all old knowledge is out-of-date, but much is. Need a critical eye",
+      "url": "https://x.com/emollick/status/2133607559999229958",
+      "timestamp": 1797526657000,
+      "favouriteCount": 157,
+      "repostCount": 5,
+      "viewCount": 10242,
       "handle": "emollick"
     },
     {
-      "text": "YOU DO NOT have to build Claude agents from scratch There are already more than 600 ready-made agents and skills on GitHub, and all of them are free and open source. They come from Anthropic, one of its engineers and the community. These 5 repos are a good place to start. agency-agents has more…",
-      "url": "https://x.com/claudeskills101/status/2133242684966047748",
-      "timestamp": 1797439664000,
-      "favouriteCount": 36,
-      "repostCount": 2,
-      "viewCount": 5293,
-      "handle": "claudeskills101"
-    },
-    {
-      "text": "BREAKING: Claude can now build widgets for your iPhone or Android Home Screen. Describe one in a chat, add it to your phone, and it updates by itself. It's in beta on Pro, Max and Ultra. To see your packages, weather and budget without opening an app, use these 7 prompts:",
-      "url": "https://x.com/claudeskills101/status/2133237357868650970",
-      "timestamp": 1797438394000,
-      "favouriteCount": 25,
-      "repostCount": 1,
-      "viewCount": 6076,
-      "handle": "claudeskills101"
-    },
-    {
-      "text": "RT @mardehaym: Spoke to a VP of Engineering at a $120M PE-backed software company. His #1 headache right now is his senior engineers refusi…",
-      "url": "https://x.com/mardehaym/status/2133229948395798732",
-      "timestamp": 1797436627000,
+      "text": "RT @OpenRouter: You all built some incredible things with OpenRouter this year. Together, you sent 3.2 quadrillion tokens across 956 model…",
+      "url": "https://x.com/vasuman/status/2133604343911989262",
+      "timestamp": 1797525890000,
       "favouriteCount": 0,
-      "repostCount": 20,
+      "repostCount": 65,
+      "viewCount": 484,
+      "handle": "vasuman"
+    },
+    {
+      "text": "holy shit, sergey went insane founder mode on GDM https://t.co/zpstP7YwUi",
+      "url": "https://x.com/swyx/status/2133601461502419140",
+      "timestamp": 1797525203000,
+      "favouriteCount": 839,
+      "repostCount": 18,
+      "viewCount": 139384,
+      "handle": "swyx"
+    },
+    {
+      "text": "RT @latentspacepod: Ok, we know you're going to have takes on this post! These were our top 5 AI software development trends of 2026. We'd…",
+      "url": "https://x.com/swyx/status/2133599683528507767",
+      "timestamp": 1797524779000,
+      "favouriteCount": 0,
+      "repostCount": 1,
+      "viewCount": 780,
+      "handle": "swyx"
+    },
+    {
+      "text": "RT @latentspacepod: 🆕 The State of Agent Engineering our annual @LangChain pod with CEO @hwchase17 & COO @j_schottenstein - now as a $3B…",
+      "url": "https://x.com/swyx/status/2133590409159098803",
+      "timestamp": 1797522568000,
+      "favouriteCount": 0,
+      "repostCount": 8,
+      "viewCount": 9,
+      "handle": "swyx"
+    },
+    {
+      "text": "RT @mardehaym: Paid AI discovery is a trap. You do not need a $100K consulting deck or a 60-workflow inventory to figure out where AI belon…",
+      "url": "https://x.com/mardehaym/status/2133583306482647121",
+      "timestamp": 1797520874000,
+      "favouriteCount": 0,
+      "repostCount": 5,
       "viewCount": 0,
       "handle": "mardehaym"
     },
     {
-      "text": "how do you design apps when there are billions of AI agents on the internet https://t.co/QRTRv30qFz",
-      "url": "https://x.com/gregisenberg/status/2133208002089906465",
-      "timestamp": 1797431395000,
-      "favouriteCount": 104,
-      "repostCount": 1,
-      "viewCount": 14838,
+      "text": "Paid AI discovery is a trap. You do not need a $100K consulting deck or a 60-workflow inventory to figure out where AI belongs in your business. Here is how to scope, underwrite, and sequence your first production AI build in 10 steps: 1. Name the sponsor and the sign-off list first. Before you…",
+      "url": "https://x.com/mardehaym/status/2133567140393623694",
+      "timestamp": 1797517020000,
+      "favouriteCount": 62,
+      "repostCount": 5,
+      "viewCount": 6032,
+      "handle": "mardehaym"
+    },
+    {
+      "text": "In retrospect, it makes sense that Meta would make the best AI model for UGC. Muse Video 2 is the first time I've really felt that from them. They have the videos, but they also know which UGC ads actually made people buy. And this is going straight into their ad tools. So one company now makes the…",
+      "url": "https://x.com/gregisenberg/status/2133559087795171444",
+      "timestamp": 1797515100000,
+      "favouriteCount": 516,
+      "repostCount": 19,
+      "viewCount": 61421,
       "handle": "gregisenberg"
     },
     {
-      "text": "RT @JeffDean: I signed this. I believe strongly that open models are an important piece of the AI ecosystem.",
-      "url": "https://x.com/Hesamation/status/2133207395736465723",
-      "timestamp": 1797431250000,
+      "text": "RT @mardehaym: How to move an enterprise AI agent from a demo into production (6 steps) https://t.co/SJQOoA6xt7",
+      "url": "https://x.com/mardehaym/status/2133510792557531567",
+      "timestamp": 1797507603000,
       "favouriteCount": 0,
-      "repostCount": 877,
-      "viewCount": 421,
-      "handle": "Hesamation"
-    },
-    {
-      "text": "Spoke to a VP of Engineering at a $120M PE-backed software company. His #1 headache right now is his senior engineers refusing to let the company's new AI coding agents touch the core repo. Leadership thinks they're protecting their turf. Looking at the pull requests those agents were dumping into…",
-      "url": "https://x.com/mardehaym/status/2133203495126028576",
-      "timestamp": 1797430320000,
-      "favouriteCount": 88,
-      "repostCount": 20,
-      "viewCount": 11023,
+      "repostCount": 26,
+      "viewCount": 0,
       "handle": "mardehaym"
     },
     {
-      "text": "what a blessing to be alive at the dawn of singularity, humanity’s greatest transformation.",
-      "url": "https://x.com/Hesamation/status/2133202179498635556",
-      "timestamp": 1797430007000,
-      "favouriteCount": 75,
-      "repostCount": 1,
-      "viewCount": 2672,
-      "handle": "Hesamation"
-    },
-    {
-      "text": "RT @alex_verem: if you're serious about AI transformation, this is account is a must-follow",
-      "url": "https://x.com/mardehaym/status/2133198762575327607",
-      "timestamp": 1797429192000,
+      "text": "RT @mardehaym: AI transformation leaders, thank me later. https://t.co/vQtVi0r55O",
+      "url": "https://x.com/mardehaym/status/2133514635106250922",
+      "timestamp": 1797504502000,
       "favouriteCount": 0,
-      "repostCount": 23,
-      "viewCount": 612,
+      "repostCount": 39,
+      "viewCount": 0,
       "handle": "mardehaym"
     },
     {
-      "text": "No need to reinvent the world for AI. If you're an enterprise operator, you just need to reinvent the way you work. Start with your organization and your most painful workflows. Here are 30 examples: 1. Finance & Accounting: Automate month end close (e.g., running bank recs, accruals,…",
-      "url": "https://x.com/vasuman/status/2133085372670419027",
-      "timestamp": 1797402158000,
-      "favouriteCount": 196,
-      "repostCount": 6,
-      "viewCount": 12877,
-      "handle": "vasuman"
-    },
-    {
-      "text": "Got my Excel Wrapped! So many fond memories. https://t.co/IFHRwTMo71",
-      "url": "https://x.com/emollick/status/2133067577039741004",
-      "timestamp": 1797397915000,
-      "favouriteCount": 3159,
-      "repostCount": 301,
-      "viewCount": 164962,
-      "handle": "emollick"
-    },
-    {
-      "text": "RT @obviyus: Day 𝟶𝟹/𝟷𝟸 OpenClaw got a lot faster ⚡ → Model picker: 𝟸.𝟿s → 𝟸𝟾ms → Opening an archived chat: 𝟷.𝟷𝟽s → 𝟷𝟶ms → Restart with 𝟷𝟶…",
-      "url": "https://x.com/steipete/status/2133046648687485083",
-      "timestamp": 1797392925000,
+      "text": "RT @LimestoneHQ: Most enterprise agent projects don't fail at the model. They fail in the SIX MONTHS nobody planned for: waiting on data a…",
+      "url": "https://x.com/mardehaym/status/2133512843559653508",
+      "timestamp": 1797504075000,
       "favouriteCount": 0,
       "repostCount": 10,
-      "viewCount": 6128,
+      "viewCount": 644,
+      "handle": "mardehaym"
+    },
+    {
+      "text": "EVERY 👏🏻 SINGLE 👏🏻 TIME https://t.co/xfNBSx9PJ0",
+      "url": "https://x.com/Hesamation/status/2133493791038345220",
+      "timestamp": 1797499532000,
+      "favouriteCount": 74,
+      "repostCount": 6,
+      "viewCount": 2824,
+      "handle": "Hesamation"
+    },
+    {
+      "text": "RT @danshipper: VIBE SHIFT: When Astra 6.3 came out we said it was a good model, but no one on our team @every had switched to it. but A…",
+      "url": "https://x.com/steipete/status/2133460758734524828",
+      "timestamp": 1797491657000,
+      "favouriteCount": 0,
+      "repostCount": 19,
+      "viewCount": 5664,
       "handle": "steipete"
     },
     {
-      "text": "Interesting: scientists using AI report saving an average of 8 hours a week. 2/3 say AI lets them tackle research questions that were impossible. Yet, paradoxically, more scientists say AI pushes them to safer rather than riskier research (likely because of data availability)",
-      "url": "https://x.com/emollick/status/2133041357723664392",
-      "timestamp": 1797391664000,
-      "favouriteCount": 345,
-      "repostCount": 42,
-      "viewCount": 26785,
+      "text": "First, hats off to the authors for including a replication dataset for an interesting paper (which is not that well summarized by the poster's AI). But I was curious about something the paper didn't discuss, so I used Astra for help. Was AI code getting better over time? Unsurprisingly, the answer…",
+      "url": "https://x.com/emollick/status/2133439824182857758",
+      "timestamp": 1797486666000,
+      "favouriteCount": 196,
+      "repostCount": 11,
+      "viewCount": 22797,
       "handle": "emollick"
     },
     {
-      "text": "We're coming home. https://t.co/EPLS3v3ZTf",
-      "url": "https://x.com/vasuman/status/2133039434010669232",
-      "timestamp": 1797391205000,
-      "favouriteCount": 103,
-      "repostCount": 1,
-      "viewCount": 10233,
+      "text": "Everything in this post is correct, except the conclusion. - AI can write the integration code - AI cannot get the people on the ground to tell you what they REALLY do - AI is terrible at building agents The below post mentions: \"conflicting requirements\", \"legacy systems\", and \"business processes…",
+      "url": "https://x.com/vasuman/status/2133418077236941043",
+      "timestamp": 1797481481000,
+      "favouriteCount": 142,
+      "repostCount": 5,
+      "viewCount": 7963,
       "handle": "vasuman"
+    },
+    {
+      "text": "RT @latentspacepod: 🆕🔬 A GPU for Biology! What if a single biologist could generate as much training data as an entire warehouse full of r…",
+      "url": "https://x.com/swyx/status/2133395424128225572",
+      "timestamp": 1797476080000,
+      "favouriteCount": 0,
+      "repostCount": 2,
+      "viewCount": 1131,
+      "handle": "swyx"
+    },
+    {
+      "text": "I think being AGI-pilled may be less important for company leaders than being Bitter Lesson-pilled. If you aren't AGI-pilled, you may miss out on taking advantage of the benefits of AI, but you make a lot of bad investments if you aren't sufficiently Bitter Lesson-pilled.",
+      "url": "https://x.com/emollick/status/2133386071035826313",
+      "timestamp": 1797473850000,
+      "favouriteCount": 811,
+      "repostCount": 60,
+      "viewCount": 54257,
+      "handle": "emollick"
+    },
+    {
+      "text": "RT @ritwikpavan: let me put you on game - reMarkable (https://t.co/eGfVV9qloP) - Tonal (https://t.co/SZBvMGTYkM) - xBloom (https://t.co/kc…",
+      "url": "https://x.com/swyx/status/2133377617231479134",
+      "timestamp": 1797471834000,
+      "favouriteCount": 0,
+      "repostCount": 10,
+      "viewCount": 1108,
+      "handle": "swyx"
     }
   ]
 }
