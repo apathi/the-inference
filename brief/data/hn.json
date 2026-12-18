@@ -1,276 +1,276 @@
 {
   "source": "hn.algolia.com",
   "mode": "front_page",
-  "fetched_at": "2026-12-17T19:26:17.419Z",
+  "fetched_at": "2026-12-18T19:20:49.674Z",
   "items": [
     {
-      "title": "The end of Anna's Archive",
-      "score": 3803,
-      "comments": 1030,
-      "url": "https://annas-archive.gl/",
-      "created_at": "2026-12-16T18:58:40Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50924202",
-      "type": "story"
-    },
-    {
-      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "score": 2395,
-      "comments": 970,
-      "url": "",
-      "created_at": "2026-12-16T23:44:46Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50927980",
-      "type": "story"
-    },
-    {
-      "title": "Own Your Phone",
-      "score": 1660,
-      "comments": 474,
-      "url": "https://www.ownyourphone.org/",
-      "created_at": "2026-12-16T19:58:25Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50925154",
-      "type": "story"
-    },
-    {
-      "title": "Bill C-22's passage is a generational mistake",
-      "score": 881,
-      "comments": 238,
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "created_at": "2026-12-17T14:24:52Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50936183",
-      "type": "story"
-    },
-    {
-      "title": "Windscribe Is Leaving Canada",
-      "score": 820,
-      "comments": 173,
-      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-      "created_at": "2026-12-16T22:05:48Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50926931",
-      "type": "story"
-    },
-    {
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "score": 612,
-      "comments": 257,
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "created_at": "2026-12-17T00:04:32Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50928210",
-      "type": "story"
-    },
-    {
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-      "score": 604,
-      "comments": 294,
-      "url": "",
-      "created_at": "2026-12-17T09:18:12Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50933107",
-      "type": "story"
-    },
-    {
-      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-      "score": 588,
-      "comments": 304,
-      "url": "https://opencode.ai/changelog/v2.6.0",
-      "created_at": "2026-12-17T15:01:06Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50936753",
-      "type": "story"
-    },
-    {
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "score": 466,
-      "comments": 166,
-      "url": "",
-      "created_at": "2026-12-17T14:24:41Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50936177",
-      "type": "story"
-    },
-    {
-      "title": "2027 is prime year",
-      "score": 300,
-      "comments": 81,
-      "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
-      "created_at": "2026-12-13T15:43:51Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50877720",
-      "type": "story"
-    },
-    {
-      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "score": 292,
-      "comments": 142,
-      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-      "created_at": "2026-12-17T16:45:43Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50938539",
-      "type": "story"
-    },
-    {
-      "title": "Claude Conjectures",
-      "score": 226,
-      "comments": 111,
-      "url": "https://www.anthropic.com/conjectures",
-      "created_at": "2026-12-17T17:05:34Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50938868",
-      "type": "story"
-    },
-    {
-      "title": "Reflections on xkcd's “Internet Friends”",
-      "score": 216,
-      "comments": 177,
-      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
-      "created_at": "2026-12-17T05:55:27Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50931374",
-      "type": "story"
-    },
-    {
-      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
-      "score": 183,
-      "comments": 66,
-      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-      "created_at": "2026-12-17T14:22:02Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50936130",
-      "type": "story"
-    },
-    {
       "title": "Mistral 5 Nano and Flash",
-      "score": 171,
-      "comments": 116,
+      "score": 1613,
+      "comments": 379,
       "url": "https://mistral.ai/news/mistral-5/",
       "created_at": "2026-12-17T18:33:57Z",
       "hn_url": "https://news.ycombinator.com/item?id=50940325",
       "type": "story"
     },
     {
-      "title": "Pixel art for an incompetent artist",
-      "score": 151,
-      "comments": 92,
-      "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
-      "created_at": "2026-12-14T14:03:28Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50890124",
+      "title": "Long Live Anna's Archive",
+      "score": 949,
+      "comments": 253,
+      "url": "https://murugappan.com/long-live-annas-archive/",
+      "created_at": "2026-12-18T13:33:32Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50951237",
       "type": "story"
     },
     {
-      "title": "Technical analysis of the November 2026 security incident",
-      "score": 118,
+      "title": "The Hacker News community in your city",
+      "score": 742,
+      "comments": 259,
+      "url": "https://meet.hn",
+      "created_at": "2026-12-18T04:55:30Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50947153",
+      "type": "story"
+    },
+    {
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "score": 576,
+      "comments": 156,
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "created_at": "2026-12-18T05:40:48Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50947421",
+      "type": "story"
+    },
+    {
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "score": 489,
+      "comments": 73,
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "created_at": "2026-12-17T20:30:57Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50942178",
+      "type": "story"
+    },
+    {
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "score": 460,
+      "comments": 183,
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "created_at": "2026-12-17T06:42:36Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50931799",
+      "type": "story"
+    },
+    {
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "score": 452,
+      "comments": 143,
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "created_at": "2026-12-17T20:44:55Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50942394",
+      "type": "story"
+    },
+    {
+      "title": "IP address retention by ISPs approved in Germany",
+      "score": 397,
+      "comments": 312,
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "created_at": "2026-12-18T11:30:32Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50950000",
+      "type": "story"
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "score": 388,
+      "comments": 152,
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "created_at": "2026-12-18T08:44:07Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50948647",
+      "type": "story"
+    },
+    {
+      "title": "Gemini Helium",
+      "score": 350,
+      "comments": 302,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "created_at": "2026-12-18T16:33:12Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50953587",
+      "type": "story"
+    },
+    {
+      "title": "Anthropic's Rattle Language",
+      "score": 313,
+      "comments": 238,
+      "url": "https://github.com/anthropics/rattle",
+      "created_at": "2026-12-18T16:15:01Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50953345",
+      "type": "story"
+    },
+    {
+      "title": "My first hardware project in Shenzhen",
+      "score": 267,
+      "comments": 117,
+      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "created_at": "2026-12-18T03:26:32Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50946561",
+      "type": "story"
+    },
+    {
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "score": 265,
+      "comments": 105,
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "created_at": "2026-12-18T16:04:39Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50953208",
+      "type": "story"
+    },
+    {
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "score": 262,
       "comments": 95,
-      "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
-      "created_at": "2026-12-17T17:40:40Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50939388",
+      "url": "https://project-elyx.github.io/ATor/",
+      "created_at": "2026-12-18T18:06:01Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50955002",
       "type": "story"
     },
     {
-      "title": "USB Lidar",
-      "score": 118,
-      "comments": 29,
-      "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
-      "created_at": "2026-12-17T15:17:25Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50937027",
+      "title": "Contabo got pwned. How bad is it? They'd like to know too",
+      "score": 241,
+      "comments": 53,
+      "url": "https://chalmovsky.com/posts/contabo",
+      "created_at": "2026-12-18T14:10:45Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50951711",
       "type": "story"
     },
     {
-      "title": "Evolving a Coding Font for Astigmatism",
-      "score": 94,
-      "comments": 33,
-      "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
-      "created_at": "2026-12-16T21:03:11Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50926093",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "score": 238,
+      "comments": 112,
+      "url": "https://github.com/web-casa/divemakeup",
+      "created_at": "2026-12-18T05:30:04Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50947359",
       "type": "story"
     },
     {
-      "title": "Go 1.28 Release Candidate is released",
-      "score": 69,
-      "comments": 39,
-      "url": "https://go.dev/doc/go1.28",
-      "created_at": "2026-12-17T17:08:18Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50938897",
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "score": 235,
+      "comments": 116,
+      "url": "",
+      "created_at": "2026-12-18T12:25:18Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50950472",
       "type": "story"
     },
     {
-      "title": "Christianity as an alignment technology",
+      "title": "The Future of Libjpeg-Turbo",
+      "score": 130,
+      "comments": 59,
+      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+      "created_at": "2026-12-18T14:18:32Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50951802",
+      "type": "story"
+    },
+    {
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "score": 79,
+      "comments": 24,
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "created_at": "2026-12-18T14:57:47Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50952346",
+      "type": "story"
+    },
+    {
+      "title": "An attack with explosive drones in Colombia on Tuesday left more than 50 injured",
       "score": 68,
-      "comments": 134,
-      "url": "https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology",
-      "created_at": "2026-12-17T13:50:11Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50935726",
+      "comments": 83,
+      "url": "https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/",
+      "created_at": "2026-12-18T17:14:45Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50954298",
       "type": "story"
     },
     {
-      "title": "1Password Autofill Leaked Name, Email and Card Digits",
-      "score": 62,
-      "comments": 44,
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "created_at": "2026-12-17T17:43:42Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50939439",
-      "type": "story"
-    },
-    {
-      "title": "WebKit Features for Safari 27.3",
-      "score": 61,
-      "comments": 33,
-      "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
-      "created_at": "2026-12-17T16:40:27Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50938459",
-      "type": "story"
-    },
-    {
-      "title": "A newly discovered material superconducts at a record-breaking 0°C",
-      "score": 44,
+      "title": "Using Apple's foundation models in Wolfram Language sessions",
+      "score": 66,
       "comments": 17,
-      "url": "https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c",
-      "created_at": "2026-12-17T17:45:38Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50939470",
+      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+      "created_at": "2026-12-18T13:52:56Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50951473",
       "type": "story"
     },
     {
-      "title": "Finished 32GB DDR5 RDIMM spot prices fall roughly 38%",
-      "score": 39,
-      "comments": 3,
-      "url": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high",
-      "created_at": "2026-12-17T18:30:56Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50940265",
+      "title": "Ask HN: What is the point of LICENCE in AI age?",
+      "score": 65,
+      "comments": 75,
+      "url": "",
+      "created_at": "2026-12-18T16:59:32Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50954030",
       "type": "story"
     },
     {
-      "title": "The Shrinking Half-Life of an Inference Advantage",
+      "title": "Gemini Helium",
+      "score": 59,
+      "comments": 9,
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+      "created_at": "2026-12-18T16:24:46Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50953462",
+      "type": "story"
+    },
+    {
+      "title": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
+      "score": 58,
+      "comments": 14,
+      "url": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/",
+      "created_at": "2026-12-17T21:25:56Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50942995",
+      "type": "story"
+    },
+    {
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "score": 40,
+      "comments": 5,
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "created_at": "2026-12-18T18:20:59Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50955223",
+      "type": "story"
+    },
+    {
+      "title": "Surprise find of pristine galaxy promises insights into first star formation",
+      "score": 37,
+      "comments": 4,
+      "url": "https://www.mpia.de/news/science/2026-12-pristine-galaxy",
+      "created_at": "2026-12-17T14:52:32Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50936608",
+      "type": "story"
+    },
+    {
+      "title": "M 7.1 – East of Hokkaido, Japan",
       "score": 35,
-      "comments": 2,
-      "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
-      "created_at": "2026-12-17T17:02:18Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50938821",
+      "comments": 3,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+      "created_at": "2026-12-18T18:48:12Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50955630",
       "type": "story"
     },
     {
-      "title": "Bumbition – An alternative route to success in life",
-      "score": 34,
-      "comments": 16,
-      "url": "https://www.noahpinion.blog/p/bumbition",
-      "created_at": "2026-12-17T07:21:02Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50932152",
-      "type": "story"
-    },
-    {
-      "title": "Is it time to build a new Vulkan runtime?",
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
       "score": 23,
-      "comments": 0,
-      "url": "https://www.collabora.com/news-and-blog/blog/2026/12/16/is-it-time-to-build-a-new-vulkan-runtime/",
-      "created_at": "2026-12-17T16:17:13Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50938087",
+      "comments": 7,
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "created_at": "2026-12-18T18:16:57Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50955160",
       "type": "story"
     },
     {
-      "title": "Mojo v1.3.0 Release",
-      "score": 4,
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "score": 7,
       "comments": 0,
-      "url": "https://mojolang.org/releases/v1.3.0/",
-      "created_at": "2026-12-17T19:02:31Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50940786",
+      "url": "https://github.com/emberian/swarmholler",
+      "created_at": "2026-12-18T18:04:36Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50954980",
       "type": "story"
     },
     {
-      "title": "Tasklet (YC P26) Is Hiring for Customer Success in SF",
+      "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
       "score": 0,
       "comments": 0,
-      "url": "https://tasklet.ai/careers/customer-success-engineer",
-      "created_at": "2026-12-17T17:00:14Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50938786",
+      "url": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
+      "created_at": "2026-12-18T12:01:11Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50950255",
       "type": "story"
     }
   ]
