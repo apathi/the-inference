@@ -5,7 +5,7 @@
 //
 //  Usage:  node brief/generate.mjs
 // ─────────────────────────────────────────────────────────────────────────
-import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, readdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { TOPICS, SCORING, SOURCES } from "./config.mjs";
@@ -53,6 +53,11 @@ const CSS = `
   .dateline{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;font-family:var(--ui);font-size:11px;
     letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint);padding:12px 0;border-bottom:1px solid var(--rule);}
   .dateline .sep{color:var(--spot);}
+  #nav{display:flex;gap:10px;align-items:center;}
+  #nav a{color:var(--spot-ink);font-weight:700;letter-spacing:.1em;}
+  #nav a:hover{text-decoration:underline;}
+  #nav select{font-family:var(--mono);font-size:11px;background:var(--paper);color:var(--ink-soft);
+    border:1px solid var(--rule);padding:2px 4px;cursor:pointer;}
   .status{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--rule);border-top:none;margin-bottom:40px;}
   .status div{padding:16px 18px;text-align:center;border-right:1px solid var(--rule);}
   .status div:last-child{border-right:none;}
@@ -255,6 +260,29 @@ const CLIENT = `
     host.appendChild(el);
   });
 
+  // date navigator — the manifest is fetched live so frozen archive pages can
+  // still see editions published after them
+  (function(){
+    var el=document.getElementById("nav"); if(!el||!B.iso) return;
+    var base=location.pathname.replace(/archive\\/[^/]*$/,"").replace(/[^/]*$/,"");
+    fetch(base+"archive/index.json").then(function(r){return r.json();}).then(function(dates){
+      if(!dates||!dates.length) return;
+      dates.sort();
+      var cur=B.iso, i=dates.indexOf(cur), latest=dates[dates.length-1];
+      var prev=i>0?dates[i-1]:null, next=(i>=0&&i<dates.length-1)?dates[i+1]:null;
+      var h="";
+      if(prev) h+='<a href="'+base+'archive/'+prev+'.html">&lsaquo;</a>';
+      h+='<select id="navSel">'+dates.slice().reverse().map(function(d){
+        return '<option value="'+d+'"'+(d===cur?" selected":"")+'>'+d+'</option>';}).join("")+'</select>';
+      if(next) h+='<a href="'+base+'archive/'+next+'.html">&rsaquo;</a>';
+      if(cur!==latest) h+='<a href="'+base+'">Latest</a>';
+      el.innerHTML='<span class="sep">&#9670;</span>'+h;
+      document.getElementById("navSel").addEventListener("change",function(){
+        location.href=this.value===latest?base:base+"archive/"+this.value+".html";
+      });
+    }).catch(function(){});
+  })();
+
   var root=document.documentElement, tb=document.getElementById("themeBtn");
   function isDark(){var t=root.getAttribute("data-theme");return t?t==="dark":window.matchMedia("(prefers-color-scheme:dark)").matches;}
   function sync(){tb.textContent=isDark()?"Morning edition":"Night edition";}
@@ -450,6 +478,7 @@ function alsoFor(s){
 }
 
 const BRIEF = {
+  iso: NOW.toISOString().slice(0, 10),
   date: NOW.toLocaleDateString("en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric" }),
   stats: { scanned: items.length, cleared: kept.length, flagged: flagged.length },
   lead: {
@@ -464,6 +493,14 @@ const BRIEF = {
 const html = renderPage(BRIEF);
 mkdirSync(join(HERE, "out"), { recursive: true });
 writeFileSync(join(HERE, "out/brief.html"), html, "utf8");
+
+// ── archive: keep every edition (committed back by CI) + a live manifest the
+//    date navigator fetches at runtime (frozen pages can't know future dates) ─
+mkdirSync(join(HERE, "archive"), { recursive: true });
+writeFileSync(join(HERE, `archive/${BRIEF.iso}.html`), html, "utf8");
+const editions = readdirSync(join(HERE, "archive")).filter(f => /^\d{4}-\d{2}-\d{2}\.html$/.test(f))
+  .map(f => f.slice(0, 10)).sort();
+writeFileSync(join(HERE, "archive/index.json"), JSON.stringify(editions) + "\n");
 
 // ── seen ledger: record what was actually shown (editor.mjs skips these on
 //    later days; same-day reruns are unaffected) ─────────────────────────────
@@ -507,6 +544,7 @@ function renderPage(b){
       <span id="dateline"></span><span class="sep">&#9670;</span>
       <span>Morning Edition</span><span class="sep">&#9670;</span>
       <span>Curated for Ari</span>
+      <span id="nav"></span>
     </div>
   </header>
   <div class="status" id="status"></div>

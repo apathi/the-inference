@@ -53,7 +53,7 @@ jobs:
         run: |
           git config user.name "brief-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add brief/data
+          git add brief/data brief/archive
           git diff --cached --quiet || git commit -m "data: daily run"
           git pull --rebase origin main || true
           git push || echo "push skipped"
@@ -63,6 +63,7 @@ jobs:
           mkdir -p _site
           cp brief/out/brief.html _site/index.html
           cp brief/privacy.html _site/privacy.html
+          cp -r brief/archive _site/archive
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

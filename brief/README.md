@@ -34,7 +34,8 @@ brief/
 ├── fetch.mjs           # pull sources → data/*.json
 ├── channels.mjs        # Claude categorizes + tiers new YouTube subs in Notion, mutes non-tech
 ├── editor.mjs          # ONE Claude pass over all sources → relevance, deks/gists, cross-source clusters
-├── generate.mjs        # filter → render → out/brief.html (keyword fallback if the editor didn't run)
+├── generate.mjs        # filter → render → out/brief.html + archive/YYYY-MM-DD.html (keyword fallback if the editor didn't run)
+├── archive/            # every past edition + index.json manifest — the dateline navigator browses these
 ├── notion_setup.mjs    # one-time: create the Notion data layer
 ├── notion_seed.mjs     # one-time: seed X handles + Setup doc
 ├── notion_status.mjs   # re-run to refresh the Notion Setup & Status page
