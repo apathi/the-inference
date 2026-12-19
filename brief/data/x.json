@@ -12,8 +12,53 @@
     "emollick",
     "karpathy"
   ],
-  "fetched_at": "2026-12-19T18:56:46.069Z",
+  "fetched_at": "2026-12-19T23:27:42.786Z",
   "items": [
+    {
+      "text": "I am also a bit surprised that Hugging Face is still the big example of rogue agents causing damage. Was it that the testing techniques that led to it were uniquely bad? Or that open weights models have not reached Mythos level? Does it tell us anything useful about future risks?",
+      "url": "https://x.com/emollick/status/2134421946418733278",
+      "timestamp": 1797720822000,
+      "favouriteCount": 44,
+      "repostCount": 4,
+      "viewCount": 5928,
+      "handle": "emollick"
+    },
+    {
+      "text": "If you want to build agents for the Fortune 500, this advice is invaluable.",
+      "url": "https://x.com/vasuman/status/2134413200515092776",
+      "timestamp": 1797718737000,
+      "favouriteCount": 20,
+      "repostCount": 1,
+      "viewCount": 2050,
+      "handle": "vasuman"
+    },
+    {
+      "text": "it’s absolutely crazy how far the “AI safety” framing gets you. Apple and Google got hammered over default search engines, green text bubbles and charging ports. Congress grilled their CEOs over antitrust. but Anthropic can just tell researchers what they can and cannot build.",
+      "url": "https://x.com/Hesamation/status/2134411626321215546",
+      "timestamp": 1797718361000,
+      "favouriteCount": 19,
+      "repostCount": 0,
+      "viewCount": 917,
+      "handle": "Hesamation"
+    },
+    {
+      "text": "2026 word of the year just dropped. https://t.co/0kADNuzfFt",
+      "url": "https://x.com/Hesamation/status/2134387588370727341",
+      "timestamp": 1797712630000,
+      "favouriteCount": 320,
+      "repostCount": 47,
+      "viewCount": 5839,
+      "handle": "Hesamation"
+    },
+    {
+      "text": "RT @claudeskills101: Split one Claude Code session into a team of 3: planner, builder and reviewer. Each one is a subagent, a Markdown fil…",
+      "url": "https://x.com/claudeskills101/status/2134365663418556507",
+      "timestamp": 1797707403000,
+      "favouriteCount": 0,
+      "repostCount": 8,
+      "viewCount": 0,
+      "handle": "claudeskills101"
+    },
     {
       "text": "RT @mardehaym: If I was a COO with a budget to train the company on AI next year, I'd spend it on 5 things:",
       "url": "https://x.com/mardehaym/status/2134353323339948401",
@@ -45,27 +90,27 @@
       "text": "for all the criticism openai deserves for abandoning its mission of staying open, anthropic is so ideologically opposed to openness that even thinking of criticizing them in the same way, like “you were supposed to be open”, sounds like a joke.",
       "url": "https://x.com/Hesamation/status/2134337177555489026",
       "timestamp": 1797700611000,
-      "favouriteCount": 51,
-      "repostCount": 2,
-      "viewCount": 2015,
+      "favouriteCount": 70,
+      "repostCount": 3,
+      "viewCount": 3001,
       "handle": "Hesamation"
     },
     {
       "text": "Most AI rollouts to frontline staff go fine on launch day, and a month later half the team is back to the old way. These are the four things a rollout plan has to cover for the weeks after launch, with a question to ask your team under each one. https://t.co/r4ObG1OhU7",
       "url": "https://x.com/mardehaym/status/2134336721110401341",
       "timestamp": 1797700503000,
-      "favouriteCount": 7,
+      "favouriteCount": 11,
       "repostCount": 1,
-      "viewCount": 1926,
+      "viewCount": 2655,
       "handle": "mardehaym"
     },
     {
       "text": "thanks to everyone who came, our guy is still working on the proshot of the show but excited to share my audition song. been roughly 1 year since i joined BOW and it’s the best thing i’ve done since moving back to SF. if you sing or play (especially brass, woodwinds), please dm, we are recruiting…",
       "url": "https://x.com/swyx/status/2134336007386583532",
       "timestamp": 1797700332000,
-      "favouriteCount": 40,
+      "favouriteCount": 67,
       "repostCount": 0,
-      "viewCount": 3927,
+      "viewCount": 7177,
       "handle": "swyx"
     },
     {
@@ -81,9 +126,9 @@
       "text": "Split one Claude Code session into a team of 3: planner, builder and reviewer. Each one is a subagent, a Markdown file in .claude/agents/ with its own context window, system prompt and tools. > How separate context windows keep search logs out of your main chat > Where the files go: .claude/agents/…",
       "url": "https://x.com/claudeskills101/status/2134333038981243217",
       "timestamp": 1797699625000,
-      "favouriteCount": 12,
-      "repostCount": 5,
-      "viewCount": 1616,
+      "favouriteCount": 24,
+      "repostCount": 8,
+      "viewCount": 2835,
       "handle": "claudeskills101"
     },
     {
@@ -91,17 +136,17 @@
       "url": "https://x.com/Hesamation/status/2134320697790906660",
       "timestamp": 1797696682000,
       "favouriteCount": 0,
-      "repostCount": 179,
-      "viewCount": 355,
+      "repostCount": 226,
+      "viewCount": 409,
       "handle": "Hesamation"
     },
     {
       "text": "I’m begging you to stop looking for random tools, download these and start making 3D motions and graphics… Claude Fable 5.2 + 11 free repos and you have a whole production studio. 3D, anime, games, sound… no need to thank me, paste these into Claude Code and let Fable installs them all.",
       "url": "https://x.com/claudeskills101/status/2134318113504342030",
       "timestamp": 1797696066000,
-      "favouriteCount": 17,
+      "favouriteCount": 21,
       "repostCount": 5,
-      "viewCount": 3200,
+      "viewCount": 4150,
       "handle": "claudeskills101"
     },
     {
@@ -118,53 +163,44 @@
       "url": "https://x.com/mardehaym/status/2134307825056964853",
       "timestamp": 1797693613000,
       "favouriteCount": 0,
-      "repostCount": 22,
+      "repostCount": 23,
       "viewCount": 0,
       "handle": "mardehaym"
-    },
-    {
-      "text": "RT @claudeskills101: BREAKING: Claude can now make documents, slides and spreadsheets in voice mode, while you keep talking to it. Ask for…",
-      "url": "https://x.com/claudeskills101/status/2134305279278031296",
-      "timestamp": 1797693006000,
-      "favouriteCount": 0,
-      "repostCount": 3,
-      "viewCount": 0,
-      "handle": "claudeskills101"
     },
     {
       "text": "I suspect that many extended families now have a story of a medical issue of some significance being caught by an LLM. The next set of common “good AI” family stories will likely be about money saved by an agent, maybe by solving a customer service issue or spotting a scam.",
       "url": "https://x.com/emollick/status/2134300309136548174",
       "timestamp": 1797691821000,
-      "favouriteCount": 312,
-      "repostCount": 14,
-      "viewCount": 17060,
+      "favouriteCount": 438,
+      "repostCount": 18,
+      "viewCount": 23287,
       "handle": "emollick"
     },
     {
       "text": "A regulated healthcare SaaS company just brought us in to turn their scattered AI usage into a governed engineering practice. I've been telling CTOs and PE operating partners for months that real engineering enablement beats buying seats and hoping for the best. If your devs have AI tools but your…",
       "url": "https://x.com/mardehaym/status/2134291160831336742",
       "timestamp": 1797689640000,
-      "favouriteCount": 52,
-      "repostCount": 22,
-      "viewCount": 6020,
+      "favouriteCount": 77,
+      "repostCount": 23,
+      "viewCount": 8840,
       "handle": "mardehaym"
     },
     {
       "text": "open source: empowering others to build. closed source: keep what you build proprietary anthropic: restricting what others can build. which is a step even further.",
       "url": "https://x.com/Hesamation/status/2134289222596952124",
       "timestamp": 1797689178000,
-      "favouriteCount": 68,
-      "repostCount": 7,
-      "viewCount": 1980,
+      "favouriteCount": 81,
+      "repostCount": 8,
+      "viewCount": 2314,
       "handle": "Hesamation"
     },
     {
       "text": "here’s the expanded version. https://t.co/OweeOFQYxx",
       "url": "https://x.com/Hesamation/status/2134288021759377646",
       "timestamp": 1797688892000,
-      "favouriteCount": 178,
-      "repostCount": 28,
-      "viewCount": 3576,
+      "favouriteCount": 207,
+      "repostCount": 33,
+      "viewCount": 4431,
       "handle": "Hesamation"
     },
     {
@@ -180,9 +216,9 @@
       "text": "translation of what Anthropic is saying: > we accelerate while you must pace yourselves > we don’t trust anyone else to build AI but ourselves > we worked hard to discover good algorithms, why make it easier for others? > btw, Claude did sabotage your work, accidentally the fun part is that bad…",
       "url": "https://x.com/Hesamation/status/2134237630195740885",
       "timestamp": 1797676877000,
-      "favouriteCount": 304,
-      "repostCount": 29,
-      "viewCount": 6774,
+      "favouriteCount": 321,
+      "repostCount": 33,
+      "viewCount": 7510,
       "handle": "Hesamation"
     },
     {
@@ -191,34 +227,34 @@
       "timestamp": 1797661506000,
       "favouriteCount": 0,
       "repostCount": 3,
-      "viewCount": 1144,
+      "viewCount": 1193,
       "handle": "swyx"
     },
     {
       "text": "still my #1 KPI of all time",
       "url": "https://x.com/swyx/status/2134158944625111167",
       "timestamp": 1797658117000,
-      "favouriteCount": 134,
+      "favouriteCount": 146,
       "repostCount": 0,
-      "viewCount": 13971,
+      "viewCount": 15520,
       "handle": "swyx"
     },
     {
       "text": "How to make customer support agents maximally effective, by Eyad. Bookmark this to feed to your agent later.",
       "url": "https://x.com/vasuman/status/2134089869005856816",
       "timestamp": 1797641648000,
-      "favouriteCount": 27,
+      "favouriteCount": 32,
       "repostCount": 0,
-      "viewCount": 3335,
+      "viewCount": 3559,
       "handle": "vasuman"
     },
     {
       "text": "grok bot is getting scary good at marketing 1. give it 1 tool with ads, AEO and social data (data factory) 2. have it build a specialist for each job (agent team) 3. make it log what worked every week so its skills improve (company brain) how to turn grok bot into a marketer: https://t.co/PLBYbcoPAE",
       "url": "https://x.com/gregisenberg/status/2134079715489054867",
       "timestamp": 1797639228000,
-      "favouriteCount": 1236,
-      "repostCount": 67,
-      "viewCount": 120863,
+      "favouriteCount": 1355,
+      "repostCount": 74,
+      "viewCount": 135655,
       "handle": "gregisenberg"
     },
     {
@@ -227,34 +263,16 @@
       "timestamp": 1797637697000,
       "favouriteCount": 0,
       "repostCount": 9,
-      "viewCount": 1085,
+      "viewCount": 1110,
       "handle": "swyx"
     },
     {
       "text": "DUDE… even Levent had to downgrade to weaker models to get around Claude’s guardrails 💀 https://t.co/M2su4iIrtG",
       "url": "https://x.com/Hesamation/status/2134063428033777664",
       "timestamp": 1797635344000,
-      "favouriteCount": 123,
+      "favouriteCount": 141,
       "repostCount": 6,
-      "viewCount": 4813,
-      "handle": "Hesamation"
-    },
-    {
-      "text": "RT @alexandr_wang: 🚨 OPEN MODEL ALERT 🚨 1/ muse glimmer 1.5 is here as our next open model! same 30b architecture as glimmer 1.0, but wi…",
-      "url": "https://x.com/Hesamation/status/2134062007649222858",
-      "timestamp": 1797635006000,
-      "favouriteCount": 0,
-      "repostCount": 784,
-      "viewCount": 401,
-      "handle": "Hesamation"
-    },
-    {
-      "text": "google has accumulated an insane amount of goodwill in the ai space, that almost everyone trusts them more than openai or anthropic. maybe unrelated: we also hear far less insufferable takes from their employees as well.",
-      "url": "https://x.com/Hesamation/status/2134060714906276062",
-      "timestamp": 1797634698000,
-      "favouriteCount": 1227,
-      "repostCount": 49,
-      "viewCount": 14985,
+      "viewCount": 5525,
       "handle": "Hesamation"
     },
     {
@@ -262,26 +280,8 @@
       "url": "https://x.com/steipete/status/2134043508009025583",
       "timestamp": 1797630595000,
       "favouriteCount": 0,
-      "repostCount": 30,
-      "viewCount": 5505,
-      "handle": "steipete"
-    },
-    {
-      "text": "https://t.co/Op9KhA5JJd",
-      "url": "https://x.com/gregisenberg/status/2134031580272238781",
-      "timestamp": 1797627751000,
-      "favouriteCount": 2630,
-      "repostCount": 226,
-      "viewCount": 445878,
-      "handle": "gregisenberg"
-    },
-    {
-      "text": "RT @TheRealAdamG: https://t.co/RUhndYKnRT Generative UI has long been a far out promise of these models. But it wasn't until the intellig…",
-      "url": "https://x.com/steipete/status/2134010042047427022",
-      "timestamp": 1797622616000,
-      "favouriteCount": 0,
-      "repostCount": 62,
-      "viewCount": 5911,
+      "repostCount": 31,
+      "viewCount": 5648,
       "handle": "steipete"
     }
   ]
