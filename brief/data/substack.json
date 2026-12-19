@@ -1,8 +1,19 @@
 {
   "source": "publications RSS",
   "feeds": 5,
-  "fetched_at": "2026-12-18T19:20:54.219Z",
+  "fetched_at": "2026-12-19T18:56:30.211Z",
   "items": [
+    {
+      "title": "EP237: Top AI Lab Model Families",
+      "subtitle": "Every top AI lab now offers a family of models, and most of them go beyond text.",
+      "url": "https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families",
+      "publishedAt": "2026-12-19T16:31:17.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "ByteByteGo",
+      "tier": "Trusted",
+      "section": "ByteByteGo"
+    },
     {
       "title": "FanOut and FanIn: Two Shapes of Distribution",
       "subtitle": "In this article, we re going to look at these patterns in more detail.",
@@ -81,15 +92,15 @@
       "section": "ByteByteGo"
     },
     {
-      "title": "The Full Spectrum Of Data Consistency Models",
-      "subtitle": "When you have an application that saves a change, what should happen next?",
-      "url": "https://blog.bytebytego.com/p/the-full-spectrum-of-data-consistency",
-      "publishedAt": "2026-12-10T16:31:00.000Z",
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "subtitle": "Dear Anthropic: Knowledge in your hands isn t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "publishedAt": "2026-12-19T14:24:43.000Z",
       "reactionCount": 0,
       "commentCount": 0,
-      "publication": "ByteByteGo",
+      "publication": "Interconnects — Nathan Lambert",
       "tier": "Trusted",
-      "section": "ByteByteGo"
+      "section": "Newsletters"
     },
     {
       "title": "Can you trust Hugging Face downloads as a metric of success?",
@@ -107,17 +118,6 @@
       "subtitle": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
       "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
       "publishedAt": "2026-12-14T13:46:03.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Interconnects — Nathan Lambert",
-      "tier": "Trusted",
-      "section": "Newsletters"
-    },
-    {
-      "title": "Advice for new people in ML",
-      "subtitle": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
-      "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
-      "publishedAt": "2026-12-11T14:29:50.000Z",
       "reactionCount": 0,
       "commentCount": 0,
       "publication": "Interconnects — Nathan Lambert",
@@ -158,6 +158,17 @@
       "section": "Newsletters"
     },
     {
+      "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+      "subtitle": "Community Wisdom 310",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+      "publishedAt": "2026-12-19T16:10:03.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Lenny's Newsletter",
+      "tier": "Must-read",
+      "section": "Newsletters"
+    },
+    {
       "title": "I want your feedback",
       "subtitle": "Take the 2026 readers survey fabulous prizes await!",
       "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
@@ -180,13 +191,13 @@
       "section": "Newsletters"
     },
     {
-      "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
-      "subtitle": "Your weekly listens from How I AI, part of the Lenny s Podcast Network",
-      "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
-      "publishedAt": "2026-12-14T16:01:57.000Z",
+      "title": "How to Build a Software Factory as a PM",
+      "subtitle": "How to build a software factory as a PM: strategy, prioritizing, prototypes, code and watching, run from Claude Code, plus a real bug it caught.",
+      "url": "https://www.news.aakashg.com/p/sentry-software-factory",
+      "publishedAt": "2026-12-19T06:30:09.000Z",
       "reactionCount": 0,
       "commentCount": 0,
-      "publication": "Lenny's Newsletter",
+      "publication": "Product Growth — Aakash Gupta",
       "tier": "Must-read",
       "section": "Newsletters"
     },
@@ -206,17 +217,6 @@
       "subtitle": "PMs are becoming product builders. Who's hiring, what they pay, real case studies, the interviews, and a 12-course roadmap for any background.",
       "url": "https://www.news.aakashg.com/p/product-builder-roadmap-2027",
       "publishedAt": "2026-12-15T17:56:41.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Product Growth — Aakash Gupta",
-      "tier": "Must-read",
-      "section": "Newsletters"
-    },
-    {
-      "title": "The Ultimate Guide to Cutting Your AI Bill",
-      "subtitle": "I priced 30 days of my Claude Code use at $5,929 on a $200 plan. Here's how to baseline your AI bill and the six levers that cut it without losing quality.",
-      "url": "https://www.news.aakashg.com/p/how-to-cut-your-ai-bill",
-      "publishedAt": "2026-12-12T09:14:01.000Z",
       "reactionCount": 0,
       "commentCount": 0,
       "publication": "Product Growth — Aakash Gupta",

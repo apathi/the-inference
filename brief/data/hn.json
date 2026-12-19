@@ -1,276 +1,276 @@
 {
   "source": "hn.algolia.com",
   "mode": "front_page",
-  "fetched_at": "2026-12-18T19:20:49.674Z",
+  "fetched_at": "2026-12-19T18:56:28.161Z",
   "items": [
     {
-      "title": "Mistral 5 Nano and Flash",
-      "score": 1613,
-      "comments": 379,
-      "url": "https://mistral.ai/news/mistral-5/",
-      "created_at": "2026-12-17T18:33:57Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50940325",
-      "type": "story"
-    },
-    {
-      "title": "Long Live Anna's Archive",
-      "score": 949,
-      "comments": 253,
-      "url": "https://murugappan.com/long-live-annas-archive/",
-      "created_at": "2026-12-18T13:33:32Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50951237",
-      "type": "story"
-    },
-    {
-      "title": "The Hacker News community in your city",
-      "score": 742,
-      "comments": 259,
-      "url": "https://meet.hn",
-      "created_at": "2026-12-18T04:55:30Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50947153",
-      "type": "story"
-    },
-    {
-      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-      "score": 576,
-      "comments": 156,
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "created_at": "2026-12-18T05:40:48Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50947421",
-      "type": "story"
-    },
-    {
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "score": 489,
-      "comments": 73,
-      "url": "https://blog.magnolia-ca.eu/hello/",
-      "created_at": "2026-12-17T20:30:57Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50942178",
-      "type": "story"
-    },
-    {
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "score": 460,
-      "comments": 183,
-      "url": "https://support.google.com/mail/answer/17101213?hl=en",
-      "created_at": "2026-12-17T06:42:36Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50931799",
-      "type": "story"
-    },
-    {
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "score": 452,
-      "comments": 143,
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "created_at": "2026-12-17T20:44:55Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50942394",
-      "type": "story"
-    },
-    {
-      "title": "IP address retention by ISPs approved in Germany",
-      "score": 397,
-      "comments": 312,
-      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-      "created_at": "2026-12-18T11:30:32Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50950000",
-      "type": "story"
-    },
-    {
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "score": 388,
-      "comments": 152,
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "created_at": "2026-12-18T08:44:07Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50948647",
-      "type": "story"
-    },
-    {
-      "title": "Gemini Helium",
-      "score": 350,
-      "comments": 302,
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "created_at": "2026-12-18T16:33:12Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50953587",
-      "type": "story"
-    },
-    {
-      "title": "Anthropic's Rattle Language",
-      "score": 313,
-      "comments": 238,
-      "url": "https://github.com/anthropics/rattle",
-      "created_at": "2026-12-18T16:15:01Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50953345",
-      "type": "story"
-    },
-    {
-      "title": "My first hardware project in Shenzhen",
-      "score": 267,
-      "comments": 117,
-      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
-      "created_at": "2026-12-18T03:26:32Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50946561",
-      "type": "story"
-    },
-    {
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "score": 265,
-      "comments": 105,
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "created_at": "2026-12-18T16:04:39Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50953208",
-      "type": "story"
-    },
-    {
       "title": "Anna's Archive Torrent Swarm Triage",
-      "score": 262,
-      "comments": 95,
+      "score": 1409,
+      "comments": 369,
       "url": "https://project-elyx.github.io/ATor/",
       "created_at": "2026-12-18T18:06:01Z",
       "hn_url": "https://news.ycombinator.com/item?id=50955002",
       "type": "story"
     },
     {
-      "title": "Contabo got pwned. How bad is it? They'd like to know too",
-      "score": 241,
-      "comments": 53,
-      "url": "https://chalmovsky.com/posts/contabo",
-      "created_at": "2026-12-18T14:10:45Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50951711",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "score": 1069,
+      "comments": 420,
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "created_at": "2026-12-19T14:06:24Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50965083",
       "type": "story"
     },
     {
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "score": 238,
-      "comments": 112,
-      "url": "https://github.com/web-casa/divemakeup",
-      "created_at": "2026-12-18T05:30:04Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50947359",
-      "type": "story"
-    },
-    {
-      "title": "Ask HN: Should HN have its own /meet page?",
-      "score": 235,
-      "comments": 116,
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "score": 853,
+      "comments": 263,
       "url": "",
-      "created_at": "2026-12-18T12:25:18Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50950472",
-      "type": "story"
-    },
-    {
-      "title": "The Future of Libjpeg-Turbo",
-      "score": 130,
-      "comments": 59,
-      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-      "created_at": "2026-12-18T14:18:32Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50951802",
-      "type": "story"
-    },
-    {
-      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-      "score": 79,
-      "comments": 24,
-      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-      "created_at": "2026-12-18T14:57:47Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50952346",
-      "type": "story"
-    },
-    {
-      "title": "An attack with explosive drones in Colombia on Tuesday left more than 50 injured",
-      "score": 68,
-      "comments": 83,
-      "url": "https://www.razon.com.mx/mundo/2026/12/15/ataque-con-drones-explosivos-hoy-martes-en-colombia-deja-mas-de-50-heridos/",
-      "created_at": "2026-12-18T17:14:45Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50954298",
-      "type": "story"
-    },
-    {
-      "title": "Using Apple's foundation models in Wolfram Language sessions",
-      "score": 66,
-      "comments": 17,
-      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-      "created_at": "2026-12-18T13:52:56Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50951473",
-      "type": "story"
-    },
-    {
-      "title": "Ask HN: What is the point of LICENCE in AI age?",
-      "score": 65,
-      "comments": 75,
-      "url": "",
-      "created_at": "2026-12-18T16:59:32Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50954030",
+      "created_at": "2026-12-19T08:04:59Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50962809",
       "type": "story"
     },
     {
       "title": "Gemini Helium",
-      "score": 59,
+      "score": 796,
+      "comments": 643,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "created_at": "2026-12-18T16:33:12Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50953587",
+      "type": "story"
+    },
+    {
+      "title": "Mitnc – MIT for everyone except Anthropic license",
+      "score": 735,
+      "comments": 226,
+      "url": "https://github.com/the-shop/mitnc",
+      "created_at": "2026-12-19T16:14:51Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50966598",
+      "type": "story"
+    },
+    {
+      "title": "Muse Glimmer 1.5",
+      "score": 702,
+      "comments": 206,
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "created_at": "2026-12-18T21:24:54Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50957517",
+      "type": "story"
+    },
+    {
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "score": 660,
+      "comments": 615,
+      "url": "https://portwatch-vi.xyz/",
+      "created_at": "2026-12-18T21:47:17Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50957790",
+      "type": "story"
+    },
+    {
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "score": 392,
+      "comments": 236,
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "created_at": "2026-12-19T01:31:44Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50960211",
+      "type": "story"
+    },
+    {
+      "title": "The Wastefulness of Tech",
+      "score": 345,
+      "comments": 222,
+      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "created_at": "2026-12-19T13:30:02Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50964784",
+      "type": "story"
+    },
+    {
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "score": 277,
+      "comments": 177,
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "created_at": "2026-12-19T13:39:22Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50964854",
+      "type": "story"
+    },
+    {
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "score": 258,
+      "comments": 39,
+      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "created_at": "2026-12-19T03:32:27Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50961089",
+      "type": "story"
+    },
+    {
+      "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
+      "score": 233,
+      "comments": 126,
+      "url": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
+      "created_at": "2026-12-17T00:35:08Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50928555",
+      "type": "story"
+    },
+    {
+      "title": "The Missing IBM Slides",
+      "score": 186,
+      "comments": 22,
+      "url": "https://mylesmarino.com/posts/ibm",
+      "created_at": "2026-12-16T14:06:04Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50919853",
+      "type": "story"
+    },
+    {
+      "title": "What Happened to 3dfx",
+      "score": 164,
+      "comments": 90,
+      "url": "https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/",
+      "created_at": "2026-12-16T14:28:00Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50920154",
+      "type": "story"
+    },
+    {
+      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "score": 152,
+      "comments": 42,
+      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+      "created_at": "2026-12-19T15:58:33Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50966333",
+      "type": "story"
+    },
+    {
+      "title": "Lisperati 1000 DIY handheld computer",
+      "score": 76,
       "comments": 9,
-      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
-      "created_at": "2026-12-18T16:24:46Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50953462",
+      "url": "https://github.com/drcode/lisperati-1000-diy",
+      "created_at": "2026-12-18T15:05:23Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50952429",
       "type": "story"
     },
     {
-      "title": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
-      "score": 58,
+      "title": "Is This a Pigeon? (×300)",
+      "score": 75,
+      "comments": 8,
+      "url": "https://johnlian.net/posts/wingdex/",
+      "created_at": "2026-12-16T18:25:25Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50923654",
+      "type": "story"
+    },
+    {
+      "title": "Low Tech Webring Directory",
+      "score": 49,
+      "comments": 12,
+      "url": "https://emreed.net/LowTech_Directory",
+      "created_at": "2026-12-19T16:16:56Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50966622",
+      "type": "story"
+    },
+    {
+      "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
+      "score": 47,
+      "comments": 6,
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
+      "created_at": "2026-12-19T17:41:49Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50967791",
+      "type": "story"
+    },
+    {
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "score": 45,
       "comments": 14,
-      "url": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/",
-      "created_at": "2026-12-17T21:25:56Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50942995",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "created_at": "2026-12-19T16:58:16Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50967147",
       "type": "story"
     },
     {
-      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-      "score": 40,
-      "comments": 5,
-      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-      "created_at": "2026-12-18T18:20:59Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50955223",
+      "title": "Disassembling a ThinkPad 220 from Japan",
+      "score": 36,
+      "comments": 2,
+      "url": "https://justanotherelectronicsblog.com/?p=1331",
+      "created_at": "2026-12-17T01:11:05Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50928980",
       "type": "story"
     },
     {
-      "title": "Surprise find of pristine galaxy promises insights into first star formation",
-      "score": 37,
-      "comments": 4,
-      "url": "https://www.mpia.de/news/science/2026-12-pristine-galaxy",
-      "created_at": "2026-12-17T14:52:32Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50936608",
+      "title": "Encrypted WebRTC calls can still reveal when you are speaking (RFC 6464)",
+      "score": 30,
+      "comments": 24,
+      "url": "https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak",
+      "created_at": "2026-12-16T09:33:29Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50916991",
       "type": "story"
     },
     {
-      "title": "M 7.1 – East of Hokkaido, Japan",
-      "score": 35,
-      "comments": 3,
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-      "created_at": "2026-12-18T18:48:12Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50955630",
-      "type": "story"
-    },
-    {
-      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-      "score": 23,
+      "title": "Are we over Electron yet?",
+      "score": 29,
       "comments": 7,
-      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-      "created_at": "2026-12-18T18:16:57Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50955160",
+      "url": "https://areweoverelectronyet.com/",
+      "created_at": "2026-12-19T17:52:01Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50967898",
       "type": "story"
     },
     {
-      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-      "score": 7,
-      "comments": 0,
-      "url": "https://github.com/emberian/swarmholler",
-      "created_at": "2026-12-18T18:04:36Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50954980",
+      "title": "Brilliant Computer Chip Diné Weaving",
+      "score": 28,
+      "comments": 3,
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "created_at": "2026-12-19T17:58:06Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50967977",
       "type": "story"
     },
     {
-      "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
-      "score": 0,
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "score": 22,
+      "comments": 4,
+      "url": "",
+      "created_at": "2026-12-19T18:29:30Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50968353",
+      "type": "story"
+    },
+    {
+      "title": "Linear scan register allocation in Datalog",
+      "score": 17,
       "comments": 0,
-      "url": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
-      "created_at": "2026-12-18T12:01:11Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50950255",
+      "url": "https://bernsteinbear.com/blog/lsra-datalog/",
+      "created_at": "2026-12-15T15:00:07Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50905771",
+      "type": "story"
+    },
+    {
+      "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+      "score": 15,
+      "comments": 2,
+      "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+      "created_at": "2026-12-19T18:23:30Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50968279",
+      "type": "story"
+    },
+    {
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "score": 12,
+      "comments": 1,
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "created_at": "2026-12-19T17:41:33Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50967788",
+      "type": "story"
+    },
+    {
+      "title": "Capitalism and Inefficient Consumption",
+      "score": 10,
+      "comments": 1,
+      "url": "https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html",
+      "created_at": "2026-12-19T18:19:24Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50968231",
+      "type": "story"
+    },
+    {
+      "title": "The Law of Leaky Abstractions (2002)",
+      "score": 4,
+      "comments": 0,
+      "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
+      "created_at": "2026-12-15T18:30:12Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50908720",
       "type": "story"
     }
   ]
