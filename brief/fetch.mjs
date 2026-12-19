@@ -27,7 +27,8 @@ const APIFY_TOKEN = envVal("APIFY_TOKEN");
 const NOTION_KEY = envVal("NOTION_API_KEY");
 
 async function getJSON(url, opts){ const r = await fetch(url, opts); if (!r.ok) throw new Error(`HTTP ${r.status} ${url.slice(0, 55)} — ${(await r.text()).replace(/\s+/g, " ").slice(0, 200)}`); return r.json(); }
-async function getText(url){ const r = await fetch(url); if (!r.ok) throw new Error(`HTTP ${r.status} ${url.slice(0, 70)}`); return r.text(); }
+const FEED_UA = { "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36" };
+async function getText(url){ const r = await fetch(url, { headers: FEED_UA }); if (!r.ok) throw new Error(`HTTP ${r.status} ${url.slice(0, 70)}`); return r.text(); }
 
 async function runActor(actorId, input){
   if (!APIFY_TOKEN) throw new Error("no APIFY_TOKEN");
@@ -126,16 +127,19 @@ async function fetchSubstack(){
   const feeds = await pubFeeds();
   const all = [];
   for (const f of feeds){
-    try {
-      const xml = await getText(f.feed);
-      // dedicated-section feeds show more of their backlog than the shared Newsletters pane
-      const per = f.section !== "Newsletters" ? 8 : SOURCES.substack.maxPostsPerNewsletter;
-      for (const it of rssItems(xml).slice(0, per)){
-        all.push({ title: it.title, subtitle: it.description, url: it.link,
-          publishedAt: it.pubDate ? new Date(it.pubDate).toISOString() : nowISO(),
-          reactionCount: 0, commentCount: 0, publication: f.name || it.channel, tier: f.tier, section: f.section });
-      }
-    } catch { /* skip a dead feed */ }
+    let xml = null, err = null;
+    for (let attempt = 0; attempt < 2 && !xml; attempt++){   // one retry — a dead feed must be LOGGED, never silent
+      try { xml = await getText(f.feed); }
+      catch (e){ err = e; await new Promise(r => setTimeout(r, 2000)); }
+    }
+    if (!xml){ console.error(`    ✗ feed ${f.name || f.feed}: ${err?.message?.slice(0, 60)}`); continue; }
+    // dedicated-section feeds show more of their backlog than the shared Newsletters pane
+    const per = f.section !== "Newsletters" ? 8 : SOURCES.substack.maxPostsPerNewsletter;
+    for (const it of rssItems(xml).slice(0, per)){
+      all.push({ title: it.title, subtitle: it.description, url: it.link,
+        publishedAt: it.pubDate ? new Date(it.pubDate).toISOString() : nowISO(),
+        reactionCount: 0, commentCount: 0, publication: f.name || it.channel, tier: f.tier, section: f.section });
+    }
   }
   write("substack.json", { source: "publications RSS", feeds: feeds.length, fetched_at: nowISO(), items: all });
   return all.length;
@@ -176,6 +180,7 @@ async function fetchX(){
 // ── 5. Product Hunt — Apify ─────────────────────────────────────────────────
 async function fetchPH(){
   const items = await runActor(SOURCES.producthunt.actor, {
+    resultType: "products",   // required since the actor's Dec 2026 schema update
     target: SOURCES.producthunt.target, sortBy: SOURCES.producthunt.sortBy,
     maxNbItemsToScrape: SOURCES.producthunt.max, shouldIncludePromotedListings: false });
   write("producthunt.json", { source: SOURCES.producthunt.actor, fetched_at: nowISO(),
