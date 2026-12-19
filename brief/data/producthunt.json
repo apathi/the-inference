@@ -1,6 +1,6 @@
 {
   "source": "maximedupre~product-hunt-scraper",
-  "fetched_at": "2026-12-19T23:33:45.772Z",
+  "fetched_at": "2026-12-19T23:40:40.669Z",
   "items": [
     {
       "name": "polystatus.dev",
@@ -15,8 +15,8 @@
       "name": "Botato",
       "tagline": "Bring your AI agent (Instinct, Hermes etc) to the meeting",
       "url": "https://www.producthunt.com/products/botato-2/launches/botato-3",
-      "upvotes": 151,
-      "comments": 24,
+      "upvotes": 149,
+      "comments": 22,
       "rank": 2,
       "description": "Bring Hermes, OpenClaw, Grok Bot or the agent you already use into Google Meet and Teams calls (Zoom soon). Ask it out loud or with @name. It answers in the chat, out loud, or on its screen share, translates any language, and sends notes after the call."
     },
@@ -24,7 +24,7 @@
       "name": "Helix GTM",
       "tagline": "Each GTM task as an AI tool",
       "url": "https://www.producthunt.com/products/helix-gtm/launches/helix-gtm",
-      "upvotes": 135,
+      "upvotes": 134,
       "comments": 17,
       "rank": 3,
       "description": "For founders, CMOs and CROs at growth-stage B2B firms: size a market, sharpen positioning and test paid payback inside Claude, ChatGPT or your browser. Fixed rules in code: the same inputs give the same answer. Free, no sign-in on the web."
@@ -33,7 +33,7 @@
       "name": "Agentrail",
       "tagline": "Analytics, Evals & Gateway for AI Agent Users",
       "url": "https://www.producthunt.com/products/agentrail-2/launches/agentrail-2",
-      "upvotes": 133,
+      "upvotes": 132,
       "comments": 33,
       "rank": 4,
       "description": "Agentrail is the platform for products used by AI agents. Trace live journeys across web, docs, API, CLI, MCP, WebMCP, A2A, and Poppy, run sandbox evals across 9 harnesses, and govern runtime access with Actor Trust and the Agent Gateway. Open-source core (Apache-2.0)."

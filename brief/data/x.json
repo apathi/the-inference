@@ -12,42 +12,42 @@
     "emollick",
     "karpathy"
   ],
-  "fetched_at": "2026-12-19T23:31:57.165Z",
+  "fetched_at": "2026-12-19T23:38:45.796Z",
   "items": [
     {
       "text": "I am also a bit surprised that Hugging Face is still the big example of rogue agents causing damage. Was it that the testing techniques that led to it were uniquely bad? Or that open weights models have not reached Mythos level? Does it tell us anything useful about future risks?",
       "url": "https://x.com/emollick/status/2134421946418733278",
       "timestamp": 1797720822000,
-      "favouriteCount": 48,
+      "favouriteCount": 56,
       "repostCount": 4,
-      "viewCount": 6455,
+      "viewCount": 7175,
       "handle": "emollick"
     },
     {
       "text": "If you want to build agents for the Fortune 500, this advice is invaluable.",
       "url": "https://x.com/vasuman/status/2134413200515092776",
       "timestamp": 1797718737000,
-      "favouriteCount": 23,
+      "favouriteCount": 27,
       "repostCount": 1,
-      "viewCount": 2132,
+      "viewCount": 2252,
       "handle": "vasuman"
     },
     {
       "text": "it’s absolutely crazy how far the “AI safety” framing gets you. Apple and Google got hammered over default search engines, green text bubbles and charging ports. Congress grilled their CEOs over antitrust. but Anthropic can just tell researchers what they can and cannot build.",
       "url": "https://x.com/Hesamation/status/2134411626321215546",
       "timestamp": 1797718361000,
-      "favouriteCount": 21,
-      "repostCount": 0,
-      "viewCount": 937,
+      "favouriteCount": 25,
+      "repostCount": 1,
+      "viewCount": 978,
       "handle": "Hesamation"
     },
     {
       "text": "2026 word of the year just dropped. https://t.co/0kADNuzfFt",
       "url": "https://x.com/Hesamation/status/2134387588370727341",
       "timestamp": 1797712630000,
-      "favouriteCount": 335,
-      "repostCount": 51,
-      "viewCount": 5991,
+      "favouriteCount": 348,
+      "repostCount": 54,
+      "viewCount": 6165,
       "handle": "Hesamation"
     },
     {
@@ -90,9 +90,9 @@
       "text": "for all the criticism openai deserves for abandoning its mission of staying open, anthropic is so ideologically opposed to openness that even thinking of criticizing them in the same way, like “you were supposed to be open”, sounds like a joke.",
       "url": "https://x.com/Hesamation/status/2134337177555489026",
       "timestamp": 1797700611000,
-      "favouriteCount": 71,
-      "repostCount": 3,
-      "viewCount": 3014,
+      "favouriteCount": 74,
+      "repostCount": 5,
+      "viewCount": 3069,
       "handle": "Hesamation"
     },
     {
@@ -101,16 +101,16 @@
       "timestamp": 1797700503000,
       "favouriteCount": 11,
       "repostCount": 1,
-      "viewCount": 2660,
+      "viewCount": 2668,
       "handle": "mardehaym"
     },
     {
       "text": "thanks to everyone who came, our guy is still working on the proshot of the show but excited to share my audition song. been roughly 1 year since i joined BOW and it’s the best thing i’ve done since moving back to SF. if you sing or play (especially brass, woodwinds), please dm, we are recruiting…",
       "url": "https://x.com/swyx/status/2134336007386583532",
       "timestamp": 1797700332000,
-      "favouriteCount": 67,
+      "favouriteCount": 68,
       "repostCount": 0,
-      "viewCount": 7203,
+      "viewCount": 7246,
       "handle": "swyx"
     },
     {
@@ -128,7 +128,7 @@
       "timestamp": 1797699625000,
       "favouriteCount": 25,
       "repostCount": 8,
-      "viewCount": 2844,
+      "viewCount": 2856,
       "handle": "claudeskills101"
     },
     {
@@ -146,7 +146,7 @@
       "timestamp": 1797696066000,
       "favouriteCount": 21,
       "repostCount": 5,
-      "viewCount": 4161,
+      "viewCount": 4167,
       "handle": "claudeskills101"
     },
     {
@@ -173,7 +173,7 @@
       "timestamp": 1797691821000,
       "favouriteCount": 439,
       "repostCount": 18,
-      "viewCount": 23389,
+      "viewCount": 23506,
       "handle": "emollick"
     },
     {
@@ -182,7 +182,7 @@
       "timestamp": 1797689640000,
       "favouriteCount": 77,
       "repostCount": 23,
-      "viewCount": 8885,
+      "viewCount": 8944,
       "handle": "mardehaym"
     },
     {
@@ -191,7 +191,7 @@
       "timestamp": 1797689178000,
       "favouriteCount": 81,
       "repostCount": 8,
-      "viewCount": 2318,
+      "viewCount": 2322,
       "handle": "Hesamation"
     },
     {
@@ -200,7 +200,7 @@
       "timestamp": 1797688892000,
       "favouriteCount": 207,
       "repostCount": 33,
-      "viewCount": 4450,
+      "viewCount": 4461,
       "handle": "Hesamation"
     },
     {
@@ -218,7 +218,7 @@
       "timestamp": 1797676877000,
       "favouriteCount": 321,
       "repostCount": 33,
-      "viewCount": 7518,
+      "viewCount": 7532,
       "handle": "Hesamation"
     },
     {
@@ -227,7 +227,7 @@
       "timestamp": 1797661506000,
       "favouriteCount": 0,
       "repostCount": 3,
-      "viewCount": 1193,
+      "viewCount": 1194,
       "handle": "swyx"
     },
     {
@@ -236,7 +236,7 @@
       "timestamp": 1797658117000,
       "favouriteCount": 147,
       "repostCount": 0,
-      "viewCount": 15540,
+      "viewCount": 15559,
       "handle": "swyx"
     },
     {
@@ -244,17 +244,17 @@
       "url": "https://x.com/vasuman/status/2134089869005856816",
       "timestamp": 1797641648000,
       "favouriteCount": 32,
-      "repostCount": 0,
-      "viewCount": 3562,
+      "repostCount": 1,
+      "viewCount": 3568,
       "handle": "vasuman"
     },
     {
       "text": "grok bot is getting scary good at marketing 1. give it 1 tool with ads, AEO and social data (data factory) 2. have it build a specialist for each job (agent team) 3. make it log what worked every week so its skills improve (company brain) how to turn grok bot into a marketer: https://t.co/PLBYbcoPAE",
       "url": "https://x.com/gregisenberg/status/2134079715489054867",
       "timestamp": 1797639228000,
-      "favouriteCount": 1357,
+      "favouriteCount": 1363,
       "repostCount": 74,
-      "viewCount": 135827,
+      "viewCount": 136175,
       "handle": "gregisenberg"
     },
     {
@@ -263,16 +263,16 @@
       "timestamp": 1797637697000,
       "favouriteCount": 0,
       "repostCount": 9,
-      "viewCount": 1110,
+      "viewCount": 1111,
       "handle": "swyx"
     },
     {
       "text": "DUDE… even Levent had to downgrade to weaker models to get around Claude’s guardrails 💀 https://t.co/M2su4iIrtG",
       "url": "https://x.com/Hesamation/status/2134063428033777664",
       "timestamp": 1797635344000,
-      "favouriteCount": 141,
+      "favouriteCount": 142,
       "repostCount": 6,
-      "viewCount": 5528,
+      "viewCount": 5533,
       "handle": "Hesamation"
     },
     {
@@ -281,7 +281,7 @@
       "timestamp": 1797630595000,
       "favouriteCount": 0,
       "repostCount": 31,
-      "viewCount": 5650,
+      "viewCount": 5654,
       "handle": "steipete"
     }
   ]

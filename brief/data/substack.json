@@ -1,8 +1,96 @@
 {
   "source": "publications RSS",
   "feeds": 6,
-  "fetched_at": "2026-12-19T23:31:38.514Z",
+  "fetched_at": "2026-12-19T23:38:26.909Z",
   "items": [
+    {
+      "title": "This Week in AI: The Growing Burden of Responsibility",
+      "subtitle": "As AI systems handle increasingly complex tasks and gain access to additional tools and data, their mistakes can become more costly. Meanwhile, some frontier model developers are reconsidering the pace of AI research and development. In our final episode of This Week in AI for 2026, we examined…",
+      "url": "https://www.oreilly.com/radar/this-week-in-ai-the-growing-burden-of-responsibility/",
+      "publishedAt": "2026-12-18T17:53:43.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "O'Reilly Radar",
+      "tier": "Trusted",
+      "section": "O'Reilly Radar"
+    },
+    {
+      "title": "Keeping the Exit Open: An Architecture of Trust for AI Agents",
+      "subtitle": "Openness has come back and driven a new wave of innovation every time dominant platforms lock things down. With AI agents acting as gatekeepers between people and every market, the next wave may not arrive on its own. It needs to be designed and built, starting with people s right to leave with…",
+      "url": "https://www.oreilly.com/radar/keeping-the-exit-open-an-architecture-of-trust-for-ai-agents/",
+      "publishedAt": "2026-12-18T16:27:01.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "O'Reilly Radar",
+      "tier": "Trusted",
+      "section": "O'Reilly Radar"
+    },
+    {
+      "title": "Invariant Engineering: Fixing the Boundary Between AI and Deterministic Code",
+      "subtitle": "There’s no doubt that adding AI to ecommerce applications is fashionable. But following that trend uncritically leads to pain: applications that work some of the time, maybe most of the time, but that fail unpredictably and unreproducibly. The difficulty comes from defining the border between tasks…",
+      "url": "https://www.oreilly.com/radar/invariant-engineering-fixing-the-boundary-between-ai-and-deterministic-code/",
+      "publishedAt": "2026-12-17T17:12:36.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "O'Reilly Radar",
+      "tier": "Trusted",
+      "section": "O'Reilly Radar"
+    },
+    {
+      "title": "Weight-Space Programming: Can AI Agents Improve Without Training?",
+      "subtitle": "There has been a lot of noise around weight-space programming (WSP) lately. I admit the idea sounds almost too good if you have spent years fighting optimizers and gradient descent. Take a highly capable reasoning model, let it read the weights of another model, and have it edit those weights…",
+      "url": "https://www.oreilly.com/radar/weight-space-programming-can-ai-agents-improve-without-training/",
+      "publishedAt": "2026-12-16T17:55:49.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "O'Reilly Radar",
+      "tier": "Trusted",
+      "section": "O'Reilly Radar"
+    },
+    {
+      "title": "Your AI Policy Isn’t Governance (Yet)",
+      "subtitle": "Most organizations now have an AI policy. Very few have changed how decisions actually get made. The pattern is familiar. A working group meets for a few months. Legal reviews the draft. Leadership approves it, someone announces it in an all-hands, and the document lands on the intranet. Then…",
+      "url": "https://www.oreilly.com/radar/your-ai-policy-isnt-governance-yet/",
+      "publishedAt": "2026-12-15T17:01:20.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "O'Reilly Radar",
+      "tier": "Trusted",
+      "section": "O'Reilly Radar"
+    },
+    {
+      "title": "The Monday Morning Agent: Too Safe on Fourth Down?",
+      "subtitle": "NFL teams went for it on about one in five fourth-down decisions in each of the five complete seasons we examined. Does that mean coaches play it too safe? In the December 7 episode of The Monday Morning Agent, we asked our AI analyst to separate what happened from what someone thinks should have…",
+      "url": "https://www.oreilly.com/radar/the-monday-morning-agent-too-safe-on-fourth-down/",
+      "publishedAt": "2026-12-14T18:08:45.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "O'Reilly Radar",
+      "tier": "Trusted",
+      "section": "O'Reilly Radar"
+    },
+    {
+      "title": "When Every Check Passes and the Decision Is Still Wrong",
+      "subtitle": "Consider a hypothetical bank that decides consumer loan applications in three steps. An agent asks an affordability service whether the applicant can meet repayments at the bank’s current approved interest rates, then drafts the decision explanation from the result. A compliance agent checks that…",
+      "url": "https://www.oreilly.com/radar/when-every-check-passes-and-the-decision-is-still-wrong/",
+      "publishedAt": "2026-12-14T15:26:42.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "O'Reilly Radar",
+      "tier": "Trusted",
+      "section": "O'Reilly Radar"
+    },
+    {
+      "title": "This Week in AI: Progress and Its Trade-Offs",
+      "subtitle": "Leading AI labs are reconsidering the pace of model development even as businesses find more ways to put AI to work. Emerging cryptographic risks are prompting organizations to reconsider security practices, while advances in robotics are exposing dependencies on foreign hardware suppliers. In the…",
+      "url": "https://www.oreilly.com/radar/this-week-in-ai-progress-and-its-trade-offs/",
+      "publishedAt": "2026-12-11T16:54:54.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "O'Reilly Radar",
+      "tier": "Trusted",
+      "section": "O'Reilly Radar"
+    },
     {
       "title": "EP237: Top AI Lab Model Families",
       "subtitle": "Every top AI lab now offers a family of models, and most of them go beyond text.",

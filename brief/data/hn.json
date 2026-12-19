@@ -1,12 +1,12 @@
 {
   "source": "hn.algolia.com",
   "mode": "front_page",
-  "fetched_at": "2026-12-19T23:31:26.118Z",
+  "fetched_at": "2026-12-19T23:38:24.516Z",
   "items": [
     {
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "score": 1827,
-      "comments": 669,
+      "score": 1835,
+      "comments": 671,
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "created_at": "2026-12-19T14:06:24Z",
       "hn_url": "https://news.ycombinator.com/item?id=50965083",
@@ -14,7 +14,7 @@
     },
     {
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "score": 1548,
+      "score": 1556,
       "comments": 392,
       "url": "https://github.com/the-shop/mitnc",
       "created_at": "2026-12-19T16:14:51Z",
@@ -23,8 +23,8 @@
     },
     {
       "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "score": 1035,
-      "comments": 308,
+      "score": 1038,
+      "comments": 309,
       "url": "",
       "created_at": "2026-12-19T08:04:59Z",
       "hn_url": "https://news.ycombinator.com/item?id=50962809",
@@ -32,7 +32,7 @@
     },
     {
       "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-      "score": 913,
+      "score": 924,
       "comments": 316,
       "url": "",
       "created_at": "2026-12-19T18:29:30Z",
@@ -41,7 +41,7 @@
     },
     {
       "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "score": 316,
+      "score": 319,
       "comments": 55,
       "url": "",
       "created_at": "2026-12-19T19:18:21Z",
@@ -51,7 +51,7 @@
     {
       "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
       "score": 282,
-      "comments": 83,
+      "comments": 85,
       "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
       "created_at": "2026-12-19T15:58:33Z",
       "hn_url": "https://news.ycombinator.com/item?id=50966333",
@@ -59,8 +59,8 @@
     },
     {
       "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "score": 220,
-      "comments": 208,
+      "score": 221,
+      "comments": 209,
       "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
       "created_at": "2026-12-19T15:15:45Z",
       "hn_url": "https://news.ycombinator.com/item?id=50965782",
@@ -68,35 +68,35 @@
     },
     {
       "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
-      "score": 162,
-      "comments": 85,
+      "score": 163,
+      "comments": 86,
       "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
       "created_at": "2026-12-19T18:23:30Z",
       "hn_url": "https://news.ycombinator.com/item?id=50968279",
       "type": "story"
     },
     {
-      "title": "What code looks like when you're blind",
-      "score": 137,
-      "comments": 18,
-      "url": "https://quin.fyi/posts/what-code-looks-like.html",
-      "created_at": "2026-12-19T14:10:05Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50965110",
-      "type": "story"
-    },
-    {
       "title": "Don't Pay Claude API Rates",
-      "score": 132,
-      "comments": 45,
+      "score": 149,
+      "comments": 47,
       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "created_at": "2026-12-19T22:47:07Z",
       "hn_url": "https://news.ycombinator.com/item?id=50971112",
       "type": "story"
     },
     {
+      "title": "What code looks like when you're blind",
+      "score": 139,
+      "comments": 19,
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "created_at": "2026-12-19T14:10:05Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50965110",
+      "type": "story"
+    },
+    {
       "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "score": 126,
-      "comments": 60,
+      "score": 128,
+      "comments": 61,
       "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
       "created_at": "2026-12-19T03:48:35Z",
       "hn_url": "https://news.ycombinator.com/item?id=50961166",
@@ -104,7 +104,7 @@
     },
     {
       "title": "Brilliant computer chip Diné weaving",
-      "score": 115,
+      "score": 117,
       "comments": 15,
       "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
       "created_at": "2026-12-19T17:58:06Z",
@@ -113,7 +113,7 @@
     },
     {
       "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
-      "score": 109,
+      "score": 110,
       "comments": 24,
       "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
       "created_at": "2026-12-19T19:26:41Z",
@@ -122,8 +122,8 @@
     },
     {
       "title": "City Wikis could make the internet kinda fun again",
-      "score": 107,
-      "comments": 32,
+      "score": 109,
+      "comments": 34,
       "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
       "created_at": "2026-12-18T18:47:10Z",
       "hn_url": "https://news.ycombinator.com/item?id=50955613",
@@ -149,8 +149,8 @@
     },
     {
       "title": "Notes from atop the A.I. summit",
-      "score": 80,
-      "comments": 33,
+      "score": 83,
+      "comments": 34,
       "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
       "created_at": "2026-12-18T13:52:39Z",
       "hn_url": "https://news.ycombinator.com/item?id=50951469",
@@ -158,11 +158,20 @@
     },
     {
       "title": "FLAME: Modified LAME MP3 encoder",
-      "score": 75,
-      "comments": 24,
+      "score": 78,
+      "comments": 25,
       "url": "https://github.com/marcoarment/flame",
       "created_at": "2026-12-18T01:47:45Z",
       "hn_url": "https://news.ycombinator.com/item?id=50945868",
+      "type": "story"
+    },
+    {
+      "title": "ADHD Simulator",
+      "score": 77,
+      "comments": 37,
+      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+      "created_at": "2026-12-16T11:46:09Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50918178",
       "type": "story"
     },
     {
@@ -172,24 +181,6 @@
       "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
       "created_at": "2026-12-15T18:30:12Z",
       "hn_url": "https://news.ycombinator.com/item?id=50908720",
-      "type": "story"
-    },
-    {
-      "title": "ADHD Simulator",
-      "score": 73,
-      "comments": 33,
-      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
-      "created_at": "2026-12-16T11:46:09Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50918178",
-      "type": "story"
-    },
-    {
-      "title": "Fuck Dario Amodei",
-      "score": 69,
-      "comments": 11,
-      "url": "https://fuckdarioamodei.com",
-      "created_at": "2026-12-19T22:57:02Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50971192",
       "type": "story"
     },
     {
@@ -203,7 +194,7 @@
     },
     {
       "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "score": 49,
+      "score": 51,
       "comments": 0,
       "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
       "created_at": "2026-12-19T20:02:01Z",
@@ -211,12 +202,30 @@
       "type": "story"
     },
     {
+      "title": "Linux in the Land of LLMs [video]",
+      "score": 44,
+      "comments": 5,
+      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+      "created_at": "2026-12-19T16:08:32Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50966500",
+      "type": "story"
+    },
+    {
       "title": "Digital Watercolors Postcards",
-      "score": 40,
+      "score": 41,
       "comments": 4,
       "url": "https://postcards.olup.me/windward-point",
       "created_at": "2026-12-18T22:19:41Z",
       "hn_url": "https://news.ycombinator.com/item?id=50958165",
+      "type": "story"
+    },
+    {
+      "title": "Precision Clock XL",
+      "score": 38,
+      "comments": 0,
+      "url": "https://mitxela.com/projects/precision_clock_xl",
+      "created_at": "2026-12-19T17:15:26Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50967415",
       "type": "story"
     },
     {
@@ -226,15 +235,6 @@
       "url": "https://layle.me/posts/contentbomb/",
       "created_at": "2026-12-19T12:47:13Z",
       "hn_url": "https://news.ycombinator.com/item?id=50964485",
-      "type": "story"
-    },
-    {
-      "title": "Precision Clock XL",
-      "score": 36,
-      "comments": 0,
-      "url": "https://mitxela.com/projects/precision_clock_xl",
-      "created_at": "2026-12-19T17:15:26Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50967415",
       "type": "story"
     },
     {
