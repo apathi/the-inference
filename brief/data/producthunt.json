@@ -1,60 +1,60 @@
 {
   "source": "maximedupre~product-hunt-scraper",
-  "fetched_at": "2026-12-12T07:22:41.615Z",
+  "fetched_at": "2026-12-19T23:33:45.772Z",
   "items": [
     {
-      "name": "Claude by Anthropic",
-      "tagline": "Proactive AI agent for work",
-      "url": "https://www.producthunt.com/products/claude/launches/claude-duet-3",
-      "upvotes": 334,
-      "comments": 23,
+      "name": "polystatus.dev",
+      "tagline": "A free status page for your site in seconds",
+      "url": "https://www.producthunt.com/products/polylane/launches/polystatus-dev",
+      "upvotes": 185,
+      "comments": 8,
       "rank": 1,
-      "description": "We're an AI research company that builds reliable, interpretable, and steerable AI systems. Our first product is Claude, an AI assistant for tasks at any scale."
+      "description": "Nobody should be on call. Polylane connects your code, infra and observability data, investigates every issue and opens a pull request with the fix."
     },
     {
-      "name": "Altertable.ai",
-      "tagline": "The agentic platform that puts your company data to work",
-      "url": "https://www.producthunt.com/products/altertable/launches/altertable-ai",
-      "upvotes": 329,
-      "comments": 90,
+      "name": "Botato",
+      "tagline": "Bring your AI agent (Instinct, Hermes etc) to the meeting",
+      "url": "https://www.producthunt.com/products/botato-2/launches/botato-3",
+      "upvotes": 151,
+      "comments": 24,
       "rank": 2,
-      "description": "Altertable is an AI-native data platform built on DuckDB for agents, apps, and humans. Ingest records and files through SQL, APIs, or existing pipelines. Capture product events with SDKs, and send logs, traces, and metrics through OpenTelemetry. Federate queries across your databases, warehouses, and S3 buckets, leaving the data where it lives. Join ingested and external data with the same SQL engine. Add metrics, semantic models, and docs as shared context for agents and humans."
+      "description": "Bring Hermes, OpenClaw, Grok Bot or the agent you already use into Google Meet and Teams calls (Zoom soon). Ask it out loud or with @name. It answers in the chat, out loud, or on its screen share, translates any language, and sends notes after the call."
     },
     {
-      "name": "Nico",
-      "tagline": "AI desktop buddy. Share your screen, talk about anything.",
-      "url": "https://www.producthunt.com/products/nico-2/launches/nico-2",
-      "upvotes": 303,
-      "comments": 50,
+      "name": "Helix GTM",
+      "tagline": "Each GTM task as an AI tool",
+      "url": "https://www.producthunt.com/products/helix-gtm/launches/helix-gtm",
+      "upvotes": 135,
+      "comments": 17,
       "rank": 3,
-      "description": "Nico is your AI desktop buddy on Mac. Share your screen, talk about anything. She sees what you're working on, points things out, and is always up for a chat. Hold a key and ask, circle what you mean, or drop a file on her. No copy-pasting, no explaining, no prompts to write."
+      "description": "For founders, CMOs and CROs at growth-stage B2B firms: size a market, sharpen positioning and test paid payback inside Claude, ChatGPT or your browser. Fixed rules in code: the same inputs give the same answer. Free, no sign-in on the web."
     },
     {
-      "name": "Claude Explore",
-      "tagline": "Find, remix, and share what people make with Claude",
-      "url": "https://www.producthunt.com/products/claude-explore/launches/claude-explore",
-      "upvotes": 198,
-      "comments": 6,
+      "name": "Agentrail",
+      "tagline": "Analytics, Evals & Gateway for AI Agent Users",
+      "url": "https://www.producthunt.com/products/agentrail-2/launches/agentrail-2",
+      "upvotes": 133,
+      "comments": 33,
       "rank": 4,
-      "description": "Explore is a new home for artifacts: the dashboards, calculators, trackers and mini-apps people build just by describing them to Claude. Browse what coworkers have shared on your company's page, or a hand-picked public gallery from Anthropic staff and invited creators. Found something close to what you need? Hit \"Make your own\" for a private copy, then tell Claude what to change. No code required. In beta on web and desktop."
+      "description": "Agentrail is the platform for products used by AI agents. Trace live journeys across web, docs, API, CLI, MCP, WebMCP, A2A, and Poppy, run sandbox evals across 9 harnesses, and govern runtime access with Actor Trust and the Agent Gateway. Open-source core (Apache-2.0)."
     },
     {
-      "name": "Qwen4-Max-Preview",
-      "tagline": "Unified Vision, Language & Audio Generation Through Code",
-      "url": "https://www.producthunt.com/products/qwen4-max-preview/launches/qwen-svg-2",
-      "upvotes": 134,
+      "name": "Muse Realtime Voice",
+      "tagline": "Meta's real-time voice model with 200+ preset voices",
+      "url": "https://www.producthunt.com/products/meta-ai/launches/muse-realtime-voice",
+      "upvotes": 117,
       "comments": 2,
       "rank": 5,
-      "description": "Qwen4-Max-Preview is Alibaba’s advanced AI model designed for complex reasoning, coding, and multimodal understanding. It helps developers and creators work with text, images, video, and AI-powered tools through a unified AI experience."
+      "description": "Use Meta AI assistant to get things done, create AI-generated images for free, and get answers to any of your questions. Meta AI is built on Meta's latest Llama large language model and uses Emu."
     },
     {
-      "name": "Tacit Headphones",
-      "tagline": "Headphones that turn silently mouthed words into AI prompts",
-      "url": "https://www.producthunt.com/products/tacit-headphones/launches/tacit-headphones",
-      "upvotes": 119,
-      "comments": 5,
+      "name": "ElevenLabs Voice Changer v2",
+      "tagline": "Swap your voice but keep your emotion and timing",
+      "url": "https://www.producthunt.com/products/elevenlabs/launches/elevenlabs-voice-changer-v2",
+      "upvotes": 106,
+      "comments": 2,
       "rank": 6,
-      "description": "Tacit makes over-ear headphones with Silent Speech: you mouth words without sound, and radio sensors in each earcup detect lip, tongue and jaw movement and turn it into text, an AI prompt or a command. They also have ANC, transparency mode, 38 mm drivers and Bluetooth 5.4. The Founder Edition is $499, with a $99 refundable deposit. Shipping is planned for fall 2027, to the continental U.S. only."
+      "description": "ElevenLabs is an AI research and deployment company building the interaction layer between businesses and the people they serve. ElevenAgents deploys multimodal voice and chat agents across phone, web, and WhatsApp with built-in testing and enterprise-grade security. ElevenCreative covers Text to Speech, Speech to Text, Voice Cloning, Dubbing, music, image, and video across 70+ languages. ElevenAPI gives developers access to voice, music, sound effects, dubbing, and transcription models."
     }
   ]
 }

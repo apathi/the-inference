@@ -12,42 +12,42 @@
     "emollick",
     "karpathy"
   ],
-  "fetched_at": "2026-12-19T23:27:42.786Z",
+  "fetched_at": "2026-12-19T23:31:57.165Z",
   "items": [
     {
       "text": "I am also a bit surprised that Hugging Face is still the big example of rogue agents causing damage. Was it that the testing techniques that led to it were uniquely bad? Or that open weights models have not reached Mythos level? Does it tell us anything useful about future risks?",
       "url": "https://x.com/emollick/status/2134421946418733278",
       "timestamp": 1797720822000,
-      "favouriteCount": 44,
+      "favouriteCount": 48,
       "repostCount": 4,
-      "viewCount": 5928,
+      "viewCount": 6455,
       "handle": "emollick"
     },
     {
       "text": "If you want to build agents for the Fortune 500, this advice is invaluable.",
       "url": "https://x.com/vasuman/status/2134413200515092776",
       "timestamp": 1797718737000,
-      "favouriteCount": 20,
+      "favouriteCount": 23,
       "repostCount": 1,
-      "viewCount": 2050,
+      "viewCount": 2132,
       "handle": "vasuman"
     },
     {
       "text": "it’s absolutely crazy how far the “AI safety” framing gets you. Apple and Google got hammered over default search engines, green text bubbles and charging ports. Congress grilled their CEOs over antitrust. but Anthropic can just tell researchers what they can and cannot build.",
       "url": "https://x.com/Hesamation/status/2134411626321215546",
       "timestamp": 1797718361000,
-      "favouriteCount": 19,
+      "favouriteCount": 21,
       "repostCount": 0,
-      "viewCount": 917,
+      "viewCount": 937,
       "handle": "Hesamation"
     },
     {
       "text": "2026 word of the year just dropped. https://t.co/0kADNuzfFt",
       "url": "https://x.com/Hesamation/status/2134387588370727341",
       "timestamp": 1797712630000,
-      "favouriteCount": 320,
-      "repostCount": 47,
-      "viewCount": 5839,
+      "favouriteCount": 335,
+      "repostCount": 51,
+      "viewCount": 5991,
       "handle": "Hesamation"
     },
     {
@@ -90,9 +90,9 @@
       "text": "for all the criticism openai deserves for abandoning its mission of staying open, anthropic is so ideologically opposed to openness that even thinking of criticizing them in the same way, like “you were supposed to be open”, sounds like a joke.",
       "url": "https://x.com/Hesamation/status/2134337177555489026",
       "timestamp": 1797700611000,
-      "favouriteCount": 70,
+      "favouriteCount": 71,
       "repostCount": 3,
-      "viewCount": 3001,
+      "viewCount": 3014,
       "handle": "Hesamation"
     },
     {
@@ -101,7 +101,7 @@
       "timestamp": 1797700503000,
       "favouriteCount": 11,
       "repostCount": 1,
-      "viewCount": 2655,
+      "viewCount": 2660,
       "handle": "mardehaym"
     },
     {
@@ -110,7 +110,7 @@
       "timestamp": 1797700332000,
       "favouriteCount": 67,
       "repostCount": 0,
-      "viewCount": 7177,
+      "viewCount": 7203,
       "handle": "swyx"
     },
     {
@@ -126,9 +126,9 @@
       "text": "Split one Claude Code session into a team of 3: planner, builder and reviewer. Each one is a subagent, a Markdown file in .claude/agents/ with its own context window, system prompt and tools. > How separate context windows keep search logs out of your main chat > Where the files go: .claude/agents/…",
       "url": "https://x.com/claudeskills101/status/2134333038981243217",
       "timestamp": 1797699625000,
-      "favouriteCount": 24,
+      "favouriteCount": 25,
       "repostCount": 8,
-      "viewCount": 2835,
+      "viewCount": 2844,
       "handle": "claudeskills101"
     },
     {
@@ -137,7 +137,7 @@
       "timestamp": 1797696682000,
       "favouriteCount": 0,
       "repostCount": 226,
-      "viewCount": 409,
+      "viewCount": 410,
       "handle": "Hesamation"
     },
     {
@@ -146,7 +146,7 @@
       "timestamp": 1797696066000,
       "favouriteCount": 21,
       "repostCount": 5,
-      "viewCount": 4150,
+      "viewCount": 4161,
       "handle": "claudeskills101"
     },
     {
@@ -171,9 +171,9 @@
       "text": "I suspect that many extended families now have a story of a medical issue of some significance being caught by an LLM. The next set of common “good AI” family stories will likely be about money saved by an agent, maybe by solving a customer service issue or spotting a scam.",
       "url": "https://x.com/emollick/status/2134300309136548174",
       "timestamp": 1797691821000,
-      "favouriteCount": 438,
+      "favouriteCount": 439,
       "repostCount": 18,
-      "viewCount": 23287,
+      "viewCount": 23389,
       "handle": "emollick"
     },
     {
@@ -182,7 +182,7 @@
       "timestamp": 1797689640000,
       "favouriteCount": 77,
       "repostCount": 23,
-      "viewCount": 8840,
+      "viewCount": 8885,
       "handle": "mardehaym"
     },
     {
@@ -191,7 +191,7 @@
       "timestamp": 1797689178000,
       "favouriteCount": 81,
       "repostCount": 8,
-      "viewCount": 2314,
+      "viewCount": 2318,
       "handle": "Hesamation"
     },
     {
@@ -200,7 +200,7 @@
       "timestamp": 1797688892000,
       "favouriteCount": 207,
       "repostCount": 33,
-      "viewCount": 4431,
+      "viewCount": 4450,
       "handle": "Hesamation"
     },
     {
@@ -218,7 +218,7 @@
       "timestamp": 1797676877000,
       "favouriteCount": 321,
       "repostCount": 33,
-      "viewCount": 7510,
+      "viewCount": 7518,
       "handle": "Hesamation"
     },
     {
@@ -234,9 +234,9 @@
       "text": "still my #1 KPI of all time",
       "url": "https://x.com/swyx/status/2134158944625111167",
       "timestamp": 1797658117000,
-      "favouriteCount": 146,
+      "favouriteCount": 147,
       "repostCount": 0,
-      "viewCount": 15520,
+      "viewCount": 15540,
       "handle": "swyx"
     },
     {
@@ -245,16 +245,16 @@
       "timestamp": 1797641648000,
       "favouriteCount": 32,
       "repostCount": 0,
-      "viewCount": 3559,
+      "viewCount": 3562,
       "handle": "vasuman"
     },
     {
       "text": "grok bot is getting scary good at marketing 1. give it 1 tool with ads, AEO and social data (data factory) 2. have it build a specialist for each job (agent team) 3. make it log what worked every week so its skills improve (company brain) how to turn grok bot into a marketer: https://t.co/PLBYbcoPAE",
       "url": "https://x.com/gregisenberg/status/2134079715489054867",
       "timestamp": 1797639228000,
-      "favouriteCount": 1355,
+      "favouriteCount": 1357,
       "repostCount": 74,
-      "viewCount": 135655,
+      "viewCount": 135827,
       "handle": "gregisenberg"
     },
     {
@@ -272,7 +272,7 @@
       "timestamp": 1797635344000,
       "favouriteCount": 141,
       "repostCount": 6,
-      "viewCount": 5525,
+      "viewCount": 5528,
       "handle": "Hesamation"
     },
     {
@@ -281,7 +281,7 @@
       "timestamp": 1797630595000,
       "favouriteCount": 0,
       "repostCount": 31,
-      "viewCount": 5648,
+      "viewCount": 5650,
       "handle": "steipete"
     }
   ]
