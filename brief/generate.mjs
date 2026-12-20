@@ -270,14 +270,20 @@ const CLIENT = `
       dates.sort();
       var cur=B.iso, i=dates.indexOf(cur), latest=dates[dates.length-1];
       var prev=i>0?dates[i-1]:null, next=(i>=0&&i<dates.length-1)?dates[i+1]:null;
+      function nice(d){return new Date(d+"T12:00:00Z").toLocaleDateString("en-US",{month:"short",day:"numeric"});}
+      if(dates.length<2){
+        el.innerHTML='<span class="sep">&#9670;</span><span>Archive grows daily</span>';
+        return;
+      }
       var h="";
-      if(prev) h+='<a href="'+base+'archive/'+prev+'.html">&lsaquo;</a>';
+      if(prev) h+='<a href="'+base+'archive/'+prev+'.html">&lsaquo; '+nice(prev)+'</a>';
       h+='<select id="navSel">'+dates.slice().reverse().map(function(d){
-        return '<option value="'+d+'"'+(d===cur?" selected":"")+'>'+d+'</option>';}).join("")+'</select>';
-      if(next) h+='<a href="'+base+'archive/'+next+'.html">&rsaquo;</a>';
+        return '<option value="'+d+'"'+(d===cur?" selected":"")+'>'+nice(d)+(d===latest?" · latest":"")+'</option>';}).join("")+'</select>';
+      if(next) h+='<a href="'+base+'archive/'+next+'.html">'+nice(next)+' &rsaquo;</a>';
       if(cur!==latest) h+='<a href="'+base+'">Latest</a>';
       el.innerHTML='<span class="sep">&#9670;</span>'+h;
       document.getElementById("navSel").addEventListener("change",function(){
+        if(this.value===cur) return;
         location.href=this.value===latest?base:base+"archive/"+this.value+".html";
       });
     }).catch(function(){});
