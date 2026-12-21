@@ -1,7 +1,7 @@
 {
   "source": "publications RSS",
   "feeds": 6,
-  "fetched_at": "2026-12-20T23:58:50.930Z",
+  "fetched_at": "2026-12-21T22:17:01.668Z",
   "items": [
     {
       "title": "This Week in AI: The Growing Burden of Responsibility",
@@ -213,6 +213,17 @@
       "section": "Newsletters"
     },
     {
+      "title": "Machines I Built in My Sleep",
+      "subtitle": "Led by Opus 5.6, things are changing fast",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "publishedAt": "2026-12-21T19:38:51.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "One Useful Thing — Ethan Mollick",
+      "tier": "Must-read",
+      "section": "Newsletters"
+    },
+    {
       "title": "The Organizational AI Gap",
       "subtitle": "Single-player AIs in a multiplayer world",
       "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
@@ -235,13 +246,24 @@
       "section": "Newsletters"
     },
     {
-      "title": "30 Months on the Exponential (in Charts)",
-      "subtitle": "My new book is out today... what happened since the last one",
-      "url": "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
-      "publishedAt": "2026-10-20T15:57:59.000Z",
+      "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
+      "subtitle": "Your weekly listens from How I AI, part of the Lenny s Podcast Network",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+      "publishedAt": "2026-12-21T21:09:52.000Z",
       "reactionCount": 0,
       "commentCount": 0,
-      "publication": "One Useful Thing — Ethan Mollick",
+      "publication": "Lenny's Newsletter",
+      "tier": "Must-read",
+      "section": "Newsletters"
+    },
+    {
+      "title": "My honest Opus 5.6 and Sonnet 5.6 review",
+      "subtitle": "Listen now | My honest Opus 5.6 and Sonnet 5.6 review: what each model is great at, where both have bad taste, and the prompts that kept Opus working all night",
+      "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+      "publishedAt": "2026-12-21T20:38:06.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Lenny's Newsletter",
       "tier": "Must-read",
       "section": "Newsletters"
     },
@@ -257,24 +279,13 @@
       "section": "Newsletters"
     },
     {
-      "title": "I want your feedback",
-      "subtitle": "Take the 2026 readers survey fabulous prizes await!",
-      "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
-      "publishedAt": "2026-12-15T20:02:30.000Z",
+      "title": "AI for PMs in 2027.",
+      "subtitle": "The five rungs of AI usage in 2027, from ad hoc prompting to managing a team of agents, plus how Sprig's CEO screens PMs on AI.",
+      "url": "https://www.news.aakashg.com/p/ai-usage-ladder",
+      "publishedAt": "2026-12-21T16:57:07.000Z",
       "reactionCount": 0,
       "commentCount": 0,
-      "publication": "Lenny's Newsletter",
-      "tier": "Must-read",
-      "section": "Newsletters"
-    },
-    {
-      "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
-      "subtitle": "Listen now | How Google went from cooked to releasing the model of the year with Neon",
-      "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
-      "publishedAt": "2026-12-15T13:31:52.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Lenny's Newsletter",
+      "publication": "Product Growth — Aakash Gupta",
       "tier": "Must-read",
       "section": "Newsletters"
     },
@@ -294,17 +305,6 @@
       "subtitle": "My closing keynote at Opsera's AI-SDLC Summit: how PM, design and engineering merge into the product builder, and the team OS I use to start Monday.",
       "url": "https://www.news.aakashg.com/p/product-builder-keynote",
       "publishedAt": "2026-12-16T18:37:28.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Product Growth — Aakash Gupta",
-      "tier": "Must-read",
-      "section": "Newsletters"
-    },
-    {
-      "title": "The Roadmap to Becoming a Product Builder (PB)",
-      "subtitle": "PMs are becoming product builders. Who's hiring, what they pay, real case studies, the interviews, and a 12-course roadmap for any background.",
-      "url": "https://www.news.aakashg.com/p/product-builder-roadmap-2027",
-      "publishedAt": "2026-12-15T17:56:41.000Z",
       "reactionCount": 0,
       "commentCount": 0,
       "publication": "Product Growth — Aakash Gupta",

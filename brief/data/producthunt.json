@@ -1,60 +1,60 @@
 {
   "source": "maximedupre~product-hunt-scraper",
-  "fetched_at": "2026-12-21T00:00:16.301Z",
+  "fetched_at": "2026-12-21T22:18:44.094Z",
   "items": [
     {
-      "name": "ZizkaDB",
-      "tagline": "Open-source compliance database for AI agents",
-      "url": "https://www.producthunt.com/products/zizka-ai/launches/zizkadb-2",
-      "upvotes": 194,
-      "comments": 63,
+      "name": "Take Take Take",
+      "tagline": "Play chess, improve your game, and share your journey",
+      "url": "https://www.producthunt.com/products/take-take-take/launches/take-take-take",
+      "upvotes": 226,
+      "comments": 13,
       "rank": 1,
-      "description": "Open-source agentic database with built-in audit trails, designed for regulated industries, especially in Europe."
+      "description": "Take Take Take is a platform for playing, learning and sharing chess. Play for free on web, iOS and Android, get game reviews, coach sessions and puzzles, and join a community of chess fans. Co-founded by Magnus Carlsen."
     },
     {
-      "name": "Morgen MCP",
-      "tagline": "Plan your day by asking Claude or ChatGPT",
-      "url": "https://www.producthunt.com/products/morgen/launches/morgen-mcp",
-      "upvotes": 162,
-      "comments": 14,
+      "name": "Koji",
+      "tagline": "Talk to 100 customers this week without booking one call",
+      "url": "https://www.producthunt.com/products/koji-ai-native-research-platform/launches/koji-4",
+      "upvotes": 165,
+      "comments": 81,
       "rank": 2,
-      "description": "The smartest calendar is the one that lets you make the most of your time, your way.\n\nMorgen gives you complete control of how you plan, prioritize, and manage your time.\n- Unify your calendars, task managers, time blocking, and schedulers for a holistic view of your time\n- Activate calendar automation and deploy the smart workflows that accelerate how you work\n- Build custom workflows based on how you work and integrated with your favorite tools to create a productivity powerhouse"
+      "description": "Koji empowers any business to have natural conversations with their customers, unlocking human understanding at scale, fast. Our AI-native research platform brings a novel research method that combines the structure of surveys with the depth of interviews. A decision-ready report tells the stories and details behind the insights."
     },
     {
-      "name": "Aureum",
-      "tagline": "Talk to satellites. Track what’s really happening on Earth.",
-      "url": "https://www.producthunt.com/products/aureum-3/launches/aureum-3",
-      "upvotes": 129,
-      "comments": 54,
-      "rank": 3,
-      "description": "Aureum satellite intelligence answers your questions about what’s really happening at the places that matter to you: ports, factories, AI data centres & more. Other AIs just read the internet. Other maps just pin raw data on old imagery, leaving you digging."
-    },
-    {
-      "name": "Fish Audio Realtime1-Mini",
-      "tagline": "Open-weight full-duplex voice agent with 77 ms latency",
-      "url": "https://www.producthunt.com/products/fish-speech/launches/fish-audio-realtime1-mini",
-      "upvotes": 110,
-      "comments": 3,
-      "rank": 4,
-      "description": "Fish Audio is the most expressive and emotionally rich text-to-speech model. It generates lifelike voices that capture emotion, rhythm, and nuance with remarkable realism. Fish Audio Voice Clone recreates a natural voice from just 10 seconds of audio—preserving accent, tone, and speaking habits. Proudly built by the open-source team behind So-VITS-SVC and Bert-VITS2, giving a soul to every voice."
-    },
-    {
-      "name": "Rebound Mixtape",
-      "tagline": "Make a mixtape for someone, or for the whole world",
-      "url": "https://www.producthunt.com/products/rebound-mixtape/launches/rebound-mixtape",
-      "upvotes": 104,
-      "comments": 9,
-      "rank": 5,
-      "description": "Playlists are made. Mixtapes are made for someone. Make a real tape, side A and side B. Record a dedication, design the cover. Give it to someone who matters, or share it with the whole world and watch every play light up on your map."
-    },
-    {
-      "name": "FolderKlick",
-      "tagline": "Click a Finder window and your save dialog jumps there",
-      "url": "https://www.producthunt.com/products/folderklick/launches/folderklick",
-      "upvotes": 98,
+      "name": "Raycast Agents",
+      "tagline": "Run Claude Code and Codex in one Mac app",
+      "url": "https://www.producthunt.com/products/raycast/launches/raycast-agents-2",
+      "upvotes": 161,
       "comments": 6,
+      "rank": 3,
+      "description": "A collection of powerful productivity tools all within an extendable launcher. Fast, ergonomic and reliable."
+    },
+    {
+      "name": "Boski",
+      "tagline": "Text a shopper that buys, tracks and handles your returns",
+      "url": "https://www.producthunt.com/products/boski/launches/boski",
+      "upvotes": 145,
+      "comments": 17,
+      "rank": 4,
+      "description": "Text Boski \"running shoes under $120\" and it finds the best pair at the best price. It buys only after you say yes, then tracks the delivery and handles the return if they don't fit. It learns your style and sizes, watches your wishlist for price drops and deals with checkout forms and support chats. If Boski orders the wrong item, size or colour, Boski Protection pays to fix it, up to $200. Works on WhatsApp, iMessage, Telegram, iOS, Android, Mac and the web."
+    },
+    {
+      "name": "Pitch MCP",
+      "tagline": "Pull context from your tools and generate on-brand decks",
+      "url": "https://www.producthunt.com/products/pitch/launches/pitch-mcp",
+      "upvotes": 123,
+      "comments": 3,
+      "rank": 5,
+      "description": "Pitch is the AI presentation workspace where professionals collaborate on, create, and deliver winning slide decks — all while staying on brand. Whether you’re in tech, media, or the creative space, AI-powered features and collaborative workflows help teams craft consistently high-quality slides in minutes. And with digital sales rooms, engagement analytics, and integrations, you can impress clients and close with confidence."
+    },
+    {
+      "name": "Gemini Helium",
+      "tagline": "Faster AI for everyday tasks and parallel agents",
+      "url": "https://www.producthunt.com/products/google/launches/gemini-helium",
+      "upvotes": 118,
+      "comments": 4,
       "rank": 6,
-      "description": "Mac open and save dialogs always start somewhere else, even when the folder you want is already open in Finder. FolderKlick fixes that: click any Finder window and the dialog jumps straight to it. A folder bar under every dialog holds your open folders and favorites, right-click dives into subfolders, the clock shows recent folders from every app, and ⌃⌥O does it all from the keyboard. Free and native for macOS 15+, with no account and no tracking."
+      "description": "Search the world's information, including webpages, images, videos and more. Google has many special features to help you find exactly what you're looking for."
     }
   ]
 }
