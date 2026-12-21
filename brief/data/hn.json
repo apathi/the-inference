@@ -1,12 +1,12 @@
 {
   "source": "hn.algolia.com",
   "mode": "front_page",
-  "fetched_at": "2026-12-20T18:56:53.014Z",
+  "fetched_at": "2026-12-20T23:58:48.204Z",
   "items": [
     {
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "score": 1747,
-      "comments": 519,
+      "score": 1817,
+      "comments": 541,
       "url": "",
       "created_at": "2026-12-19T18:29:30Z",
       "hn_url": "https://news.ycombinator.com/item?id=50968353",
@@ -14,26 +14,17 @@
     },
     {
       "title": "Block Anthropic traffic from your websites",
-      "score": 1140,
-      "comments": 468,
+      "score": 1352,
+      "comments": 575,
       "url": "https://github.com/LEXUGE/robotic",
       "created_at": "2026-12-20T12:37:23Z",
       "hn_url": "https://news.ycombinator.com/item?id=50976255",
       "type": "story"
     },
     {
-      "title": "It's already too late",
-      "score": 494,
-      "comments": 459,
-      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-      "created_at": "2026-12-20T16:41:00Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50978627",
-      "type": "story"
-    },
-    {
       "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "score": 458,
-      "comments": 263,
+      "score": 640,
+      "comments": 325,
       "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
       "created_at": "2026-12-20T11:13:15Z",
       "hn_url": "https://news.ycombinator.com/item?id=50975635",
@@ -41,236 +32,245 @@
     },
     {
       "title": "TypeScript's new Content Mapper API is a big deal",
-      "score": 448,
-      "comments": 115,
+      "score": 529,
+      "comments": 136,
       "url": "https://colinhacks.com/essays/typescript-content-mappers",
       "created_at": "2026-12-20T07:48:49Z",
       "hn_url": "https://news.ycombinator.com/item?id=50974454",
       "type": "story"
     },
     {
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "score": 352,
-      "comments": 269,
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "created_at": "2026-12-20T00:59:15Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50972208",
-      "type": "story"
-    },
-    {
       "title": "Show HN: A web browser for going down rabbit holes",
-      "score": 322,
-      "comments": 157,
+      "score": 394,
+      "comments": 177,
       "url": "",
       "created_at": "2026-12-20T09:50:06Z",
       "hn_url": "https://news.ycombinator.com/item?id=50975131",
       "type": "story"
     },
     {
-      "title": "We Still Need to Memorise",
-      "score": 231,
-      "comments": 87,
-      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-      "created_at": "2026-12-18T00:31:00Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50945257",
-      "type": "story"
-    },
-    {
-      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-      "score": 154,
-      "comments": 49,
-      "url": "https://mightycamera.com/pro",
-      "created_at": "2026-12-17T17:41:40Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50939404",
-      "type": "story"
-    },
-    {
-      "title": "40C3 – Schedule Calendar",
-      "score": 152,
-      "comments": 24,
-      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-      "created_at": "2026-12-20T10:20:00Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50975293",
-      "type": "story"
-    },
-    {
-      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
-      "score": 146,
-      "comments": 36,
-      "url": "https://github.com/jordanful/supergif",
-      "created_at": "2026-12-18T13:13:40Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50950997",
-      "type": "story"
-    },
-    {
-      "title": "The reconstructed Simula 1986 standard is now available",
-      "score": 141,
-      "comments": 15,
-      "url": "",
-      "created_at": "2026-12-17T02:15:52Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50929628",
-      "type": "story"
-    },
-    {
-      "title": "Rome: Rise and Fall – A new C64 strategy game",
-      "score": 121,
-      "comments": 37,
-      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
-      "created_at": "2026-12-17T15:51:17Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50937697",
-      "type": "story"
-    },
-    {
-      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-      "score": 84,
-      "comments": 9,
-      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
-      "created_at": "2026-12-19T14:15:53Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50965179",
-      "type": "story"
-    },
-    {
-      "title": "Ask HN: Future of AI?",
-      "score": 82,
-      "comments": 164,
-      "url": "",
-      "created_at": "2026-12-20T14:12:38Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50977135",
-      "type": "story"
-    },
-    {
-      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-      "score": 80,
-      "comments": 5,
-      "url": "https://github.com/hitxueliang/cancel-without-pain",
-      "created_at": "2026-12-20T14:40:15Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50977377",
-      "type": "story"
-    },
-    {
-      "title": "Great Stalacpipe Organ",
-      "score": 77,
-      "comments": 19,
-      "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
-      "created_at": "2026-12-18T11:46:35Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50950128",
-      "type": "story"
-    },
-    {
-      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-      "score": 61,
-      "comments": 31,
-      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-      "created_at": "2026-12-20T16:57:50Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50978800",
-      "type": "story"
-    },
-    {
-      "title": "Mistral 5 Architecture Notes",
-      "score": 57,
-      "comments": 0,
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "created_at": "2026-12-18T14:51:24Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50952276",
-      "type": "story"
-    },
-    {
-      "title": "Battle of Kadesh",
-      "score": 53,
-      "comments": 62,
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
-      "created_at": "2026-12-17T12:43:59Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50934922",
-      "type": "story"
-    },
-    {
-      "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
-      "score": 53,
-      "comments": 27,
-      "url": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
-      "created_at": "2026-12-20T17:35:58Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50979301",
-      "type": "story"
-    },
-    {
       "title": "Ask HN: What are your predictions for 2027?",
-      "score": 47,
-      "comments": 92,
+      "score": 328,
+      "comments": 775,
       "url": "",
       "created_at": "2026-12-20T15:06:01Z",
       "hn_url": "https://news.ycombinator.com/item?id=50977627",
       "type": "story"
     },
     {
-      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "score": 45,
-      "comments": 17,
-      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-      "created_at": "2026-12-20T15:23:44Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50977830",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "score": 312,
+      "comments": 95,
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "created_at": "2026-12-20T19:52:05Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50980867",
+      "type": "story"
+    },
+    {
+      "title": "Mistral 5 Architecture Notes",
+      "score": 298,
+      "comments": 40,
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "created_at": "2026-12-18T14:51:24Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50952276",
+      "type": "story"
+    },
+    {
+      "title": "We Still Need to Memorise",
+      "score": 294,
+      "comments": 109,
+      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "created_at": "2026-12-18T00:31:00Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50945257",
       "type": "story"
     },
     {
       "title": "3FS: High Performance Distributed Filesystem",
-      "score": 39,
-      "comments": 10,
+      "score": 232,
+      "comments": 47,
       "url": "https://github.com/deepseek-ai/3fs",
       "created_at": "2026-12-20T18:22:56Z",
       "hn_url": "https://news.ycombinator.com/item?id=50979897",
       "type": "story"
     },
     {
-      "title": "Was It Picasso's Work? Is It Yours?",
-      "score": 36,
-      "comments": 16,
-      "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
-      "created_at": "2026-12-18T02:05:30Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50945998",
+      "title": "40C3 – Schedule Calendar",
+      "score": 210,
+      "comments": 38,
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "created_at": "2026-12-20T10:20:00Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50975293",
       "type": "story"
     },
     {
-      "title": "The next version of Bluetooth will stream video",
-      "score": 33,
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "score": 198,
+      "comments": 61,
+      "url": "https://mightycamera.com/pro",
+      "created_at": "2026-12-17T17:41:40Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50939404",
+      "type": "story"
+    },
+    {
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "score": 190,
+      "comments": 67,
+      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+      "created_at": "2026-12-20T16:57:50Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50978800",
+      "type": "story"
+    },
+    {
+      "title": "Rome: Rise and Fall – A new C64 strategy game",
+      "score": 178,
+      "comments": 61,
+      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "created_at": "2026-12-17T15:51:17Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50937697",
+      "type": "story"
+    },
+    {
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "score": 160,
       "comments": 21,
-      "url": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
-      "created_at": "2026-12-19T02:13:35Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50960527",
-      "type": "story"
-    },
-    {
-      "title": "What if the genie helped us experience beauty in code?",
-      "score": 29,
-      "comments": 5,
-      "url": "https://newsletter.kentbeck.com/p/human-need-beauty",
-      "created_at": "2026-12-17T18:56:02Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50940676",
-      "type": "story"
-    },
-    {
-      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-      "score": 11,
-      "comments": 0,
-      "url": "https://luxir.org/",
-      "created_at": "2026-12-20T17:54:24Z",
-      "hn_url": "https://news.ycombinator.com/item?id=50979538",
+      "url": "",
+      "created_at": "2026-12-17T02:15:52Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50929628",
       "type": "story"
     },
     {
       "title": "A 17 year old macOS bug",
-      "score": 9,
-      "comments": 0,
+      "score": 122,
+      "comments": 15,
       "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
       "created_at": "2026-12-20T18:11:16Z",
       "hn_url": "https://news.ycombinator.com/item?id=50979750",
       "type": "story"
     },
     {
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "score": 115,
+      "comments": 15,
+      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+      "created_at": "2026-12-19T14:15:53Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50965179",
+      "type": "story"
+    },
+    {
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "score": 103,
+      "comments": 31,
+      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "created_at": "2026-12-17T14:00:17Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50935846",
+      "type": "story"
+    },
+    {
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "score": 93,
+      "comments": 16,
+      "url": "https://luxir.org/",
+      "created_at": "2026-12-20T17:54:24Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50979538",
+      "type": "story"
+    },
+    {
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "score": 78,
+      "comments": 48,
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "created_at": "2026-12-20T15:23:44Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50977830",
+      "type": "story"
+    },
+    {
+      "title": "What models do when humanity disappears",
+      "score": 71,
+      "comments": 42,
+      "url": "https://octopus-os.si/experiments/silent-earth/",
+      "created_at": "2026-12-20T18:09:31Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50979732",
+      "type": "story"
+    },
+    {
       "title": "Lode Runner 2099 (now with online vs/coop play)",
-      "score": 5,
-      "comments": 0,
+      "score": 54,
+      "comments": 19,
       "url": "https://loderunner2099.techpique.com",
       "created_at": "2026-12-20T17:41:43Z",
       "hn_url": "https://news.ycombinator.com/item?id=50979374",
+      "type": "story"
+    },
+    {
+      "title": "Iskierka – programming language for synthetic data generation",
+      "score": 38,
+      "comments": 3,
+      "url": "https://github.com/wojfil/iskierka",
+      "created_at": "2026-12-20T20:53:11Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50981562",
+      "type": "story"
+    },
+    {
+      "title": "Valk Lang 0.11 Release",
+      "score": 27,
+      "comments": 12,
+      "url": "https://valk-lang.dev/blog/valk-0-11",
+      "created_at": "2026-12-17T11:34:49Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50934262",
+      "type": "story"
+    },
+    {
+      "title": "What Cosmic Ray Damage Does to Cameras in Space",
+      "score": 20,
+      "comments": 8,
+      "url": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/",
+      "created_at": "2026-12-18T13:48:10Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50951409",
+      "type": "story"
+    },
+    {
+      "title": "Leo I and Univac I: The Race to Build the First Business Computer",
+      "score": 17,
+      "comments": 2,
+      "url": "https://ieeexplore.ieee.org/document/11835877",
+      "created_at": "2026-12-15T21:37:43Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50911125",
+      "type": "story"
+    },
+    {
+      "title": "Unexpected goal drift during use of an internal model",
+      "score": 15,
+      "comments": 2,
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "created_at": "2026-12-20T23:00:07Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50982847",
+      "type": "story"
+    },
+    {
+      "title": "An Unneccessary Number of Alphas",
+      "score": 14,
+      "comments": 1,
+      "url": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+      "created_at": "2026-12-20T21:04:16Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50981693",
+      "type": "story"
+    },
+    {
+      "title": "Show HN: Which way should your coffee lid hole point?",
+      "score": 11,
+      "comments": 4,
+      "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
+      "created_at": "2026-12-18T14:41:45Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50952125",
+      "type": "story"
+    },
+    {
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "score": 6,
+      "comments": 0,
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "created_at": "2026-12-20T23:18:37Z",
+      "hn_url": "https://news.ycombinator.com/item?id=50982994",
       "type": "story"
     }
   ]

@@ -1,60 +1,60 @@
 {
   "source": "maximedupre~product-hunt-scraper",
-  "fetched_at": "2026-12-19T23:40:40.669Z",
+  "fetched_at": "2026-12-21T00:00:16.301Z",
   "items": [
     {
-      "name": "polystatus.dev",
-      "tagline": "A free status page for your site in seconds",
-      "url": "https://www.producthunt.com/products/polylane/launches/polystatus-dev",
-      "upvotes": 185,
-      "comments": 8,
+      "name": "ZizkaDB",
+      "tagline": "Open-source compliance database for AI agents",
+      "url": "https://www.producthunt.com/products/zizka-ai/launches/zizkadb-2",
+      "upvotes": 194,
+      "comments": 63,
       "rank": 1,
-      "description": "Nobody should be on call. Polylane connects your code, infra and observability data, investigates every issue and opens a pull request with the fix."
+      "description": "Open-source agentic database with built-in audit trails, designed for regulated industries, especially in Europe."
     },
     {
-      "name": "Botato",
-      "tagline": "Bring your AI agent (Instinct, Hermes etc) to the meeting",
-      "url": "https://www.producthunt.com/products/botato-2/launches/botato-3",
-      "upvotes": 149,
-      "comments": 22,
+      "name": "Morgen MCP",
+      "tagline": "Plan your day by asking Claude or ChatGPT",
+      "url": "https://www.producthunt.com/products/morgen/launches/morgen-mcp",
+      "upvotes": 162,
+      "comments": 14,
       "rank": 2,
-      "description": "Bring Hermes, OpenClaw, Grok Bot or the agent you already use into Google Meet and Teams calls (Zoom soon). Ask it out loud or with @name. It answers in the chat, out loud, or on its screen share, translates any language, and sends notes after the call."
+      "description": "The smartest calendar is the one that lets you make the most of your time, your way.\n\nMorgen gives you complete control of how you plan, prioritize, and manage your time.\n- Unify your calendars, task managers, time blocking, and schedulers for a holistic view of your time\n- Activate calendar automation and deploy the smart workflows that accelerate how you work\n- Build custom workflows based on how you work and integrated with your favorite tools to create a productivity powerhouse"
     },
     {
-      "name": "Helix GTM",
-      "tagline": "Each GTM task as an AI tool",
-      "url": "https://www.producthunt.com/products/helix-gtm/launches/helix-gtm",
-      "upvotes": 134,
-      "comments": 17,
+      "name": "Aureum",
+      "tagline": "Talk to satellites. Track what’s really happening on Earth.",
+      "url": "https://www.producthunt.com/products/aureum-3/launches/aureum-3",
+      "upvotes": 129,
+      "comments": 54,
       "rank": 3,
-      "description": "For founders, CMOs and CROs at growth-stage B2B firms: size a market, sharpen positioning and test paid payback inside Claude, ChatGPT or your browser. Fixed rules in code: the same inputs give the same answer. Free, no sign-in on the web."
+      "description": "Aureum satellite intelligence answers your questions about what’s really happening at the places that matter to you: ports, factories, AI data centres & more. Other AIs just read the internet. Other maps just pin raw data on old imagery, leaving you digging."
     },
     {
-      "name": "Agentrail",
-      "tagline": "Analytics, Evals & Gateway for AI Agent Users",
-      "url": "https://www.producthunt.com/products/agentrail-2/launches/agentrail-2",
-      "upvotes": 132,
-      "comments": 33,
+      "name": "Fish Audio Realtime1-Mini",
+      "tagline": "Open-weight full-duplex voice agent with 77 ms latency",
+      "url": "https://www.producthunt.com/products/fish-speech/launches/fish-audio-realtime1-mini",
+      "upvotes": 110,
+      "comments": 3,
       "rank": 4,
-      "description": "Agentrail is the platform for products used by AI agents. Trace live journeys across web, docs, API, CLI, MCP, WebMCP, A2A, and Poppy, run sandbox evals across 9 harnesses, and govern runtime access with Actor Trust and the Agent Gateway. Open-source core (Apache-2.0)."
+      "description": "Fish Audio is the most expressive and emotionally rich text-to-speech model. It generates lifelike voices that capture emotion, rhythm, and nuance with remarkable realism. Fish Audio Voice Clone recreates a natural voice from just 10 seconds of audio—preserving accent, tone, and speaking habits. Proudly built by the open-source team behind So-VITS-SVC and Bert-VITS2, giving a soul to every voice."
     },
     {
-      "name": "Muse Realtime Voice",
-      "tagline": "Meta's real-time voice model with 200+ preset voices",
-      "url": "https://www.producthunt.com/products/meta-ai/launches/muse-realtime-voice",
-      "upvotes": 117,
-      "comments": 2,
+      "name": "Rebound Mixtape",
+      "tagline": "Make a mixtape for someone, or for the whole world",
+      "url": "https://www.producthunt.com/products/rebound-mixtape/launches/rebound-mixtape",
+      "upvotes": 104,
+      "comments": 9,
       "rank": 5,
-      "description": "Use Meta AI assistant to get things done, create AI-generated images for free, and get answers to any of your questions. Meta AI is built on Meta's latest Llama large language model and uses Emu."
+      "description": "Playlists are made. Mixtapes are made for someone. Make a real tape, side A and side B. Record a dedication, design the cover. Give it to someone who matters, or share it with the whole world and watch every play light up on your map."
     },
     {
-      "name": "ElevenLabs Voice Changer v2",
-      "tagline": "Swap your voice but keep your emotion and timing",
-      "url": "https://www.producthunt.com/products/elevenlabs/launches/elevenlabs-voice-changer-v2",
-      "upvotes": 106,
-      "comments": 2,
+      "name": "FolderKlick",
+      "tagline": "Click a Finder window and your save dialog jumps there",
+      "url": "https://www.producthunt.com/products/folderklick/launches/folderklick",
+      "upvotes": 98,
+      "comments": 6,
       "rank": 6,
-      "description": "ElevenLabs is an AI research and deployment company building the interaction layer between businesses and the people they serve. ElevenAgents deploys multimodal voice and chat agents across phone, web, and WhatsApp with built-in testing and enterprise-grade security. ElevenCreative covers Text to Speech, Speech to Text, Voice Cloning, Dubbing, music, image, and video across 70+ languages. ElevenAPI gives developers access to voice, music, sound effects, dubbing, and transcription models."
+      "description": "Mac open and save dialogs always start somewhere else, even when the folder you want is already open in Finder. FolderKlick fixes that: click any Finder window and the dialog jumps straight to it. A folder bar under every dialog holds your open folders and favorites, right-click dives into subfolders, the clock shows recent folders from every app, and ⌃⌥O does it all from the keyboard. Free and native for macOS 15+, with no account and no tracking."
     }
   ]
 }

@@ -12,8 +12,35 @@
     "emollick",
     "karpathy"
   ],
-  "fetched_at": "2026-12-20T18:57:15.632Z",
+  "fetched_at": "2026-12-20T23:59:05.835Z",
   "items": [
+    {
+      "text": "RT @NaderLikeLadder: Hi @RealChalamet, Can I invite you to Silicon Valley? We will go visit NVIDIA HQ, AI labs, animation studios, robot f…",
+      "url": "https://x.com/swyx/status/2134785096754610226",
+      "timestamp": 1797807404000,
+      "favouriteCount": 0,
+      "repostCount": 19,
+      "viewCount": 575,
+      "handle": "swyx"
+    },
+    {
+      "text": "last christmas break was when many developers started believing in ai coding when opus 4.5 was around. two weeks of churning out side projects changed their mind more than any benchmarks. i’m really curious what kind of a vibe shift we’ll see after this christmas break.",
+      "url": "https://x.com/Hesamation/status/2134774740120387937",
+      "timestamp": 1797804934000,
+      "favouriteCount": 16,
+      "repostCount": 2,
+      "viewCount": 1214,
+      "handle": "Hesamation"
+    },
+    {
+      "text": "RT @claudeskills101: How to set up Claude Code skills so you stop pasting the same instructions into chat. Five pages cover what a skill i…",
+      "url": "https://x.com/claudeskills101/status/2134728222835462398",
+      "timestamp": 1797793844000,
+      "favouriteCount": 0,
+      "repostCount": 3,
+      "viewCount": 0,
+      "handle": "claudeskills101"
+    },
     {
       "text": "RT @mardehaym: Most AI rollouts to frontline staff go fine on launch day, and a month later half the team is back to the old way. These ar…",
       "url": "https://x.com/mardehaym/status/2134715625239114156",
@@ -54,18 +81,18 @@
       "text": "Undervalued lesson of 2026 is that the government has considerable power over what the AI Labs can do and what they can release. You should expect professions with government influence (doctors, lawyers, teachers) to slow AI use & require humans for doing certain types of work.",
       "url": "https://x.com/emollick/status/2134702631868321927",
       "timestamp": 1797787742000,
-      "favouriteCount": 203,
-      "repostCount": 13,
-      "viewCount": 13027,
+      "favouriteCount": 380,
+      "repostCount": 21,
+      "viewCount": 24740,
       "handle": "emollick"
     },
     {
       "text": "There are seven main steps to measure AI ROI across an engineering org. Most companies sit on step one, counting active licenses, while their board demands step seven proof. They need step four instrumentation. Step one: seat and spend visibility. Track who is using Cursor, Claude Code, or Copilot…",
       "url": "https://x.com/mardehaym/status/2134699103267524948",
       "timestamp": 1797786901000,
-      "favouriteCount": 10,
+      "favouriteCount": 26,
       "repostCount": 2,
-      "viewCount": 2438,
+      "viewCount": 3926,
       "handle": "mardehaym"
     },
     {
@@ -81,45 +108,45 @@
       "text": "even Claude doesn’t buy Anthropic’s safety narrative. https://t.co/uBMenIUHwp",
       "url": "https://x.com/Hesamation/status/2134697219441766580",
       "timestamp": 1797786452000,
-      "favouriteCount": 25,
+      "favouriteCount": 42,
       "repostCount": 0,
-      "viewCount": 1182,
+      "viewCount": 1613,
       "handle": "Hesamation"
     },
     {
       "text": "How to set up Claude Code skills so you stop pasting the same instructions into chat. Five pages cover what a skill is, how to structure SKILL.md, where personal and project skills live, how Claude loads them within its context budget, and a one-minute test with a quick quiz. Source link is in the…",
       "url": "https://x.com/claudeskills101/status/2134695603435417968",
       "timestamp": 1797786067000,
-      "favouriteCount": 12,
-      "repostCount": 2,
-      "viewCount": 2471,
+      "favouriteCount": 22,
+      "repostCount": 3,
+      "viewCount": 4020,
       "handle": "claudeskills101"
     },
     {
       "text": "Midjourney v9 outputs look better than anything else I've seen. I honestly thought these guys have lost their moat to openai’s image gen but I can clearly see why they're still the goat. https://t.co/AFzkr8Gonq",
       "url": "https://x.com/Hesamation/status/2134693833409798376",
       "timestamp": 1797785645000,
-      "favouriteCount": 37,
-      "repostCount": 1,
-      "viewCount": 1830,
+      "favouriteCount": 60,
+      "repostCount": 2,
+      "viewCount": 3030,
       "handle": "Hesamation"
     },
     {
       "text": "Anthropic wrote a guide on always-on agents. These are Claude agents that keep working across many sessions without someone watching every step. The name is a little misleading. The guide says an always-on agent is not actually always on. It sleeps most of the time and wakes up for short runs. Each…",
       "url": "https://x.com/claudeskills101/status/2134680491664294067",
       "timestamp": 1797782464000,
-      "favouriteCount": 8,
+      "favouriteCount": 14,
       "repostCount": 3,
-      "viewCount": 2954,
+      "viewCount": 3766,
       "handle": "claudeskills101"
     },
     {
       "text": "aie is all 3 https://t.co/eSkpcgbs3b",
       "url": "https://x.com/swyx/status/2134672169854697684",
       "timestamp": 1797780480000,
-      "favouriteCount": 47,
+      "favouriteCount": 64,
       "repostCount": 1,
-      "viewCount": 8207,
+      "viewCount": 11954,
       "handle": "swyx"
     },
     {
@@ -144,27 +171,18 @@
       "text": "This year, AI became much more powerful which also had the effect of making AI much more accessible & easy-to-use for most people. Prompting formulas are now a conversation. Context management is automated. Knowing what to ask for is being replaced by proactive friendly agents",
       "url": "https://x.com/emollick/status/2134668655048741087",
       "timestamp": 1797779642000,
-      "favouriteCount": 263,
-      "repostCount": 15,
-      "viewCount": 17230,
+      "favouriteCount": 363,
+      "repostCount": 19,
+      "viewCount": 22582,
       "handle": "emollick"
-    },
-    {
-      "text": "RT @claudeskills101: BREAKING: Claude can now write straight into almost any app on your computer, rather than only in its own chat. Click…",
-      "url": "https://x.com/claudeskills101/status/2134667667332379000",
-      "timestamp": 1797779406000,
-      "favouriteCount": 0,
-      "repostCount": 4,
-      "viewCount": 0,
-      "handle": "claudeskills101"
     },
     {
       "text": "Take two companies with the same AI budget. Both have 80 people and $300K to spend. Company A spends the year on strategy, vendor selection and a pilot. By December it has one agent in testing. Company B picks one workflow in January and has it in production by May. It starts the second workflow in…",
       "url": "https://x.com/mardehaym/status/2134653548277416278",
       "timestamp": 1797776040000,
-      "favouriteCount": 49,
+      "favouriteCount": 59,
       "repostCount": 17,
-      "viewCount": 6198,
+      "viewCount": 7756,
       "handle": "mardehaym"
     },
     {
@@ -181,44 +199,44 @@
       "url": "https://x.com/Hesamation/status/2134618083427864843",
       "timestamp": 1797767585000,
       "favouriteCount": 0,
-      "repostCount": 139,
-      "viewCount": 497,
+      "repostCount": 156,
+      "viewCount": 542,
       "handle": "Hesamation"
     },
     {
       "text": "I love it when people say Nvidia supports open source so it can sell more GPUs, as if they discovered some hidden conspiracy. it's very simple: NVIDIA makes more money when everyone can build AI. Anthropic makes more money when fewer people can. so yes, incentives matter.",
       "url": "https://x.com/Hesamation/status/2134602544165109974",
       "timestamp": 1797763880000,
-      "favouriteCount": 280,
-      "repostCount": 21,
-      "viewCount": 6042,
+      "favouriteCount": 303,
+      "repostCount": 24,
+      "viewCount": 6741,
       "handle": "Hesamation"
     },
     {
       "text": "“if everything is proprietary, it’s hard to do research and innovate on top of that. so open source is fundamentally necessary for every industry to join the ai revolution.” Jensen said this in March, but it couldn’t be more relevant today. https://t.co/FBUSFKL1oa",
       "url": "https://x.com/NVIDIAAI/status/2134458337437864235",
       "timestamp": 1797763093000,
-      "favouriteCount": 49,
+      "favouriteCount": 55,
       "repostCount": 5,
-      "viewCount": 7342,
+      "viewCount": 8133,
       "handle": "Hesamation"
     },
     {
       "text": "while everyone is cheering for google right now, the pesssimist in me is wonder how long we have before they also fine a way to disappoint us. @GoogleDeepMind please don’t fuck this up.",
       "url": "https://x.com/Hesamation/status/2134596538126970989",
       "timestamp": 1797762448000,
-      "favouriteCount": 51,
+      "favouriteCount": 65,
       "repostCount": 0,
-      "viewCount": 2614,
+      "viewCount": 2953,
       "handle": "Hesamation"
     },
     {
       "text": "as always there is a relevant @SiliconHBO clip https://t.co/4hbol93ULL",
       "url": "https://x.com/swyx/status/2134563051043205382",
       "timestamp": 1797754464000,
-      "favouriteCount": 752,
-      "repostCount": 34,
-      "viewCount": 70218,
+      "favouriteCount": 933,
+      "repostCount": 44,
+      "viewCount": 85583,
       "handle": "swyx"
     },
     {
@@ -226,8 +244,8 @@
       "url": "https://x.com/steipete/status/2134558957700259966",
       "timestamp": 1797753488000,
       "favouriteCount": 0,
-      "repostCount": 513,
-      "viewCount": 5943,
+      "repostCount": 542,
+      "viewCount": 6328,
       "handle": "steipete"
     },
     {
@@ -235,8 +253,8 @@
       "url": "https://x.com/Hesamation/status/2134456957440512113",
       "timestamp": 1797751491000,
       "favouriteCount": 0,
-      "repostCount": 163,
-      "viewCount": 5707,
+      "repostCount": 169,
+      "viewCount": 6068,
       "handle": "steipete"
     },
     {
@@ -244,7 +262,7 @@
       "url": "https://x.com/steipete/status/2134548333347942576",
       "timestamp": 1797750955000,
       "favouriteCount": 0,
-      "repostCount": 433,
+      "repostCount": 587,
       "viewCount": 0,
       "handle": "steipete"
     },
@@ -253,8 +271,8 @@
       "url": "https://x.com/steipete/status/2134547869084643660",
       "timestamp": 1797750844000,
       "favouriteCount": 0,
-      "repostCount": 9,
-      "viewCount": 5497,
+      "repostCount": 10,
+      "viewCount": 5853,
       "handle": "steipete"
     },
     {
@@ -262,27 +280,9 @@
       "url": "https://x.com/NVIDIAAI/status/2134458337437864235",
       "timestamp": 1797748931000,
       "favouriteCount": 0,
-      "repostCount": 6716,
-      "viewCount": 698,
+      "repostCount": 7504,
+      "viewCount": 733,
       "handle": "vasuman"
-    },
-    {
-      "text": "RT @noclipepe: GPT-6.3 Astra may have just solved Poseidon's Kiss. It modeled 6 toilet bowl geometries, designed 48 new ones, and ran 888…",
-      "url": "https://x.com/steipete/status/2134532960628163050",
-      "timestamp": 1797747290000,
-      "favouriteCount": 0,
-      "repostCount": 5093,
-      "viewCount": 5817,
-      "handle": "steipete"
-    },
-    {
-      "text": "RT @marcklingen: I don’t want to get Uber, Lyft, Bolt, Amazon ads as notifications, but I want their transactional notifications Why does…",
-      "url": "https://x.com/steipete/status/2134531852811858004",
-      "timestamp": 1797747026000,
-      "favouriteCount": 0,
-      "repostCount": 131,
-      "viewCount": 5691,
-      "handle": "steipete"
     }
   ]
 }
