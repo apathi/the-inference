@@ -1,60 +1,60 @@
 {
   "source": "maximedupre~product-hunt-scraper",
-  "fetched_at": "2026-12-21T22:18:44.094Z",
+  "fetched_at": "2026-12-22T20:39:36.277Z",
   "items": [
     {
-      "name": "Take Take Take",
-      "tagline": "Play chess, improve your game, and share your journey",
-      "url": "https://www.producthunt.com/products/take-take-take/launches/take-take-take",
-      "upvotes": 226,
-      "comments": 13,
+      "name": "Shop Honestly",
+      "tagline": "Honest reviews from social media, right where you shop",
+      "url": "https://www.producthunt.com/products/honestly/launches/shop-honestly",
+      "upvotes": 230,
+      "comments": 59,
       "rank": 1,
-      "description": "Take Take Take is a platform for playing, learning and sharing chess. Play for free on web, iOS and Android, get game reviews, coach sessions and puzzles, and join a community of chess fans. Co-founded by Magnus Carlsen."
+      "description": "Trust is missing from online shopping. Shop Honestly is a free Chrome extension that brings real product opinions from Reddit, TikTok, YouTube & Instagram to product pages. Ads, sponsored content, and AI-generated posts are labeled so you can find honest opinions in one click."
     },
     {
-      "name": "Koji",
-      "tagline": "Talk to 100 customers this week without booking one call",
-      "url": "https://www.producthunt.com/products/koji-ai-native-research-platform/launches/koji-4",
-      "upvotes": 165,
-      "comments": 81,
+      "name": "Claude Opus 5.6",
+      "tagline": "Anthropic's new model for coding, design and 3D builds",
+      "url": "https://www.producthunt.com/products/claude/launches/claude-opus-5-6",
+      "upvotes": 221,
+      "comments": 7,
       "rank": 2,
-      "description": "Koji empowers any business to have natural conversations with their customers, unlocking human understanding at scale, fast. Our AI-native research platform brings a novel research method that combines the structure of surveys with the depth of interviews. A decision-ready report tells the stories and details behind the insights."
+      "description": "We're an AI research company that builds reliable, interpretable, and steerable AI systems. Our first product is Claude, an AI assistant for tasks at any scale."
     },
     {
-      "name": "Raycast Agents",
-      "tagline": "Run Claude Code and Codex in one Mac app",
-      "url": "https://www.producthunt.com/products/raycast/launches/raycast-agents-2",
-      "upvotes": 161,
-      "comments": 6,
+      "name": "Recupra",
+      "tagline": "Win back the revenue your clinic loses to empty slots",
+      "url": "https://www.producthunt.com/products/recupra/launches/recupra-3",
+      "upvotes": 209,
+      "comments": 41,
       "rank": 3,
-      "description": "A collection of powerful productivity tools all within an extendable launcher. Fast, ergonomic and reliable."
+      "description": "Recupra finds the visits a clinic loses to cancellations, no-shows and patients overdue for care, and wins them back. It calls and texts the right patients, books them into the EHR and shows the revenue each visit brings in, with no extra front-desk staff. Clinics pay only per booked visit. Try it at recupra.com/demo: take a call as the patient, see what your open slots are worth each month, then start with $100 in credit."
     },
     {
-      "name": "Boski",
-      "tagline": "Text a shopper that buys, tracks and handles your returns",
-      "url": "https://www.producthunt.com/products/boski/launches/boski",
-      "upvotes": 145,
-      "comments": 17,
+      "name": "Tinct AI",
+      "tagline": "Same ads, more conversions. Tinct builds the pages.",
+      "url": "https://www.producthunt.com/products/tinct-ai/launches/tinct-ai",
+      "upvotes": 180,
+      "comments": 33,
       "rank": 4,
-      "description": "Text Boski \"running shoes under $120\" and it finds the best pair at the best price. It buys only after you say yes, then tracks the delivery and handles the return if they don't fit. It learns your style and sizes, watches your wishlist for price drops and deals with checkout forms and support chats. If Boski orders the wrong item, size or colour, Boski Protection pays to fix it, up to $200. Works on WhatsApp, iMessage, Telegram, iOS, Android, Mac and the web."
+      "description": "Get more conversions from the ads you already run, without building anything. Plug in your ads account and Tinct creates a landing page for every campaign, ad group or ad, from your own site, in your brand. The pages you never had the resources to make, done for you. Each click lands on a page that keeps the promise of its ad, so the same ads convert more."
     },
     {
-      "name": "Pitch MCP",
-      "tagline": "Pull context from your tools and generate on-brand decks",
-      "url": "https://www.producthunt.com/products/pitch/launches/pitch-mcp",
-      "upvotes": 123,
-      "comments": 3,
+      "name": "MotionUIKit",
+      "tagline": "The design engineer’s eye your AI agent never had",
+      "url": "https://www.producthunt.com/products/motionuikit/launches/motionuikit",
+      "upvotes": 122,
+      "comments": 18,
       "rank": 5,
-      "description": "Pitch is the AI presentation workspace where professionals collaborate on, create, and deliver winning slide decks — all while staying on brand. Whether you’re in tech, media, or the creative space, AI-powered features and collaborative workflows help teams craft consistently high-quality slides in minutes. And with digital sales rooms, engagement analytics, and integrations, you can impress clients and close with confidence."
+      "description": "MotionUIKit saves hours of hand-coding motion and polish. Get cinematic sections, templates, apps, components and backgrounds for React, Next.js, Astro & HTML. See them moving before you pick, so your AI-built site looks designed, not generated. Install your way: paste one prompt into any AI builder, ask through MCP in your AI editor, or run one CLI command. Your AI installs the real component, not a rebuild, and every file is yours. Start free."
     },
     {
-      "name": "Gemini Helium",
-      "tagline": "Faster AI for everyday tasks and parallel agents",
-      "url": "https://www.producthunt.com/products/google/launches/gemini-helium",
-      "upvotes": 118,
+      "name": "rex-chat",
+      "tagline": "AI sessions in Rex as an iMessage-like chat for focused work",
+      "url": "https://www.producthunt.com/products/rex-chat/launches/rex-chat",
+      "upvotes": 116,
       "comments": 4,
       "rank": 6,
-      "description": "Search the world's information, including webpages, images, videos and more. Google has many special features to help you find exactly what you're looking for."
+      "description": "rex-chat turns a Claude Code, Codex or Antigravity pane in Rex into a chat, made for checking in from your phone. Questions and permission prompts become cards you tap, panels get on-screen arrow, Enter and Esc keys, photos and videos open in your phone's viewer, and you're notified when the agent replies or needs you. The agent keeps running in the terminal underneath. Free and open source. An independent add-on, not made by the Rex team."
     }
   ]
 }

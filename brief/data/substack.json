@@ -1,7 +1,7 @@
 {
   "source": "publications RSS",
   "feeds": 6,
-  "fetched_at": "2026-12-21T22:17:01.668Z",
+  "fetched_at": "2026-12-22T20:36:37.674Z",
   "items": [
     {
       "title": "This Week in AI: The Growing Burden of Responsibility",
@@ -92,6 +92,17 @@
       "section": "O'Reilly Radar"
     },
     {
+      "title": "How To Make A Stronger Model By Stitching Together Multiple Models",
+      "subtitle": "In this article, we re going to look at this in detail.",
+      "url": "https://blog.bytebytego.com/p/how-to-make-a-stronger-model-by-stitching",
+      "publishedAt": "2026-12-22T16:30:46.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "ByteByteGo",
+      "tier": "Trusted",
+      "section": "ByteByteGo"
+    },
+    {
       "title": "EP237: Top AI Lab Model Families",
       "subtitle": "Every top AI lab now offers a family of models, and most of them go beyond text.",
       "url": "https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families",
@@ -169,17 +180,6 @@
       "section": "ByteByteGo"
     },
     {
-      "title": "Domain-Driven Design (DDD) Demystified",
-      "subtitle": "In this article, we explore the core ideas of DDD (such as Bounded Contexts, Aggregates, and Ubiquitous Language) and walk through how they work together in practice.",
-      "url": "https://blog.bytebytego.com/p/domain-driven-design-ddd-demystified-182",
-      "publishedAt": "2026-12-11T16:31:06.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "ByteByteGo",
-      "tier": "Trusted",
-      "section": "ByteByteGo"
-    },
-    {
       "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
       "subtitle": "Dear Anthropic: Knowledge in your hands isn t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
       "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
@@ -246,6 +246,17 @@
       "section": "Newsletters"
     },
     {
+      "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "subtitle": "Listen now (73 mins) | Jack Brody, CPO of Suno, on AI and music rights, why PM demand is rising, and how to build a retention flywheel that actually compounds",
+      "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+      "publishedAt": "2026-12-22T13:31:57.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Lenny's Newsletter",
+      "tier": "Must-read",
+      "section": "Newsletters"
+    },
+    {
       "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
       "subtitle": "Your weekly listens from How I AI, part of the Lenny s Podcast Network",
       "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
@@ -261,17 +272,6 @@
       "subtitle": "Listen now | My honest Opus 5.6 and Sonnet 5.6 review: what each model is great at, where both have bad taste, and the prompts that kept Opus working all night",
       "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
       "publishedAt": "2026-12-21T20:38:06.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Lenny's Newsletter",
-      "tier": "Must-read",
-      "section": "Newsletters"
-    },
-    {
-      "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
-      "subtitle": "Community Wisdom 310",
-      "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
-      "publishedAt": "2026-12-19T16:10:03.000Z",
       "reactionCount": 0,
       "commentCount": 0,
       "publication": "Lenny's Newsletter",
