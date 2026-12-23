@@ -1,60 +1,60 @@
 {
   "source": "maximedupre~product-hunt-scraper",
-  "fetched_at": "2026-12-22T20:39:36.277Z",
+  "fetched_at": "2026-12-23T20:19:17.191Z",
   "items": [
     {
-      "name": "Shop Honestly",
-      "tagline": "Honest reviews from social media, right where you shop",
-      "url": "https://www.producthunt.com/products/honestly/launches/shop-honestly",
-      "upvotes": 230,
-      "comments": 59,
+      "name": "Playyy",
+      "tagline": "Create editable designs, decks & sites on one AI canvas",
+      "url": "https://www.producthunt.com/products/playyy/launches/playyy",
+      "upvotes": 243,
+      "comments": 38,
       "rank": 1,
-      "description": "Trust is missing from online shopping. Shop Honestly is a free Chrome extension that brings real product opinions from Reddit, TikTok, YouTube & Instagram to product pages. Ads, sponsored content, and AI-generated posts are labeled so you can find honest opinions in one click."
+      "description": "Playyy is the go-to creative AI for every marketer: great design, no designer needed. Ask once and get posts, product images, slides, docs and sites that look designed and match as one set. Every design opens as real layers: change any word, photo or shape, or circle one part and say what to change, and the rest stays put. Paste your website and Playyy puts your logo, colors and fonts on every design. Drop in a PDF, Word, PowerPoint or Excel file and get a design you can edit and export."
     },
     {
-      "name": "Claude Opus 5.6",
-      "tagline": "Anthropic's new model for coding, design and 3D builds",
-      "url": "https://www.producthunt.com/products/claude/launches/claude-opus-5-6",
-      "upvotes": 221,
-      "comments": 7,
+      "name": "Mistral 5",
+      "tagline": "Open-weight frontier models for agentic and coding workloads",
+      "url": "https://www.producthunt.com/products/mistral-7b/launches/mistral-5",
+      "upvotes": 200,
+      "comments": 5,
       "rank": 2,
-      "description": "We're an AI research company that builds reliable, interpretable, and steerable AI systems. Our first product is Claude, an AI assistant for tasks at any scale."
+      "description": "- We’re committed to empower the AI community with open technology. Our open models sets the bar for efficiency, and are available for free, with fully permissive license. \n- Our optimized commercial models are designed for performance and are available via our flexible deployment options."
     },
     {
-      "name": "Recupra",
-      "tagline": "Win back the revenue your clinic loses to empty slots",
-      "url": "https://www.producthunt.com/products/recupra/launches/recupra-3",
-      "upvotes": 209,
-      "comments": 41,
+      "name": "RunEvr Collaborative Boards",
+      "tagline": "Interactive Boards for calls, review and collaboration",
+      "url": "https://www.producthunt.com/products/runevr/launches/runevr-collaborative-boards",
+      "upvotes": 173,
+      "comments": 99,
       "rank": 3,
-      "description": "Recupra finds the visits a clinic loses to cancellations, no-shows and patients overdue for care, and wins them back. It calls and texts the right patients, books them into the EHR and shows the revenue each visit brings in, with no extra front-desk staff. Clinics pay only per booked visit. Try it at recupra.com/demo: take a call as the patient, see what your open slots are worth each month, then start with $100 in credit."
+      "description": "One AI-powered workspace where your projects, conversations, reviews, and creative work stay connected. Every tool switch interrupts creative thinking, scatters context, and adds unnecessary cognitive load. RunEvr is built to keep your entire creative workflow in one place, helping teams stay focused, collaborate naturally, and create without losing momentum."
     },
     {
-      "name": "Tinct AI",
-      "tagline": "Same ads, more conversions. Tinct builds the pages.",
-      "url": "https://www.producthunt.com/products/tinct-ai/launches/tinct-ai",
-      "upvotes": 180,
-      "comments": 33,
-      "rank": 4,
-      "description": "Get more conversions from the ads you already run, without building anything. Plug in your ads account and Tinct creates a landing page for every campaign, ad group or ad, from your own site, in your brand. The pages you never had the resources to make, done for you. Each click lands on a page that keeps the promise of its ad, so the same ads convert more."
-    },
-    {
-      "name": "MotionUIKit",
-      "tagline": "The design engineer’s eye your AI agent never had",
-      "url": "https://www.producthunt.com/products/motionuikit/launches/motionuikit",
+      "name": "Devin for iPhone and iPad",
+      "tagline": "Start, steer and merge coding agent work from your phone",
+      "url": "https://www.producthunt.com/products/devin-by-cognition/launches/devin-for-iphone-and-ipad",
       "upvotes": 122,
-      "comments": 18,
-      "rank": 5,
-      "description": "MotionUIKit saves hours of hand-coding motion and polish. Get cinematic sections, templates, apps, components and backgrounds for React, Next.js, Astro & HTML. See them moving before you pick, so your AI-built site looks designed, not generated. Install your way: paste one prompt into any AI builder, ask through MCP in your AI editor, or run one CLI command. Your AI installs the real component, not a rebuild, and every file is yours. Start free."
+      "comments": 3,
+      "rank": 4,
+      "description": "Devin is the new state-of-the-art on the SWE-Bench coding benchmark, has successfully passed practical engineering interviews from leading AI companies, and has even completed real jobs on Upwork."
     },
     {
-      "name": "rex-chat",
-      "tagline": "AI sessions in Rex as an iMessage-like chat for focused work",
-      "url": "https://www.producthunt.com/products/rex-chat/launches/rex-chat",
-      "upvotes": 116,
-      "comments": 4,
+      "name": "YoLearn Live Tutor",
+      "tagline": "Live AI tutors who talk, sketch & teach from your textbooks",
+      "url": "https://www.producthunt.com/products/yolearn-voice-tutor/launches/yolearn-live-tutor",
+      "upvotes": 106,
+      "comments": 60,
+      "rank": 5,
+      "description": "Talk face to face with live AI tutors, one for each subject, who explain while sketching on a canvas. Grounded in NCERT books (India's national school textbooks) for CBSE grades 6 to 12, in 22 Indian languages. Pick any topic or question, learn by conversation, practise with AI tools. Remembers you."
+    },
+    {
+      "name": "Things MCP",
+      "tagline": "Let your AI assistant organize your to-dos in Things",
+      "url": "https://www.producthunt.com/products/things/launches/things-mcp",
+      "upvotes": 106,
+      "comments": 2,
       "rank": 6,
-      "description": "rex-chat turns a Claude Code, Codex or Antigravity pane in Rex into a chat, made for checking in from your phone. Questions and permission prompts become cards you tap, panels get on-screen arrow, Enter and Esc keys, photos and videos open in your phone's viewer, and you're notified when the agent replies or needs you. The agent keeps running in the terminal underneath. Free and open source. An independent add-on, not made by the Rex team."
+      "description": "Things is the award-winning personal task manager that helps you plan your day, manage your projects, and make real progress toward your goals.\n\nWithin the hour, you’ll have everything off your mind and neatly organized – from routine tasks to your biggest life goals – and you can start focusing on what matters today."
     }
   ]
 }

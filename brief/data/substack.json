@@ -1,7 +1,7 @@
 {
   "source": "publications RSS",
   "feeds": 6,
-  "fetched_at": "2026-12-22T20:36:37.674Z",
+  "fetched_at": "2026-12-23T20:16:33.419Z",
   "items": [
     {
       "title": "This Week in AI: The Growing Burden of Responsibility",
@@ -246,6 +246,17 @@
       "section": "Newsletters"
     },
     {
+      "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+      "subtitle": "Watch now (20 mins) | Jacob Andreou (Microsoft) shows how his team turned Copilot around and why context, not smarter models, makes AI useful at work",
+      "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+      "publishedAt": "2026-12-23T13:02:43.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Lenny's Newsletter",
+      "tier": "Must-read",
+      "section": "Newsletters"
+    },
+    {
       "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
       "subtitle": "Listen now (73 mins) | Jack Brody, CPO of Suno, on AI and music rights, why PM demand is rising, and how to build a retention flywheel that actually compounds",
       "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
@@ -261,17 +272,6 @@
       "subtitle": "Your weekly listens from How I AI, part of the Lenny s Podcast Network",
       "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
       "publishedAt": "2026-12-21T21:09:52.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Lenny's Newsletter",
-      "tier": "Must-read",
-      "section": "Newsletters"
-    },
-    {
-      "title": "My honest Opus 5.6 and Sonnet 5.6 review",
-      "subtitle": "Listen now | My honest Opus 5.6 and Sonnet 5.6 review: what each model is great at, where both have bad taste, and the prompts that kept Opus working all night",
-      "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
-      "publishedAt": "2026-12-21T20:38:06.000Z",
       "reactionCount": 0,
       "commentCount": 0,
       "publication": "Lenny's Newsletter",
