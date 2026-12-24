@@ -1,60 +1,60 @@
 {
   "source": "maximedupre~product-hunt-scraper",
-  "fetched_at": "2026-12-23T20:19:17.191Z",
+  "fetched_at": "2026-12-24T20:22:12.054Z",
   "items": [
     {
-      "name": "Playyy",
-      "tagline": "Create editable designs, decks & sites on one AI canvas",
-      "url": "https://www.producthunt.com/products/playyy/launches/playyy",
-      "upvotes": 243,
-      "comments": 38,
+      "name": "21st",
+      "tagline": "Teach your coding agent your design taste",
+      "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers/launches/21st",
+      "upvotes": 193,
+      "comments": 20,
       "rank": 1,
-      "description": "Playyy is the go-to creative AI for every marketer: great design, no designer needed. Ask once and get posts, product images, slides, docs and sites that look designed and match as one set. Every design opens as real layers: change any word, photo or shape, or circle one part and say what to change, and the rest stays put. Paste your website and Playyy puts your logo, colors and fonts on every design. Drop in a PDF, Word, PowerPoint or Excel file and get a design you can edit and export."
+      "description": "21st gives your coding agent taste. Save the apps, landing pages and components you like and say why. Your agent reads that before it designs, puts directions on a canvas and answers your comments with the next version.\n\nWorks with Claude Code, Codex and Cursor, and comes with 12,000+ pieces of UI with code. 1.3M+ people have signed up and 250K+ use it every month. Free to start."
     },
     {
-      "name": "Mistral 5",
-      "tagline": "Open-weight frontier models for agentic and coding workloads",
-      "url": "https://www.producthunt.com/products/mistral-7b/launches/mistral-5",
-      "upvotes": 200,
-      "comments": 5,
+      "name": "Skylight",
+      "tagline": "The best open source dynamic island for Windows, Mac & Linux",
+      "url": "https://www.producthunt.com/products/skylight-5/launches/skylight-5",
+      "upvotes": 145,
+      "comments": 10,
       "rank": 2,
-      "description": "- We’re committed to empower the AI community with open technology. Our open models sets the bar for efficiency, and are available for free, with fully permissive license. \n- Our optimized commercial models are designed for performance and are available via our flexible deployment options."
+      "description": "Skylight is a small bar at the top of your screen. Point at it and it opens: your music with synced lyrics, your Claude Code and Codex limits, questions from your AI that you answer on the spot, build results, calls, alerts and a focus timer. Pick from ten themes, as a floating island or a notch. It is a native app written in Rust and needs about 5 MB of memory at rest on Windows. Free and open source."
     },
     {
-      "name": "RunEvr Collaborative Boards",
-      "tagline": "Interactive Boards for calls, review and collaboration",
-      "url": "https://www.producthunt.com/products/runevr/launches/runevr-collaborative-boards",
-      "upvotes": 173,
-      "comments": 99,
+      "name": "git.gp",
+      "tagline": "Turn your GitHub commits into a racing game",
+      "url": "https://www.producthunt.com/products/git-gp/launches/git-gp",
+      "upvotes": 145,
+      "comments": 6,
       "rank": 3,
-      "description": "One AI-powered workspace where your projects, conversations, reviews, and creative work stay connected. Every tool switch interrupts creative thinking, scatters context, and adds unnecessary cognitive load. RunEvr is built to keep your entire creative workflow in one place, helping teams stay focused, collaborate naturally, and create without losing momentum."
+      "description": "Race through a city built from your GitHub contributions. Set the fastest lap or challenge a friend."
     },
     {
-      "name": "Devin for iPhone and iPad",
-      "tagline": "Start, steer and merge coding agent work from your phone",
-      "url": "https://www.producthunt.com/products/devin-by-cognition/launches/devin-for-iphone-and-ipad",
-      "upvotes": 122,
-      "comments": 3,
-      "rank": 4,
-      "description": "Devin is the new state-of-the-art on the SWE-Bench coding benchmark, has successfully passed practical engineering interviews from leading AI companies, and has even completed real jobs on Upwork."
-    },
-    {
-      "name": "YoLearn Live Tutor",
-      "tagline": "Live AI tutors who talk, sketch & teach from your textbooks",
-      "url": "https://www.producthunt.com/products/yolearn-voice-tutor/launches/yolearn-live-tutor",
-      "upvotes": 106,
-      "comments": 60,
-      "rank": 5,
-      "description": "Talk face to face with live AI tutors, one for each subject, who explain while sketching on a canvas. Grounded in NCERT books (India's national school textbooks) for CBSE grades 6 to 12, in 22 Indian languages. Pick any topic or question, learn by conversation, practise with AI tools. Remembers you."
-    },
-    {
-      "name": "Things MCP",
-      "tagline": "Let your AI assistant organize your to-dos in Things",
-      "url": "https://www.producthunt.com/products/things/launches/things-mcp",
-      "upvotes": 106,
+      "name": "n8n Werk",
+      "tagline": "Run coding agents and bots in one open-source workspace",
+      "url": "https://www.producthunt.com/products/n8n-io/launches/n8n-werk",
+      "upvotes": 128,
       "comments": 2,
+      "rank": 4,
+      "description": "n8n is a platform for building, running, and managing AI agents and workflows, from prototype to production. Simple enough for business teams and flexible enough for developers: create agents and workflows visually, connect any system, data source, or AI model, and drop into code when needed."
+    },
+    {
+      "name": "Fastdive",
+      "tagline": "Talk to your Mac: it sees your screen and does the work",
+      "url": "https://www.producthunt.com/products/fastdive/launches/fastdive",
+      "upvotes": 103,
+      "comments": 11,
+      "rank": 5,
+      "description": "Fastdive is a small pointer with a face that lives on your Mac. It listens, sees your screen when you ask, clicks and types for you, draws on your apps and talks back. It asks before it sends, pays or deletes. Host Fastdive on iMessage and FaceTime at chert.dev, and reach it over a phone line from anywhere. It runs on the Claude Code you already have, or on your own Claude, Google or OpenAI key. Free and open source, for macOS 26 on Apple silicon."
+    },
+    {
+      "name": "OpenSurgery",
+      "tagline": "Take over a simulated gallbladder operation in your browser",
+      "url": "https://www.producthunt.com/products/opensurgery/launches/opensurgery",
+      "upvotes": 98,
+      "comments": 3,
       "rank": 6,
-      "description": "Things is the award-winning personal task manager that helps you plan your day, manage your projects, and make real progress toward your goals.\n\nWithin the hour, you’ll have everything off your mind and neatly organized – from routine tasks to your biggest life goals – and you can start focusing on what matters today."
+      "description": "Pause an operation video and the camera stays put. In OpenSurgery you can take over a simulated laparoscopic cholecystectomy mid-grasp and turn the 30° scope yourself. Explore seven phases, from initial exposure to specimen retrieval, then review instrument travel after your run. Use a computer with WebGL 2, a mouse and a keyboard. A free account is required."
     }
   ]
 }

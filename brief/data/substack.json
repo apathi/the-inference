@@ -1,7 +1,7 @@
 {
   "source": "publications RSS",
   "feeds": 6,
-  "fetched_at": "2026-12-23T20:16:33.419Z",
+  "fetched_at": "2026-12-24T20:20:45.433Z",
   "items": [
     {
       "title": "This Week in AI: The Growing Burden of Responsibility",
@@ -92,6 +92,17 @@
       "section": "O'Reilly Radar"
     },
     {
+      "title": "The Different Database Shapes and Why They Exist",
+      "subtitle": "In this article, we re going to look at how different types of databases handle this type of problem.",
+      "url": "https://blog.bytebytego.com/p/the-different-database-shapes-and",
+      "publishedAt": "2026-12-24T16:30:54.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "ByteByteGo",
+      "tier": "Trusted",
+      "section": "ByteByteGo"
+    },
+    {
       "title": "How To Make A Stronger Model By Stitching Together Multiple Models",
       "subtitle": "In this article, we re going to look at this in detail.",
       "url": "https://blog.bytebytego.com/p/how-to-make-a-stronger-model-by-stitching",
@@ -162,17 +173,6 @@
       "subtitle": "If there is one thing we can teach people, it s that writing evals is probably the most important thing. Mike Krieger (Anthropic CPO)",
       "url": "https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an",
       "publishedAt": "2026-12-13T17:11:33.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "ByteByteGo",
-      "tier": "Trusted",
-      "section": "ByteByteGo"
-    },
-    {
-      "title": "EP236: 9 Popular MCP Servers Every Engineer Should Know",
-      "subtitle": "MCP gives your agent access to external tools. This is powerful because more tools often translate to more capability.",
-      "url": "https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every",
-      "publishedAt": "2026-12-12T16:30:42.000Z",
       "reactionCount": 0,
       "commentCount": 0,
       "publication": "ByteByteGo",

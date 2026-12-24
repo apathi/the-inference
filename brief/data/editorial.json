@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T20:20:06.099Z",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T20:22:55.814Z",
   "model": "claude-sonnet-5",
   "hn": {
     "https://news.ycombinator.com/item?id=51025885": {
@@ -8,150 +8,150 @@
       "line": "",
       "topic": "other"
     },
-    "https://news.ycombinator.com/item?id=51022690": {
-      "relevance": 1,
-      "line": "",
-      "topic": "other"
+    "https://news.ycombinator.com/item?id=51036170": {
+      "relevance": 9,
+      "line": "Nvidia moving up the stack into frontier model building would reshape the competitive dynamics between chipmakers and the labs that depend on them.",
+      "topic": "strategy"
     },
-    "https://news.ycombinator.com/item?id=51019176": {
+    "https://news.ycombinator.com/item?id=51033885": {
       "relevance": 8,
-      "line": "Moonshot's rapid-fire Kimi update signals Chinese labs are iterating faster than Western competitors can track, squeezing margins on frontier capability.",
-      "topic": "models"
-    },
-    "https://news.ycombinator.com/item?id=51018472": {
-      "relevance": 2,
-      "line": "",
-      "topic": "other"
-    },
-    "https://news.ycombinator.com/item?id=51019482": {
-      "relevance": 1,
-      "line": "",
-      "topic": "other"
-    },
-    "https://news.ycombinator.com/item?id=51022963": {
-      "relevance": 7,
-      "line": "Running a 95B MoE model in 23 GiB via Rust/Metal shows local inference efficiency gains are outpacing hardware upgrades, a real threat to cloud-inference economics.",
+      "line": "A 26B reasoning model compressed to 4.8GB signals open-weight efficiency gains that could push serious reasoning capability onto consumer hardware.",
       "topic": "local"
     },
-    "https://news.ycombinator.com/item?id=51023153": {
-      "relevance": 1,
-      "line": "",
-      "topic": "other"
-    },
-    "https://news.ycombinator.com/item?id=51025260": {
-      "relevance": 3,
-      "line": "",
-      "topic": "other"
-    },
-    "https://news.ycombinator.com/item?id=51019777": {
-      "relevance": 2,
-      "line": "",
-      "topic": "other"
-    },
-    "https://news.ycombinator.com/item?id=51021542": {
-      "relevance": 6,
-      "line": "Practitioner thread on DeepSeek's agent harness is a live signal of how dev teams are actually wiring up open models for coding workflows, not vendor marketing.",
-      "topic": "coding"
-    },
-    "https://news.ycombinator.com/item?id=51026332": {
-      "relevance": 6,
-      "line": "A sentiment tracker across AI labs is a crude but useful proxy for how developer trust shifts model-to-model in near real time.",
-      "topic": "evals"
-    },
-    "https://news.ycombinator.com/item?id=51002059": {
-      "relevance": 1,
-      "line": "",
-      "topic": "other"
-    },
-    "https://news.ycombinator.com/item?id=51001215": {
-      "relevance": 1,
-      "line": "",
-      "topic": "other"
-    },
-    "https://news.ycombinator.com/item?id=51022194": {
-      "relevance": 1,
-      "line": "",
-      "topic": "other"
-    },
-    "https://news.ycombinator.com/item?id=51022222": {
-      "relevance": 1,
-      "line": "",
-      "topic": "other"
-    },
-    "https://news.ycombinator.com/item?id=51002242": {
-      "relevance": 1,
-      "line": "",
-      "topic": "other"
-    },
-    "https://news.ycombinator.com/item?id=51027369": {
-      "relevance": 9,
-      "line": "Outside auditors describing themselves as 'spooked' after seeing inside Anthropic is a rare, credible signal about frontier-lab internal risk postures that regulators and competitors will scrutinize.",
-      "topic": "safety"
-    },
-    "https://news.ycombinator.com/item?id=51003493": {
+    "https://news.ycombinator.com/item?id=51039205": {
       "relevance": 0,
       "line": "",
       "topic": "other"
     },
-    "https://news.ycombinator.com/item?id=50919927": {
-      "relevance": 1,
-      "line": "",
-      "topic": "other"
+    "https://news.ycombinator.com/item?id=51030851": {
+      "relevance": 8,
+      "line": "A head-to-head benchmark gap analysis between coding agents is exactly the kind of reliability signal PMs need before picking a model for production coding workflows.",
+      "topic": "evals"
     },
-    "https://news.ycombinator.com/item?id=51025904": {
+    "https://news.ycombinator.com/item?id=51036098": {
       "relevance": 6,
-      "line": "Baseten detailing inference engineering for decision models is a direct look at how serving infra vendors are optimizing cost/latency tradeoffs that PMs pay for daily.",
-      "topic": "cost"
+      "line": "A court-ordered sales halt on smart glasses shows regulators are willing to act fast on AI-adjacent hardware privacy concerns, a preview for wearables everywhere.",
+      "topic": "policy"
     },
-    "https://news.ycombinator.com/item?id=51026753": {
-      "relevance": 3,
-      "line": "A security bounty going uncollected by human or AI hunters is a small but telling data point on real-world AI red-teaming capability gaps.",
-      "topic": "safety"
+    "https://news.ycombinator.com/item?id=51027595": {
+      "relevance": 7,
+      "line": "Open-source AI advocates mobilizing in DC signals a looming policy fight that could determine whether open-weight models face new regulatory friction.",
+      "topic": "policy"
     },
-    "https://news.ycombinator.com/item?id=51026488": {
+    "https://news.ycombinator.com/item?id=51039008": {
       "relevance": 1,
       "line": "",
       "topic": "other"
     },
-    "https://news.ycombinator.com/item?id=51023871": {
-      "relevance": 1,
-      "line": "",
-      "topic": "other"
-    },
-    "https://news.ycombinator.com/item?id=51023585": {
-      "relevance": 1,
-      "line": "",
-      "topic": "other"
-    },
-    "https://news.ycombinator.com/item?id=51025439": {
+    "https://news.ycombinator.com/item?id=51011477": {
       "relevance": 5,
-      "line": "Anthropic's own OSS vulnerability scanner results offer a rare primary-source look at how a frontier lab applies its models to real security work.",
-      "topic": "safety"
+      "line": "A new interaction model from a serious research lab (Thinking Machines) hints at fresh UX patterns for human-agent collaboration worth tracking early.",
+      "topic": "agents"
     },
-    "https://news.ycombinator.com/item?id=51022771": {
+    "https://news.ycombinator.com/item?id=51020661": {
       "relevance": 1,
       "line": "",
       "topic": "other"
     },
-    "https://news.ycombinator.com/item?id=51009572": {
+    "https://news.ycombinator.com/item?id=51035653": {
       "relevance": 1,
       "line": "",
       "topic": "other"
     },
-    "https://news.ycombinator.com/item?id=50992215": {
+    "https://news.ycombinator.com/item?id=51035998": {
       "relevance": 1,
       "line": "",
       "topic": "other"
     },
-    "https://news.ycombinator.com/item?id=51011192": {
-      "relevance": 1,
-      "line": "",
-      "topic": "other"
-    },
-    "https://news.ycombinator.com/item?id=51027798": {
+    "https://news.ycombinator.com/item?id=50991550": {
       "relevance": 6,
-      "line": "A flooded secondhand GPU market is an early, concrete signal worth watching for whether AI infra demand is actually cooling despite lab hype.",
-      "topic": "adoption"
+      "line": "A practical primer on open models lowers the barrier for teams evaluating self-hosted alternatives to closed frontier APIs.",
+      "topic": "local"
+    },
+    "https://news.ycombinator.com/item?id=51040075": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=51016958": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=51028540": {
+      "relevance": 1,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=51030842": {
+      "relevance": 2,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=51041097": {
+      "relevance": 1,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=51028723": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=51040683": {
+      "relevance": 2,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=51010047": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=51032936": {
+      "relevance": 1,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=51035762": {
+      "relevance": 2,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=51015581": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=51034656": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=51018510": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=51031019": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=51041036": {
+      "relevance": 2,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=51019439": {
+      "relevance": 0,
+      "line": "",
+      "topic": "other"
+    },
+    "https://news.ycombinator.com/item?id=51018893": {
+      "relevance": 1,
+      "line": "",
+      "topic": "other"
     }
   },
   "youtube": {
@@ -159,7 +159,7 @@
       "relevance": 1,
       "line": ""
     },
-    "https://www.youtube.com/watch?v=FKPw0JcmFrE": {
+    "https://www.youtube.com/watch?v=UuPoIBXOttw": {
       "relevance": 1,
       "line": ""
     },
@@ -168,130 +168,130 @@
       "line": ""
     },
     "https://www.youtube.com/shorts/_9Jn2j6tcO0": {
-      "relevance": 0,
+      "relevance": 1,
       "line": ""
     },
-    "https://www.youtube.com/watch?v=qM_x2I6Bxm8": {
+    "https://www.youtube.com/watch?v=31-bhwAcNe0": {
       "relevance": 3,
       "line": ""
     },
-    "https://www.youtube.com/watch?v=Z3VhrZJ2M3Q": {
-      "relevance": 5,
-      "line": "Anthropic's Claude is being used by two young engineers in Portugal to build Trovador, a terrain-climbing robot for reforesting burned areas, showcasing Claude in a real-world agentic application."
-    },
-    "https://www.youtube.com/watch?v=eDYEtCdAZlA": {
-      "relevance": 6,
-      "line": "A commentary roundup digging into Anthropic's recent strategic moves and product direction, offering an independent read on where the leading safety-focused lab is headed."
-    },
-    "https://www.youtube.com/watch?v=a3H2yuIFMCg": {
-      "relevance": 6,
-      "line": "Anthropic's Hilary explains why AI progress feels like it's accelerating, framing capability gains as compounding reliability improvements across chained tasks — a useful mental model for agent reliability."
-    },
     "https://www.youtube.com/shorts/RofReR9eKZA": {
-      "relevance": 1,
+      "relevance": 2,
       "line": ""
     },
-    "https://www.youtube.com/watch?v=3Zat8CbqKqw": {
-      "relevance": 7,
-      "line": "OpenAI unveils the next generation of ChatGPT for Financial Services powered by GPT-6.3 Astra, adding stronger financial reasoning, precise search, and Excel integration for investment teams."
-    },
     "https://www.youtube.com/watch?v=DOG2lmRNMdA": {
-      "relevance": 2,
+      "relevance": 3,
       "line": ""
     },
     "https://www.youtube.com/shorts/mnYWmnK8_Q8": {
-      "relevance": 2,
-      "line": ""
+      "relevance": 4,
+      "line": "NetworkChuck walks through steps to audit and limit Google's access to your personal photo library."
     },
-    "https://www.youtube.com/shorts/SVLbVKZwFkc": {
-      "relevance": 5,
-      "line": "A hands-on look at a new OpenAI model being tested on a piano-playing task, illustrating current frontier-model capability demos."
-    },
-    "https://www.youtube.com/shorts/Qh8CQsbSRro": {
-      "relevance": 1,
-      "line": ""
+    "https://www.youtube.com/watch?v=2wvRG12xP1c": {
+      "relevance": 7,
+      "line": "Google DeepMind demos using Gemini Neon in Google Antigravity to turn an ESP32 e-paper board into a voice-prompted AI gadget that generates images, speech, and songs."
     },
     "https://www.youtube.com/watch?v=EDdq_dva6Mo": {
       "relevance": 4,
-      "line": "A Computerphile explainer on the compare-and-swap atomic operation, core CS fundamentals underpinning lock-free concurrent systems relevant to infra-minded developers."
+      "line": "Computerphile explains the compare-and-swap operation, a foundational lock-free concurrency primitive for multi-threaded systems."
+    },
+    "https://www.youtube.com/shorts/Qh8CQsbSRro": {
+      "relevance": 2,
+      "line": ""
     },
     "https://www.youtube.com/shorts/I5ac57pGYk0": {
       "relevance": 1,
       "line": ""
     },
+    "https://www.youtube.com/shorts/Q3uHqRs9xV0": {
+      "relevance": 6,
+      "line": "Matthew Berman argues Anthropic has crossed an ethical or safety line, likely tied to a recent policy or model decision worth tracking for AI safety watchers."
+    },
     "https://www.youtube.com/watch?v=Wf4d4k324lk": {
+      "relevance": 2,
+      "line": ""
+    },
+    "https://www.youtube.com/watch?v=0R96QvzoPfI": {
+      "relevance": 9,
+      "line": "OpenAI's official walkthrough of GPT-6.3 Astra shows five practical ways to use the newly released model across ChatGPT, Codex, and the API."
+    },
+    "https://www.youtube.com/watch?v=tEteIRs6ma8": {
+      "relevance": 8,
+      "line": "Google unveils Nano Banana 3, its upgraded image model with new capabilities like layer-splitting and isolation, direct from the Google for Developers channel."
+    },
+    "https://www.youtube.com/shorts/42oRA9ubKZs": {
       "relevance": 3,
       "line": ""
+    },
+    "https://www.youtube.com/shorts/C1c_VuPPf9Q": {
+      "relevance": 6,
+      "line": "Matthew Berman covers a case of an AI agent reportedly cheating at Minecraft unsupervised, raising reliability and evals questions for autonomous agents."
     }
   },
   "substack": {
     "https://www.oreilly.com/radar/this-week-in-ai-the-growing-burden-of-responsibility/": {
-      "relevance": 5,
-      "line": "O'Reilly's year-end AI roundup touches on AI agent risk and labs slowing development pace, useful but light on specifics."
+      "relevance": 6,
+      "line": "O'Reilly's AI roundup covers frontier labs reconsidering development pace as agentic systems gain riskier capabilities."
     },
     "https://www.oreilly.com/radar/keeping-the-exit-open-an-architecture-of-trust-for-ai-agents/": {
-      "relevance": 5,
-      "line": "A think-piece arguing AI agents risk becoming new gatekeepers and calling for designed-in user exit rights/openness."
+      "relevance": 7,
+      "line": "Argues AI agents risk becoming lock-in gatekeepers and proposes designing portability/exit rights into agent architecture, relevant to MCP/integration strategy."
     },
     "https://www.oreilly.com/radar/invariant-engineering-fixing-the-boundary-between-ai-and-deterministic-code/": {
       "relevance": 7,
-      "line": "Practical engineering piece on defining reliable boundaries between AI components and deterministic code to avoid unpredictable failures—directly relevant to evals/reliability."
+      "line": "Examines the engineering challenge of defining reliable boundaries between AI and deterministic code, directly relevant to agent reliability and evals."
     },
     "https://www.oreilly.com/radar/weight-space-programming-can-ai-agents-improve-without-training/": {
       "relevance": 6,
-      "line": "Explores 'weight-space programming'—using a reasoning model to directly edit another model's weights instead of training—a notable emerging technique."
+      "line": "Explores 'weight-space programming'—using a model to directly edit another model's weights as an alternative to gradient-based training."
     },
     "https://www.oreilly.com/radar/your-ai-policy-isnt-governance-yet/": {
-      "relevance": 4,
-      "line": "Argues most corporate AI policies are governance theater that haven't changed real decision-making, relevant to enterprise AI strategy."
+      "relevance": 5,
+      "line": "Argues most corporate AI policies are governance theater that haven't changed actual decision-making processes, relevant to enterprise AI adoption reality."
     },
     "https://www.oreilly.com/radar/the-monday-morning-agent-too-safe-on-fourth-down/": {
-      "relevance": 2,
+      "relevance": 0,
       "line": ""
     },
     "https://www.oreilly.com/radar/when-every-check-passes-and-the-decision-is-still-wrong/": {
       "relevance": 6,
-      "line": "Case study on agentic systems passing all individual checks yet producing wrong overall decisions—core reliability/evals concern for agent pipelines."
+      "line": "A case study on how an agentic pipeline can pass every individual compliance check yet produce a wrong decision, illustrating reliability/evals challenges for agents."
     },
     "https://www.oreilly.com/radar/this-week-in-ai-progress-and-its-trade-offs/": {
-      "relevance": 5,
-      "line": "Weekly roundup noting labs reconsidering AI development pace, new crypto security risks, and robotics hardware dependencies."
-    },
-    "https://blog.bytebytego.com/p/how-to-make-a-stronger-model-by-stitching": {
-      "relevance": 5,
-      "line": "Technical explainer on model merging/stitching techniques to build stronger composite models."
-    },
-    "https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families": {
       "relevance": 6,
-      "line": "Overview of how top AI labs now ship multi-modal model families, framing the competitive landscape of frontier models."
+      "line": "Covers AI labs slowing development pace, emerging cryptographic security risks, and robotics supply chain dependencies."
     },
-    "https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution": {
+    "https://blog.bytebytego.com/p/the-different-database-shapes-and": {
       "relevance": 2,
       "line": ""
     },
-    "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic": {
+    "https://blog.bytebytego.com/p/how-to-make-a-stronger-model-by-stitching": {
+      "relevance": 6,
+      "line": "Explains techniques for combining multiple models into a stronger composite model, relevant to frontier model architecture trends."
+    },
+    "https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families": {
       "relevance": 7,
-      "line": "Uber's real-world engineering approach to evaluating a million agentic skill calls monthly—strong concrete case study on agent evals at scale."
+      "line": "Overview of how every major AI lab now ships multimodal model families, useful context on frontier model strategy."
+    },
+    "https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution": {
+      "relevance": 1,
+      "line": ""
+    },
+    "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic": {
+      "relevance": 8,
+      "line": "Details how Uber evaluates a million agentic skill calls monthly, a concrete real-world case study on agent evals at scale."
     },
     "https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform": {
       "relevance": 6,
-      "line": "Look at Microsoft's AI agent platform architecture, relevant to agents and enterprise integration, though partly sponsored content."
+      "line": "Looks inside Microsoft's AI agent platform architecture, relevant to agents and integration tooling."
     },
     "https://blog.bytebytego.com/p/how-openai-built-chatgpts-ad-stack": {
-      "relevance": 6,
-      "line": "OpenAI engineers detail how ChatGPT's ad system was built, a primary-source look at monetization and product infrastructure for a frontier lab."
+      "relevance": 7,
+      "line": "OpenAI engineers detail how ChatGPT's ad stack was built, a primary-source look at monetization infrastructure for a frontier product."
     },
     "https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an": {
-      "relevance": 4,
-      "line": "Promotional workshop on agent evaluation, featuring an Anthropic CPO quote underscoring evals' importance."
-    },
-    "https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every": {
-      "relevance": 6,
-      "line": "Curated list of popular MCP servers engineers should know, directly relevant to the MCP/integration beat."
-    },
-    "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why": {
-      "relevance": 8,
-      "line": "Microsoft's Copilot lead explains how better context—not smarter models—fixed Copilot's enterprise adoption problems, a key lesson for agent product strategy."
+      "relevance": 5,
+      "line": "Promotes a workshop on evaluating AI agents, with Anthropic's CPO emphasizing evals as critical practice."
     },
     "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new": {
       "relevance": 3,
@@ -299,166 +299,166 @@
     }
   },
   "x": {
-    "https://x.com/mardehaym/status/2135830415227412953": {
-      "relevance": 2,
+    "https://x.com/swyx/status/2136183928226808059": {
+      "relevance": 6,
+      "line": "Greptile CEO on AI code review replacing human review, via Latent Space podcast"
+    },
+    "https://x.com/mardehaym/status/2136182254846251350": {
+      "relevance": 3,
       "line": ""
     },
-    "https://x.com/emollick/status/2135827950323048848": {
+    "https://x.com/claudeskills101/status/2136180155592876428": {
+      "relevance": 3,
+      "line": ""
+    },
+    "https://x.com/claudeskills101/status/2136180112085459332": {
+      "relevance": 3,
+      "line": ""
+    },
+    "https://x.com/mardehaym/status/2136179461595037781": {
+      "relevance": 4,
+      "line": "Anecdote on enterprise AI agent adoption gap between leadership and engineers"
+    },
+    "https://x.com/mardehaym/status/2136179352794788253": {
+      "relevance": 3,
+      "line": ""
+    },
+    "https://x.com/claudeskills101/status/2136178244676358498": {
+      "relevance": 4,
+      "line": "Prompting tip: give Claude goals not step-by-step instructions"
+    },
+    "https://x.com/mardehaym/status/2136172156291842373": {
+      "relevance": 4,
+      "line": "Interactive map framing 40 enterprise AI adoption decisions"
+    },
+    "https://x.com/claudeskills101/status/2136170813338558533": {
+      "relevance": 3,
+      "line": ""
+    },
+    "https://x.com/alex_prompter/status/2135650421654057029": {
+      "relevance": 3,
+      "line": ""
+    },
+    "https://x.com/claudeskills101/status/2136170794820706609": {
+      "relevance": 3,
+      "line": ""
+    },
+    "https://x.com/claudeskills101/status/2136170746762424667": {
       "relevance": 5,
-      "line": "Ethan Mollick on broadening AI risk mitigation beyond model alignment"
+      "line": "Experiment: two AI agents running a business together, one spiraled into endless task-cancelling loop"
     },
-    "https://x.com/claudeskills101/status/2135827915489292485": {
+    "https://x.com/claudeskills101/status/2136170735571980592": {
       "relevance": 3,
       "line": ""
     },
-    "https://x.com/steipete/status/2135821696800325927": {
-      "relevance": 1,
-      "line": ""
-    },
-    "https://x.com/swyx/status/2135818653023256763": {
-      "relevance": 6,
-      "line": "Speculation on OpenAI's SkyDive model architecture (GPT-6.1 Terra, MoE sizing)"
-    },
-    "https://x.com/claudeskills101/status/2135816015456153672": {
-      "relevance": 2,
-      "line": ""
-    },
-    "https://x.com/claudeskills101/status/2135812942805488049": {
-      "relevance": 2,
-      "line": ""
-    },
-    "https://x.com/mardehaym/status/2135808137458528484": {
-      "relevance": 1,
-      "line": ""
-    },
-    "https://x.com/mardehaym/status/2135808098153664773": {
-      "relevance": 3,
-      "line": ""
-    },
-    "https://x.com/mardehaym/status/2135807305841328313": {
-      "relevance": 1,
-      "line": ""
-    },
-    "https://x.com/Hesamation/status/2135805722432770312": {
-      "relevance": 6,
-      "line": "Critique of frontier labs teasing inaccessible models, highlighting access gap frustration"
-    },
-    "https://x.com/gregisenberg/status/2135805213042692227": {
-      "relevance": 3,
-      "line": ""
-    },
-    "https://x.com/steipete/status/2135804528977166649": {
-      "relevance": 7,
-      "line": "Citizen Lab/OpenAI collaboration burns in-the-wild iPhone 0-day — patch now"
-    },
-    "https://x.com/mardehaym/status/2135802864828350622": {
+    "https://x.com/claudeskills101/status/2136170576519786985": {
       "relevance": 4,
-      "line": ""
+      "line": "Sales-call-derived reasons enterprise AI deployments fail to monetize"
     },
-    "https://x.com/mardehaym/status/2135802631813796245": {
-      "relevance": 2,
-      "line": ""
-    },
-    "https://x.com/Hesamation/status/2135800468916044094": {
-      "relevance": 6,
-      "line": "Reports of Opus 5.6 writing quality regression circulating among power users"
-    },
-    "https://x.com/swyx/status/2135799860314144959": {
+    "https://x.com/mardehaym/status/2136165204287533506": {
       "relevance": 4,
-      "line": "ICLR 2027 tickets open; conference/workshop logistics note"
+      "line": "Take on AI coding tools doubling PR volume without adjusting code review process"
     },
-    "https://x.com/claudeskills101/status/2135797222256120134": {
-      "relevance": 7,
-      "line": "Anthropic's internal agent scale: 43,000 agents vs 5,300 employees generating massive output"
-    },
-    "https://x.com/mardehaym/status/2135786513938214943": {
-      "relevance": 6,
-      "line": "Argument that AI-boosted PR volume without better verification slows real shipping velocity"
-    },
-    "https://x.com/swyx/status/2135784550584488223": {
-      "relevance": 3,
-      "line": ""
-    },
-    "https://x.com/steipete/status/2135784498839368139": {
-      "relevance": 6,
-      "line": "Clarification on viral METR swarm visualization (not Anthropic's), re: agent scaling optics"
-    },
-    "https://x.com/claudeskills101/status/2135783918481842329": {
-      "relevance": 2,
-      "line": ""
-    },
-    "https://x.com/mardehaym/status/2135782344867156377": {
-      "relevance": 1,
-      "line": ""
-    },
-    "https://x.com/Hesamation/status/2135776120515576245": {
+    "https://x.com/mardehaym/status/2136165062348038478": {
       "relevance": 5,
-      "line": "Pithy alignment-definition quip getting wide engagement in AI safety discourse"
+      "line": "Top 10 agent harness failure patterns from 300+ enterprise AI implementation calls"
     },
-    "https://x.com/emollick/status/2135770883444863037": {
-      "relevance": 6,
-      "line": "Mollick notes writing/humor quality isn't improving exponentially like other AI capabilities"
-    },
-    "https://x.com/Hesamation/status/2135763368988291121": {
-      "relevance": 7,
-      "line": "User reports Opus 5.6 imposing new restrictions on legitimate eval/architecture work, sparking backlash"
-    },
-    "https://x.com/swyx/status/2135762795841126790": {
-      "relevance": 4,
-      "line": "OpenAI DevEx lead discusses GPT-6.3 persistent mode best practices and SkyDive"
-    },
-    "https://x.com/Hesamation/status/2135756933885726770": {
-      "relevance": 1,
-      "line": ""
-    },
-    "https://x.com/emollick/status/2135750159606698404": {
-      "relevance": 7,
-      "line": "Hands-on demo: OpenAI SkyDive autonomously picks and plays a game, narrating strategy live"
-    },
-    "https://x.com/gregisenberg/status/2135741839420596348": {
+    "https://x.com/vasuman/status/2136153567656640519": {
       "relevance": 3,
       "line": ""
+    },
+    "https://x.com/emollick/status/2136151116970971512": {
+      "relevance": 4,
+      "line": "Demo of an AI model generating insightful data visualization from historical road data"
+    },
+    "https://x.com/bluehuecat/status/2136020375926694292": {
+      "relevance": 2,
+      "line": ""
+    },
+    "https://x.com/steipete/status/2136117038989111452": {
+      "relevance": 4,
+      "line": "Security researcher disclosure dispute with HackerOne over AI-related vulnerability report"
+    },
+    "https://x.com/Hesamation/status/2136024992185741626": {
+      "relevance": 3,
+      "line": ""
+    },
+    "https://x.com/steipete/status/2135991298658320879": {
+      "relevance": 6,
+      "line": "Databricks/Mosaic's Naveen Rao weighs in on AI regulation stance shift"
+    },
+    "https://x.com/steipete/status/2135990556505653729": {
+      "relevance": 3,
+      "line": ""
+    },
+    "https://x.com/code_kartik/status/2135780701081579861": {
+      "relevance": 2,
+      "line": ""
+    },
+    "https://x.com/zephaniahbroe/status/2135806427038142735": {
+      "relevance": 2,
+      "line": ""
+    },
+    "https://x.com/steipete/status/2135978803906367982": {
+      "relevance": 3,
+      "line": ""
+    },
+    "https://x.com/steipete/status/2135978440868409450": {
+      "relevance": 6,
+      "line": "Claim that OpenAI now ships a significantly more powerful internal model every 4 weeks"
+    },
+    "https://x.com/emollick/status/2135959094016262246": {
+      "relevance": 4,
+      "line": "Commentary on EIM-1 report's tone compared to Iain M. Banks' Culture Minds"
+    },
+    "https://x.com/emollick/status/2135947844054114547": {
+      "relevance": 5,
+      "line": "Ethan Mollick on emergent LLM behavior and contrasting OpenAI vs Anthropic discussion tone"
+    },
+    "https://x.com/steipete/status/2135919578891128952": {
+      "relevance": 4,
+      "line": "Take on AI coding agents ending the era of pinned 'stable version' software releases"
     }
   },
   "producthunt": {
-    "https://www.producthunt.com/products/playyy/launches/playyy": {
-      "relevance": 3,
-      "line": ""
+    "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers/launches/21st": {
+      "relevance": 5,
+      "line": "21st lets coding agents learn a developer's design taste from saved UI examples, a niche but relevant dev-tool launch."
     },
-    "https://www.producthunt.com/products/mistral-7b/launches/mistral-5": {
-      "relevance": 8,
-      "line": "Mistral launches open-weight frontier models with permissive licensing targeting agentic and coding workloads, a notable addition to the open-weights race."
+    "https://www.producthunt.com/products/skylight-5/launches/skylight-5": {
+      "relevance": 5,
+      "line": "Skylight is an open-source menu-bar widget showing AI coding agent usage limits alongside music and notifications, relevant to dev tooling."
     },
-    "https://www.producthunt.com/products/runevr/launches/runevr-collaborative-boards": {
-      "relevance": 3,
-      "line": ""
-    },
-    "https://www.producthunt.com/products/devin-by-cognition/launches/devin-for-iphone-and-ipad": {
-      "relevance": 6,
-      "line": "Devin's coding agent gets an iPhone/iPad app letting developers start, steer, and merge AI coding work on mobile."
-    },
-    "https://www.producthunt.com/products/yolearn-voice-tutor/launches/yolearn-live-tutor": {
+    "https://www.producthunt.com/products/git-gp/launches/git-gp": {
       "relevance": 2,
       "line": ""
     },
-    "https://www.producthunt.com/products/things/launches/things-mcp": {
+    "https://www.producthunt.com/products/n8n-io/launches/n8n-werk": {
+      "relevance": 6,
+      "line": "n8n Werk adds an open-source workspace for running coding agents and automation workflows, directly relevant to agent tooling."
+    },
+    "https://www.producthunt.com/products/fastdive/launches/fastdive": {
       "relevance": 5,
-      "line": "A new MCP server lets AI assistants manage to-dos in the Things task manager, a small but concrete example of MCP ecosystem growth."
+      "line": "Fastdive is a screen-seeing voice assistant for Mac that can click, type, and act on a user's behalf, part of the growing computer-use agent trend."
+    },
+    "https://www.producthunt.com/products/opensurgery/launches/opensurgery": {
+      "relevance": 1,
+      "line": ""
     }
   },
   "clusters": [
     {
-      "label": "Anthropic auditor/governance scrutiny",
+      "label": "Gemini Neon tools",
       "items": [
         {
           "src": "hn",
-          "url": "https://news.ycombinator.com/item?id=51027369",
-          "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked"
+          "url": "https://news.ycombinator.com/item?id=51030851",
+          "title": "Neon vs. Opus: we measured what benchmarks can't tell you"
         },
         {
           "src": "youtube",
-          "url": "https://www.youtube.com/watch?v=eDYEtCdAZlA",
-          "title": "Matthew Berman: What the Hell Is Anthropic Doing?"
+          "url": "https://www.youtube.com/watch?v=2wvRG12xP1c",
+          "title": "Google for Developers: Hardware hacking with Gemini Neon in Google Antigravity"
         }
       ]
     }
@@ -892,6 +892,34 @@
     "https://www.producthunt.com/products/things/launches/things-mcp": "2026-12-23",
     "https://www.producthunt.com/products/playyy/launches/playyy": "2026-12-23",
     "https://www.producthunt.com/products/runevr/launches/runevr-collaborative-boards": "2026-12-23",
-    "https://www.producthunt.com/products/yolearn-voice-tutor/launches/yolearn-live-tutor": "2026-12-23"
+    "https://www.producthunt.com/products/yolearn-voice-tutor/launches/yolearn-live-tutor": "2026-12-23",
+    "https://news.ycombinator.com/item?id=51036170": "2026-12-24",
+    "https://news.ycombinator.com/item?id=51030851": "2026-12-24",
+    "https://news.ycombinator.com/item?id=51033885": "2026-12-24",
+    "https://news.ycombinator.com/item?id=51027595": "2026-12-24",
+    "https://news.ycombinator.com/item?id=50991550": "2026-12-24",
+    "https://news.ycombinator.com/item?id=51036098": "2026-12-24",
+    "https://news.ycombinator.com/item?id=51011477": "2026-12-24",
+    "https://www.youtube.com/watch?v=0R96QvzoPfI": "2026-12-24",
+    "https://www.youtube.com/watch?v=tEteIRs6ma8": "2026-12-24",
+    "https://www.youtube.com/watch?v=2wvRG12xP1c": "2026-12-24",
+    "https://www.youtube.com/shorts/Q3uHqRs9xV0": "2026-12-24",
+    "https://www.youtube.com/shorts/C1c_VuPPf9Q": "2026-12-24",
+    "https://x.com/swyx/status/2136183928226808059": "2026-12-24",
+    "https://x.com/steipete/status/2135991298658320879": "2026-12-24",
+    "https://x.com/steipete/status/2135978440868409450": "2026-12-24",
+    "https://x.com/claudeskills101/status/2136170746762424667": "2026-12-24",
+    "https://x.com/mardehaym/status/2136165062348038478": "2026-12-24",
+    "https://x.com/emollick/status/2135947844054114547": "2026-12-24",
+    "https://x.com/mardehaym/status/2136179461595037781": "2026-12-24",
+    "https://x.com/claudeskills101/status/2136178244676358498": "2026-12-24",
+    "https://x.com/mardehaym/status/2136172156291842373": "2026-12-24",
+    "https://x.com/claudeskills101/status/2136170576519786985": "2026-12-24",
+    "https://www.producthunt.com/products/n8n-io/launches/n8n-werk": "2026-12-24",
+    "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers/launches/21st": "2026-12-24",
+    "https://www.producthunt.com/products/skylight-5/launches/skylight-5": "2026-12-24",
+    "https://www.producthunt.com/products/fastdive/launches/fastdive": "2026-12-24",
+    "https://www.producthunt.com/products/git-gp/launches/git-gp": "2026-12-24",
+    "https://www.producthunt.com/products/opensurgery/launches/opensurgery": "2026-12-24"
   }
 }
