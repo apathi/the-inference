@@ -1,60 +1,60 @@
 {
   "source": "maximedupre~product-hunt-scraper",
-  "fetched_at": "2026-12-24T20:22:12.054Z",
+  "fetched_at": "2026-12-25T20:23:11.333Z",
   "items": [
     {
-      "name": "21st",
-      "tagline": "Teach your coding agent your design taste",
-      "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers/launches/21st",
-      "upvotes": 193,
-      "comments": 20,
+      "name": "Pushary for Partners",
+      "tagline": "Bring users back when your AI agent needs their OK",
+      "url": "https://www.producthunt.com/products/pushary/launches/pushary-for-partners",
+      "upvotes": 170,
+      "comments": 37,
       "rank": 1,
-      "description": "21st gives your coding agent taste. Save the apps, landing pages and components you like and say why. Your agent reads that before it designs, puts directions on a canvas and answers your comments with the next version.\n\nWorks with Claude Code, Codex and Cursor, and comes with 12,000+ pieces of UI with code. 1.3M+ people have signed up and 250K+ use it every month. Free to start."
+      "description": "AI agents stop and ask before big steps, like sending an email or spending money. If nobody is there, they wait. Pushary sends the question to the right person’s phone or Mac, and can phone them if they miss it. They tap yes or no and the agent gets back to work. For your own agents: Claude Code, Codex, Cursor, Gemini CLI, Hermes. For your team: the right person is asked and you see who said yes. For your product: add two functions and your AI agent asks your users on their phone, in your name."
     },
     {
-      "name": "Skylight",
-      "tagline": "The best open source dynamic island for Windows, Mac & Linux",
-      "url": "https://www.producthunt.com/products/skylight-5/launches/skylight-5",
-      "upvotes": 145,
-      "comments": 10,
+      "name": "Bun 1.5",
+      "tagline": "Compile TypeScript and JavaScript to native executables",
+      "url": "https://www.producthunt.com/products/bun-4/launches/bun-1-5",
+      "upvotes": 163,
+      "comments": 8,
       "rank": 2,
-      "description": "Skylight is a small bar at the top of your screen. Point at it and it opens: your music with synced lyrics, your Claude Code and Codex limits, questions from your AI that you answer on the spot, build results, calls, alerts and a focus timer. Pick from ten themes, as a floating island or a notch. It is a native app written in Rust and needs about 5 MB of memory at rest on Windows. Free and open source."
+      "description": "Bundle, install, and run JavaScript & TypeScript all in Bun. Bun is a new JavaScript runtime with a native bundler, transpiler, task runner, and npm client built-in."
     },
     {
-      "name": "git.gp",
-      "tagline": "Turn your GitHub commits into a racing game",
-      "url": "https://www.producthunt.com/products/git-gp/launches/git-gp",
+      "name": "Hunted Space 3",
+      "tagline": "Your Product Hunt HQ: early stats, insights and dashboards",
+      "url": "https://www.producthunt.com/products/hunted-space/launches/hunted-space-3",
       "upvotes": 145,
-      "comments": 6,
+      "comments": 17,
       "rank": 3,
-      "description": "Race through a city built from your GitHub contributions. Set the fastest lap or challenge a friend."
+      "description": "View advanced dashboards on your product votes & comments and statistics of Product Hunt launches. Understand how successful launches come to be. Get an overview of the best products, explore upvotes, comments, topics, and more."
     },
     {
-      "name": "n8n Werk",
-      "tagline": "Run coding agents and bots in one open-source workspace",
-      "url": "https://www.producthunt.com/products/n8n-io/launches/n8n-werk",
-      "upvotes": 128,
-      "comments": 2,
+      "name": "Neutrino-2",
+      "tagline": "Frontier 26B reasoning in 4.8GB",
+      "url": "https://www.producthunt.com/products/neutrino-2/launches/neutrino-2-3",
+      "upvotes": 122,
+      "comments": 1,
       "rank": 4,
-      "description": "n8n is a platform for building, running, and managing AI agents and workflows, from prototype to production. Simple enough for business teams and flexible enough for developers: create agents and workflows visually, connect any system, data source, or AI model, and drop into code when needed."
+      "description": "Neutrino-2 compresses Inkling-2-Mini (26.4B) down to 4.8GB, pairing custom Metal 4 and CUDA kernels with Fermion-KV to fit 131K context in 6.3GB RAM. Ships via pip with a local UI, OpenAI-compatible API, and an Apache 2.0 agent CLI."
     },
     {
-      "name": "Fastdive",
-      "tagline": "Talk to your Mac: it sees your screen and does the work",
-      "url": "https://www.producthunt.com/products/fastdive/launches/fastdive",
-      "upvotes": 103,
-      "comments": 11,
+      "name": "LangChain raven-1",
+      "tagline": "Evaluate agent trajectories with answers tied to evidence",
+      "url": "https://www.producthunt.com/products/langchain/launches/langchain-raven-1",
+      "upvotes": 108,
+      "comments": 2,
       "rank": 5,
-      "description": "Fastdive is a small pointer with a face that lives on your Mac. It listens, sees your screen when you ask, clicks and types for you, draws on your apps and talks back. It asks before it sends, pays or deletes. Host Fastdive on iMessage and FaceTime at chert.dev, and reach it over a phone line from anywhere. It runs on the Claude Code you already have, or on your own Claude, Google or OpenAI key. Free and open source, for macOS 26 on Apple silicon."
+      "description": ""
     },
     {
-      "name": "OpenSurgery",
-      "tagline": "Take over a simulated gallbladder operation in your browser",
-      "url": "https://www.producthunt.com/products/opensurgery/launches/opensurgery",
-      "upvotes": 98,
-      "comments": 3,
+      "name": "Apps in ElevenCreative",
+      "tagline": "Turn the creative work you repeat into a one-click tool",
+      "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs/launches/apps-in-elevencreative",
+      "upvotes": 99,
+      "comments": 5,
       "rank": 6,
-      "description": "Pause an operation video and the camera stays put. In OpenSurgery you can take over a simulated laparoscopic cholecystectomy mid-grasp and turn the 30° scope yourself. Explore seven phases, from initial exposure to specimen retrieval, then review instrument travel after your run. Use a computer with WebGL 2, a mouse and a keyboard. A free account is required."
+      "description": "ElevenCreative is a single platform to generate, edit, and localize premium audio and video in minutes, powered by advanced voice, music, SFX, image, and video models. Powering millions of creators, marketing teams, and media companies worldwide."
     }
   ]
 }

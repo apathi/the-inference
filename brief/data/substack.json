@@ -1,7 +1,7 @@
 {
   "source": "publications RSS",
   "feeds": 6,
-  "fetched_at": "2026-12-24T20:20:45.433Z",
+  "fetched_at": "2026-12-25T20:18:13.934Z",
   "items": [
     {
       "title": "This Week in AI: The Growing Burden of Responsibility",
@@ -279,6 +279,17 @@
       "section": "Newsletters"
     },
     {
+      "title": "The Ultimate Guide to Managing a Team of Agents",
+      "subtitle": "Which AI agents a PM should set up first, three learning loops that improve them every week, and Claude Code vs Grok Bot vs Hermes.",
+      "url": "https://www.news.aakashg.com/p/grok-bot-for-pms",
+      "publishedAt": "2026-12-24T20:38:35.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Product Growth — Aakash Gupta",
+      "tier": "Must-read",
+      "section": "Newsletters"
+    },
+    {
       "title": "AI for PMs in 2027.",
       "subtitle": "The five rungs of AI usage in 2027, from ad hoc prompting to managing a team of agents, plus how Sprig's CEO screens PMs on AI.",
       "url": "https://www.news.aakashg.com/p/ai-usage-ladder",
@@ -294,17 +305,6 @@
       "subtitle": "How to build a software factory as a PM: strategy, prioritizing, prototypes, code and watching, run from Claude Code, plus a real bug it caught.",
       "url": "https://www.news.aakashg.com/p/sentry-software-factory",
       "publishedAt": "2026-12-19T06:30:09.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Product Growth — Aakash Gupta",
-      "tier": "Must-read",
-      "section": "Newsletters"
-    },
-    {
-      "title": "The Rise of the Full-Stack Builder",
-      "subtitle": "My closing keynote at Opsera's AI-SDLC Summit: how PM, design and engineering merge into the product builder, and the team OS I use to start Monday.",
-      "url": "https://www.news.aakashg.com/p/product-builder-keynote",
-      "publishedAt": "2026-12-16T18:37:28.000Z",
       "reactionCount": 0,
       "commentCount": 0,
       "publication": "Product Growth — Aakash Gupta",
