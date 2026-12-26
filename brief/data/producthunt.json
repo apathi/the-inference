@@ -1,60 +1,60 @@
 {
   "source": "maximedupre~product-hunt-scraper",
-  "fetched_at": "2026-12-25T20:23:11.333Z",
+  "fetched_at": "2026-12-26T19:13:39.131Z",
   "items": [
     {
-      "name": "Pushary for Partners",
-      "tagline": "Bring users back when your AI agent needs their OK",
-      "url": "https://www.producthunt.com/products/pushary/launches/pushary-for-partners",
-      "upvotes": 170,
-      "comments": 37,
+      "name": "Google Flow Agent",
+      "tagline": "Make a 60-second video with voice and music in one chat",
+      "url": "https://www.producthunt.com/products/google-flow/launches/google-flow-agent",
+      "upvotes": 168,
+      "comments": 3,
       "rank": 1,
-      "description": "AI agents stop and ask before big steps, like sending an email or spending money. If nobody is there, they wait. Pushary sends the question to the right person’s phone or Mac, and can phone them if they miss it. They tap yes or no and the agent gets back to work. For your own agents: Claude Code, Codex, Cursor, Gemini CLI, Hermes. For your team: the right person is asked and you see who said yes. For your product: add two functions and your AI agent asks your users on their phone, in your name."
+      "description": "A new type of AI filmmaking tool that combines the best of Veo, Imagen and Gemini — built with and for creatives."
     },
     {
-      "name": "Bun 1.5",
-      "tagline": "Compile TypeScript and JavaScript to native executables",
-      "url": "https://www.producthunt.com/products/bun-4/launches/bun-1-5",
-      "upvotes": 163,
-      "comments": 8,
+      "name": "Second Brain for AI 4.2",
+      "tagline": "One open-source memory for Claude, ChatGPT and Cursor",
+      "url": "https://www.producthunt.com/products/second-brain-cloudflare/launches/second-brain-for-ai-4-2",
+      "upvotes": 164,
+      "comments": 25,
       "rank": 2,
-      "description": "Bundle, install, and run JavaScript & TypeScript all in Bun. Bun is a new JavaScript runtime with a native bundler, transpiler, task runner, and npm client built-in."
+      "description": "Every AI conversation starts from zero. Your projects, decisions, and preferences disappear as soon as you close the chat. Second Brain fixes that. It is a self-hosted memory layer that works with Claude, ChatGPT, Cursor, and any MCP client. You can store context once and recall it by meaning instead of keywords. It includes duplicate detection, semantic search, and a web UI. Built on Cloudflare, it offers a free tier and your data remains yours. MIT licensed."
     },
     {
-      "name": "Hunted Space 3",
-      "tagline": "Your Product Hunt HQ: early stats, insights and dashboards",
-      "url": "https://www.producthunt.com/products/hunted-space/launches/hunted-space-3",
-      "upvotes": 145,
-      "comments": 17,
+      "name": "GPT-6.2 Cyber",
+      "tagline": "OpenAI's security model for exploits, patches and binaries",
+      "url": "https://www.producthunt.com/products/openai/launches/gpt-6-2-cyber",
+      "upvotes": 138,
+      "comments": 2,
       "rank": 3,
-      "description": "View advanced dashboards on your product votes & comments and statistics of Product Hunt launches. Understand how successful launches come to be. Get an overview of the best products, explore upvotes, comments, topics, and more."
+      "description": "The most powerful platform for building AI products.\n\nBuild and scale AI experiences powered by industry-leading models and tools."
     },
     {
-      "name": "Neutrino-2",
-      "tagline": "Frontier 26B reasoning in 4.8GB",
-      "url": "https://www.producthunt.com/products/neutrino-2/launches/neutrino-2-3",
-      "upvotes": 122,
-      "comments": 1,
+      "name": "Loglane",
+      "tagline": "Free Open Source observability for you and your agents",
+      "url": "https://www.producthunt.com/products/polylane/launches/loglane",
+      "upvotes": 127,
+      "comments": 5,
       "rank": 4,
-      "description": "Neutrino-2 compresses Inkling-2-Mini (26.4B) down to 4.8GB, pairing custom Metal 4 and CUDA kernels with Fermion-KV to fit 131K context in 6.3GB RAM. Ships via pip with a local UI, OpenAI-compatible API, and an Apache 2.0 agent CLI."
+      "description": "Nobody should be on call. Polylane connects your code, infra and observability data, investigates every issue and opens a pull request with the fix."
     },
     {
-      "name": "LangChain raven-1",
-      "tagline": "Evaluate agent trajectories with answers tied to evidence",
-      "url": "https://www.producthunt.com/products/langchain/launches/langchain-raven-1",
-      "upvotes": 108,
+      "name": "Figma for ChatGPT",
+      "tagline": "Design, spec and hand off to code without leaving ChatGPT",
+      "url": "https://www.producthunt.com/products/figma/launches/figma-for-chatgpt",
+      "upvotes": 105,
       "comments": 2,
       "rank": 5,
-      "description": ""
+      "description": "A collaborative design tool for creating user interfaces, mobile apps, and websites with a wide range of features, including vector editing tools, prototyping, and version control, all in a cloud-based platform."
     },
     {
-      "name": "Apps in ElevenCreative",
-      "tagline": "Turn the creative work you repeat into a one-click tool",
-      "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs/launches/apps-in-elevencreative",
-      "upvotes": 99,
+      "name": "SolidCraft",
+      "tagline": "Open-source 3D CAD for you and your coding agent",
+      "url": "https://www.producthunt.com/products/solidcraft/launches/solidcraft",
+      "upvotes": 98,
       "comments": 5,
       "rank": 6,
-      "description": "ElevenCreative is a single platform to generate, edit, and localize premium audio and video in minutes, powered by advanced voice, music, SFX, image, and video models. Powering millions of creators, marketing teams, and media companies worldwide."
+      "description": "SolidCraft is free, open-source parametric 3D CAD for Windows, macOS, Linux and the web. On desktop, you can ask Claude Code or Codex to design a part, tweak the dimensions yourself, then let the agent pick up where you left off."
     }
   ]
 }
