@@ -1,7 +1,7 @@
 {
   "source": "publications RSS",
   "feeds": 6,
-  "fetched_at": "2026-12-27T19:15:27.396Z",
+  "fetched_at": "2026-12-28T23:59:19.789Z",
   "items": [
     {
       "title": "This Week in AI: The Growing Burden of Responsibility",
@@ -92,6 +92,17 @@
       "section": "O'Reilly Radar"
     },
     {
+      "title": "How Meta’s Andromeda Evaluates More Than a Billion Ads per Second",
+      "subtitle": "In this article, we re going to look at how they built Andromeda.",
+      "url": "https://blog.bytebytego.com/p/how-metas-andromeda-evaluates-more",
+      "publishedAt": "2026-12-28T16:30:59.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "ByteByteGo",
+      "tier": "Trusted",
+      "section": "ByteByteGo"
+    },
+    {
       "title": "The Different Database Shapes and Why They Exist",
       "subtitle": "In this article, we re going to look at how different types of databases handle this type of problem.",
       "url": "https://blog.bytebytego.com/p/the-different-database-shapes-and",
@@ -169,17 +180,6 @@
       "section": "ByteByteGo"
     },
     {
-      "title": "Free workshop: How to Evaluate an AI Agent (Muse)",
-      "subtitle": "If there is one thing we can teach people, it s that writing evals is probably the most important thing. Mike Krieger (Anthropic CPO)",
-      "url": "https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an",
-      "publishedAt": "2026-12-13T17:11:33.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "ByteByteGo",
-      "tier": "Trusted",
-      "section": "ByteByteGo"
-    },
-    {
       "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
       "subtitle": "Dear Anthropic: Knowledge in your hands isn t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
       "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
@@ -246,6 +246,28 @@
       "section": "Newsletters"
     },
     {
+      "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+      "subtitle": "Your weekly listens from How I AI, part of the Lenny s Podcast Network",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+      "publishedAt": "2026-12-28T16:01:03.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Lenny's Newsletter",
+      "tier": "Must-read",
+      "section": "Newsletters"
+    },
+    {
+      "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+      "subtitle": "Watch now (27 mins) | Loom s Zach Waugh and Rick Messer show how they rebuilt the Loom Mac app from scratch with AI in six weeks",
+      "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+      "publishedAt": "2026-12-28T13:02:52.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Lenny's Newsletter",
+      "tier": "Must-read",
+      "section": "Newsletters"
+    },
+    {
       "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
       "subtitle": "Watch now (20 mins) | Jacob Andreou (Microsoft) shows how his team turned Copilot around and why context, not smarter models, makes AI useful at work",
       "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
@@ -257,24 +279,13 @@
       "section": "Newsletters"
     },
     {
-      "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
-      "subtitle": "Listen now (73 mins) | Jack Brody, CPO of Suno, on AI and music rights, why PM demand is rising, and how to build a retention flywheel that actually compounds",
-      "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
-      "publishedAt": "2026-12-22T13:31:57.000Z",
+      "title": "You should be AI prototyping live in meetings.",
+      "subtitle": "I timed Claude Code, Codex, Base44, Bolt, Antigravity and Magic Patterns on one real feature. Get a clickable prototype in under a minute, live in the meeting.",
+      "url": "https://www.news.aakashg.com/p/ai-prototyping-stakeholder-meeting",
+      "publishedAt": "2026-12-28T23:45:21.000Z",
       "reactionCount": 0,
       "commentCount": 0,
-      "publication": "Lenny's Newsletter",
-      "tier": "Must-read",
-      "section": "Newsletters"
-    },
-    {
-      "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
-      "subtitle": "Your weekly listens from How I AI, part of the Lenny s Podcast Network",
-      "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
-      "publishedAt": "2026-12-21T21:09:52.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Lenny's Newsletter",
+      "publication": "Product Growth — Aakash Gupta",
       "tier": "Must-read",
       "section": "Newsletters"
     },
@@ -294,17 +305,6 @@
       "subtitle": "The five rungs of AI usage in 2027, from ad hoc prompting to managing a team of agents, plus how Sprig's CEO screens PMs on AI.",
       "url": "https://www.news.aakashg.com/p/ai-usage-ladder",
       "publishedAt": "2026-12-21T16:57:07.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Product Growth — Aakash Gupta",
-      "tier": "Must-read",
-      "section": "Newsletters"
-    },
-    {
-      "title": "How to Build a Software Factory as a PM",
-      "subtitle": "How to build a software factory as a PM: strategy, prioritizing, prototypes, code and watching, run from Claude Code, plus a real bug it caught.",
-      "url": "https://www.news.aakashg.com/p/sentry-software-factory",
-      "publishedAt": "2026-12-19T06:30:09.000Z",
       "reactionCount": 0,
       "commentCount": 0,
       "publication": "Product Growth — Aakash Gupta",

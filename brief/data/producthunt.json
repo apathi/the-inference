@@ -1,60 +1,60 @@
 {
   "source": "maximedupre~product-hunt-scraper",
-  "fetched_at": "2026-12-27T19:18:21.114Z",
+  "fetched_at": "2026-12-29T00:01:22.783Z",
   "items": [
     {
-      "name": "Product Hunt Wrapped 2026",
-      "tagline": "Your year as a maker on Product Hunt, as a story",
-      "url": "https://www.producthunt.com/products/product-hunt-wrapped-2025/launches/product-hunt-wrapped-2026",
-      "upvotes": 176,
-      "comments": 17,
+      "name": "AI Engineering from Scratch",
+      "tagline": "From neural nets to production AI in 542 free lessons",
+      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch/launches/ai-engineering-from-scratch",
+      "upvotes": 220,
+      "comments": 18,
       "rank": 1,
-      "description": "2025 was a massive year for makers. You shipped, hunted, and climbed the leaderboards now see the data. Product Hunt Wrapped generates a cinematic summary of your year. Just paste your Developer Token to reveal: 🚀 Launch DNA: Your total products and upvotes. 🌍 Global Ranking: Where you stand in the yearly top 1000. 🎭 Maker Persona: Are you a Blitzscaler, Legend, or Apex Hunter? ✨ Visual Story: A dynamic walkthrough of your 2025 wins. Find your rank."
+      "description": "Build a neural network in Python before you touch PyTorch. Then write a tokenizer, train a small GPT and build a coding agent that edits files and runs tests. The curriculum is free and open source, with 79 projects and six books. Run 452 lessons in your browser without signing up."
     },
     {
-      "name": "T3 Code v0.1.18",
-      "tagline": "Run all your coding agents from one open source app",
-      "url": "https://www.producthunt.com/products/t3-code/launches/t3-code-v0-1-18",
-      "upvotes": 151,
-      "comments": 8,
+      "name": "AIWriteBook",
+      "tagline": "Write, edit, format and distribute books in your voice",
+      "url": "https://www.producthunt.com/products/aiwritebook/launches/aiwritebook",
+      "upvotes": 175,
+      "comments": 110,
       "rank": 2,
-      "description": "T3 Code — The open-source control plane for coding agents. Orchestrate Claude Code, Codex, OpenCode and Cursor from one surface. Bring your own subscription. Fork the whole thing."
+      "description": "AIWriteBook takes your book from first idea or Word draft to a live Amazon listing, in your voice. Instead of juggling a writing app, an editor, a formatter and a cover tool, you get one workspace: co-write in 30+ languages, review the whole manuscript and accept or reject each edit, export print-ready PDF, wrap cover and EPUB, then let our free Chrome extension fill in your KDP forms. Picture books, comics and audiobooks too. Used by 50,000+ authors."
     },
     {
-      "name": "Blood Browser",
-      "tagline": "A 26 MB headless browser written from scratch in Blood",
-      "url": "https://www.producthunt.com/products/blood-browser/launches/blood-browser",
-      "upvotes": 130,
-      "comments": 8,
+      "name": "Conjuro",
+      "tagline": "Client calls to tasks to invoices, nothing goes unbilled",
+      "url": "https://www.producthunt.com/products/conjuro/launches/conjuro-3",
+      "upvotes": 168,
+      "comments": 46,
       "rank": 3,
-      "description": "We built Blood Browser at Context.dev to crawl more pages with less memory. One executable runs JavaScript and turns pages into Markdown, JSON, screenshots or PDFs, without Chromium. Use it from the CLI, connect Playwright, Puppeteer or Selenium, or give your agent a browser over MCP. Free and open source under MIT."
+      "description": "Conjuro records client calls, turns each promise into a task with an owner, tracks the time and adds approved hours to the invoice. Bring your own AI: Claude or Codex can work inside through MCP, and you approve every change."
     },
     {
-      "name": "Tower of HN",
-      "tagline": "Walk into Hacker News and hear the comments out loud",
-      "url": "https://www.producthunt.com/products/tower-of-hn/launches/tower-of-hn",
-      "upvotes": 122,
-      "comments": 13,
+      "name": "World Model for Agentic Commerce",
+      "tagline": "Stress-test your store checkout with AI agents before launch",
+      "url": "https://www.producthunt.com/products/gordon-world-model/launches/world-model-for-agentic-commerce",
+      "upvotes": 166,
+      "comments": 24,
       "rank": 4,
-      "description": "The Hacker News front page, as a living tower. Every floor is a story, every table a thread. Walk in and hear the comments read aloud, in their own words, as they land. Everyone has a voice of their own, turns to whoever they're answering, and stands up when it gets heated. Drag the line along the bottom to replay a floor from its first comment, or press Lean back and let it take you round. Free, in your browser, no sign-up."
+      "description": "Launching the first world model for agentic commerce. Gordon simulates AI agents shopping your store before real transactions flow, across every protocol, payment rail, KYA provider and wallet policy. It catches agentic fraud, a whole new category of risk: agents that overspend, drift from what their user asked for, or get tricked at checkout. A risk model trained on 52M production transactions scores every transaction and shows exactly where you're exposed."
     },
     {
-      "name": "Reverse API Engineer",
-      "tagline": "Turn websites into typed API clients",
-      "url": "https://www.producthunt.com/products/reverse-api-engineer/launches/reverse-api-engineer",
-      "upvotes": 103,
-      "comments": 10,
+      "name": "Claude Cross-Project Messaging",
+      "tagline": "Let your Claude projects talk to each other",
+      "url": "https://www.producthunt.com/products/claude/launches/claude-cross-project-messaging",
+      "upvotes": 146,
+      "comments": 6,
       "rank": 5,
-      "description": "Name a website and what you need from it. You browse the site, or an AI agent does. Reverse API Engineer records the network traffic, and your model writes a typed client in Python, TypeScript, Go or seven other languages. It works with Claude Code, Codex, Cursor, OpenCode and GitHub Copilot. New in v0.19.0: it can also write a CLI and an MCP server for the site, and isolated runs use a local model for sensitive captures. Open source, MIT licensed."
+      "description": "We're an AI research company that builds reliable, interpretable, and steerable AI systems. Our first product is Claude, an AI assistant for tasks at any scale."
     },
     {
-      "name": "Hy4.1-flash",
-      "tagline": "Tencent's cost-efficient 220B model, 1M context, with vision",
-      "url": "https://www.producthunt.com/products/hunyuan-a13b/launches/hy4-1-flash",
-      "upvotes": 100,
-      "comments": 4,
+      "name": "ZigZag",
+      "tagline": "Modern tools for machine embroidery",
+      "url": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df/launches/zigzag-fb46cf24-8d83-48be-a479-1005b8b12565",
+      "upvotes": 128,
+      "comments": 6,
       "rank": 6,
-      "description": "Tencent Hy (formerly Hunyuan) is Tencent’s multimodal AI model family, covering text, image, video, 3D generation, and understanding. Built for developers, enterprises, and creators, it powers AI applications, content generation, and next-generation multimodal experiences."
+      "description": "ZigZag is a free, open-source machine embroidery editor for desktop, tablet, and web. Import SVGs or draw from scratch across 11 stitch types, catch sewing issues with a built-in AI assistant, and export PES/DST files or send straight to your machine."
     }
   ]
 }
