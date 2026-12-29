@@ -1,60 +1,60 @@
 {
   "source": "maximedupre~product-hunt-scraper",
-  "fetched_at": "2026-12-29T00:01:22.783Z",
+  "fetched_at": "2026-12-29T21:41:01.065Z",
   "items": [
     {
-      "name": "AI Engineering from Scratch",
-      "tagline": "From neural nets to production AI in 542 free lessons",
-      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch/launches/ai-engineering-from-scratch",
-      "upvotes": 220,
-      "comments": 18,
+      "name": "Claude Saved Logins",
+      "tagline": "Let Claude sign in to websites and keep working for you",
+      "url": "https://www.producthunt.com/products/claude/launches/claude-saved-logins-2",
+      "upvotes": 222,
+      "comments": 8,
       "rank": 1,
-      "description": "Build a neural network in Python before you touch PyTorch. Then write a tokenizer, train a small GPT and build a coding agent that edits files and runs tests. The curriculum is free and open source, with 79 projects and six books. Run 452 lessons in your browser without signing up."
-    },
-    {
-      "name": "AIWriteBook",
-      "tagline": "Write, edit, format and distribute books in your voice",
-      "url": "https://www.producthunt.com/products/aiwritebook/launches/aiwritebook",
-      "upvotes": 175,
-      "comments": 110,
-      "rank": 2,
-      "description": "AIWriteBook takes your book from first idea or Word draft to a live Amazon listing, in your voice. Instead of juggling a writing app, an editor, a formatter and a cover tool, you get one workspace: co-write in 30+ languages, review the whole manuscript and accept or reject each edit, export print-ready PDF, wrap cover and EPUB, then let our free Chrome extension fill in your KDP forms. Picture books, comics and audiobooks too. Used by 50,000+ authors."
-    },
-    {
-      "name": "Conjuro",
-      "tagline": "Client calls to tasks to invoices, nothing goes unbilled",
-      "url": "https://www.producthunt.com/products/conjuro/launches/conjuro-3",
-      "upvotes": 168,
-      "comments": 46,
-      "rank": 3,
-      "description": "Conjuro records client calls, turns each promise into a task with an owner, tracks the time and adds approved hours to the invoice. Bring your own AI: Claude or Codex can work inside through MCP, and you approve every change."
-    },
-    {
-      "name": "World Model for Agentic Commerce",
-      "tagline": "Stress-test your store checkout with AI agents before launch",
-      "url": "https://www.producthunt.com/products/gordon-world-model/launches/world-model-for-agentic-commerce",
-      "upvotes": 166,
-      "comments": 24,
-      "rank": 4,
-      "description": "Launching the first world model for agentic commerce. Gordon simulates AI agents shopping your store before real transactions flow, across every protocol, payment rail, KYA provider and wallet policy. It catches agentic fraud, a whole new category of risk: agents that overspend, drift from what their user asked for, or get tricked at checkout. A risk model trained on 52M production transactions scores every transaction and shows exactly where you're exposed."
-    },
-    {
-      "name": "Claude Cross-Project Messaging",
-      "tagline": "Let your Claude projects talk to each other",
-      "url": "https://www.producthunt.com/products/claude/launches/claude-cross-project-messaging",
-      "upvotes": 146,
-      "comments": 6,
-      "rank": 5,
       "description": "We're an AI research company that builds reliable, interpretable, and steerable AI systems. Our first product is Claude, an AI assistant for tasks at any scale."
     },
     {
-      "name": "ZigZag",
-      "tagline": "Modern tools for machine embroidery",
-      "url": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df/launches/zigzag-fb46cf24-8d83-48be-a479-1005b8b12565",
+      "name": "Mito Upload Your Existing Labs",
+      "tagline": "Upload your last labs, get a cheaper retest plan",
+      "url": "https://www.producthunt.com/products/mito-health/launches/mito-upload-your-existing-labs",
+      "upvotes": 162,
+      "comments": 17,
+      "rank": 2,
+      "description": "Most health companies sell you the panel they want. Mito lets you pick exactly what you need, at member prices.\n\nLabs: 1,000+ tests at 4,000+ locations, plus home draws in 35 states.\nScans: DEXA, calcium score, VO2 max and RMR at ~1,000 centers. \nSupplements: 12,000+ products, up to 35% off retail.\nAlso: Whole genome, gut microbiome, cancer screening.\n\nEvery result lands in one dashboard with AI and clinician-reviewed interpretation. $9/mo, HSA/FSA accepted. We never sell your data."
+    },
+    {
+      "name": "Cloudy",
+      "tagline": "Only 567 KB – Cloudflare Workers in your Mac menu bar",
+      "url": "https://www.producthunt.com/products/cloudy-7/launches/cloudy-2dc2679c-e3e2-4ddc-bb5e-7de8b4f253cb",
+      "upvotes": 136,
+      "comments": 17,
+      "rank": 3,
+      "description": "Check how many requests you have left, find the Worker behind a spike in errors, or see if a deploy went live. Switch between Cloudflare accounts or view them together. Cloudy is free, open source, and read-only. It runs on Apple silicon Macs with macOS 15 or later."
+    },
+    {
+      "name": "NVIDIA Open Computer Agent (NOCA)",
+      "tagline": "Open-source AI agent for secure computer automation",
+      "url": "https://www.producthunt.com/products/nvidia/launches/nvidia-open-computer-agent-noca",
       "upvotes": 128,
-      "comments": 6,
+      "comments": 2,
+      "rank": 4,
+      "description": "NVIDIA, inventor of the GPU, which creates interactive graphics on laptops, workstations, mobile devices, notebooks, PCs, and more. We created the world’s largest gaming platform and the world’s fastest supercomputer. We are the brains of self-driving cars, intelligent machines, and IoT."
+    },
+    {
+      "name": "Perplexity Guardian 1 Decider",
+      "tagline": "A fast security model that scores threats in one pass",
+      "url": "https://www.producthunt.com/products/perplexity-ai/launches/perplexity-guardian-1-decider",
+      "upvotes": 114,
+      "comments": 1,
+      "rank": 5,
+      "description": "Your Research Assistant. Available wherever you are: 🤖 http://pplx.ai/android // 📱 http://pplx.ai/iphone"
+    },
+    {
+      "name": "Wee Woo",
+      "tagline": "A security guard for your MacBook",
+      "url": "https://www.producthunt.com/products/wee-woo/launches/wee-woo",
+      "upvotes": 110,
+      "comments": 13,
       "rank": 6,
-      "description": "ZigZag is a free, open-source machine embroidery editor for desktop, tablet, and web. Import SVGs or draw from scratch across 11 stitch types, catch sewing issues with a built-in AI assistant, and export PES/DST files or send straight to your machine."
+      "description": "Wee Woo is for when you're working in a café and need the toilet. Lock your MacBook and go. If someone picks it up, opens the lid or starts typing, it takes their photo and emails it to you, then tells them out loud that it did. If they've walked off with it, tap \"It's stolen\" and you'll get a new photo and location every five minutes while it's locked and online."
     }
   ]
 }
