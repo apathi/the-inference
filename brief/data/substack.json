@@ -1,7 +1,7 @@
 {
   "source": "publications RSS",
   "feeds": 6,
-  "fetched_at": "2026-12-29T21:38:23.449Z",
+  "fetched_at": "2026-12-30T23:53:06.777Z",
   "items": [
     {
       "title": "This Week in AI: The Growing Burden of Responsibility",
@@ -92,6 +92,17 @@
       "section": "O'Reilly Radar"
     },
     {
+      "title": "How DoorDash Uses a Transformer to Decide Which Stores We See First",
+      "subtitle": "In this article, we re going to look at how DoorDash developed its first Transformer for homepage store ranking.",
+      "url": "https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to",
+      "publishedAt": "2026-12-30T16:31:00.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "ByteByteGo",
+      "tier": "Trusted",
+      "section": "ByteByteGo"
+    },
+    {
       "title": "How Meta’s Andromeda Evaluates More Than a Billion Ads per Second",
       "subtitle": "In this article, we re going to look at how they built Andromeda.",
       "url": "https://blog.bytebytego.com/p/how-metas-andromeda-evaluates-more",
@@ -169,15 +180,15 @@
       "section": "ByteByteGo"
     },
     {
-      "title": "How OpenAI Built ChatGPT’s Ad Stack: An Intro to Chat-Based Ad Systems",
-      "subtitle": "We spoke with Ritendra Datta and Karthik Gopalratnam, Members of Technical Staff at OpenAI, who worked on the system and wrote OpenAI s engineering post about it.",
-      "url": "https://blog.bytebytego.com/p/how-openai-built-chatgpts-ad-stack",
-      "publishedAt": "2026-12-14T16:30:43.000Z",
+      "title": "2026 Interconnects year in review",
+      "subtitle": "Four years writing every week about AI.",
+      "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+      "publishedAt": "2026-12-29T21:40:05.000Z",
       "reactionCount": 0,
       "commentCount": 0,
-      "publication": "ByteByteGo",
+      "publication": "Interconnects — Nathan Lambert",
       "tier": "Trusted",
-      "section": "ByteByteGo"
+      "section": "Newsletters"
     },
     {
       "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
@@ -195,17 +206,6 @@
       "subtitle": "+ a constant acceleration in local model adoption across 2026.",
       "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
       "publishedAt": "2026-12-15T12:02:51.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Interconnects — Nathan Lambert",
-      "tier": "Trusted",
-      "section": "Newsletters"
-    },
-    {
-      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
-      "subtitle": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
-      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
-      "publishedAt": "2026-12-14T13:46:03.000Z",
       "reactionCount": 0,
       "commentCount": 0,
       "publication": "Interconnects — Nathan Lambert",
@@ -279,32 +279,32 @@
       "section": "Newsletters"
     },
     {
+      "title": "Introducing Product Builder University.",
+      "subtitle": "29 hands-on lessons on building products with AI, one project from first prompt to real users, and a certificate. The first lesson is free.",
+      "url": "https://www.news.aakashg.com/p/product-builder-university",
+      "publishedAt": "2026-12-30T22:08:22.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Product Growth — Aakash Gupta",
+      "tier": "Must-read",
+      "section": "Newsletters"
+    },
+    {
+      "title": "How the PM Role Becomes the Product Builder by 2030, with SC Moatti, Founder of Products That Count",
+      "subtitle": "Why one person can now do the work of 12, and how the best CPOs think like investors.",
+      "url": "https://www.news.aakashg.com/p/sc-moatti-podcast",
+      "publishedAt": "2026-12-30T22:00:00.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Product Growth — Aakash Gupta",
+      "tier": "Must-read",
+      "section": "Newsletters"
+    },
+    {
       "title": "Career-Launching Companies for 2027",
       "subtitle": "The 150 companies that can launch your career in 2027, whether you are in product, design or engineering, with 5,178 open jobs linked.",
       "url": "https://www.news.aakashg.com/p/career-launching-companies-2027",
       "publishedAt": "2026-12-29T20:25:56.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Product Growth — Aakash Gupta",
-      "tier": "Must-read",
-      "section": "Newsletters"
-    },
-    {
-      "title": "You should be AI prototyping live in meetings.",
-      "subtitle": "I timed Claude Code, Codex, Base44, Bolt, Antigravity and Magic Patterns on one real feature. Get a clickable prototype in under a minute, live in the meeting.",
-      "url": "https://www.news.aakashg.com/p/ai-prototyping-stakeholder-meeting",
-      "publishedAt": "2026-12-28T23:45:21.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Product Growth — Aakash Gupta",
-      "tier": "Must-read",
-      "section": "Newsletters"
-    },
-    {
-      "title": "How to AI Prototype Live in a Meeting, with Dejan Krstic, ex-Group PM at Spotify",
-      "subtitle": "He builds a prototype while the stakeholder is still talking.",
-      "url": "https://www.news.aakashg.com/p/dejan-krstic-podcast",
-      "publishedAt": "2026-12-28T23:30:00.000Z",
       "reactionCount": 0,
       "commentCount": 0,
       "publication": "Product Growth — Aakash Gupta",
