@@ -1,7 +1,7 @@
 {
   "source": "publications RSS",
   "feeds": 6,
-  "fetched_at": "2026-12-30T23:53:06.777Z",
+  "fetched_at": "2026-12-31T21:07:02.907Z",
   "items": [
     {
       "title": "This Week in AI: The Growing Burden of Responsibility",
@@ -92,6 +92,17 @@
       "section": "O'Reilly Radar"
     },
     {
+      "title": "The Hidden Infrastructure of the Internet",
+      "subtitle": "In this article, we re going to look at this hidden layer in detail.",
+      "url": "https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the",
+      "publishedAt": "2026-12-31T16:31:08.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "ByteByteGo",
+      "tier": "Trusted",
+      "section": "ByteByteGo"
+    },
+    {
       "title": "How DoorDash Uses a Transformer to Decide Which Stores We See First",
       "subtitle": "In this article, we re going to look at how DoorDash developed its first Transformer for homepage store ranking.",
       "url": "https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to",
@@ -162,17 +173,6 @@
       "subtitle": "In this article, we ll look at how Uber improved AI agent skills.",
       "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
       "publishedAt": "2026-12-16T16:30:39.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "ByteByteGo",
-      "tier": "Trusted",
-      "section": "ByteByteGo"
-    },
-    {
-      "title": "Inside Microsoft’s AI Agent Platform",
-      "subtitle": "Stop attackers from exploiting your AI apps (Sponsored)",
-      "url": "https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform",
-      "publishedAt": "2026-12-15T16:30:50.000Z",
       "reactionCount": 0,
       "commentCount": 0,
       "publication": "ByteByteGo",
