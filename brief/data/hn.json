@@ -1,276 +1,276 @@
 {
   "source": "hn.algolia.com",
   "mode": "front_page",
-  "fetched_at": "2026-12-31T21:07:00.246Z",
+  "fetched_at": "2027-01-01T21:30:16.719Z",
   "items": [
     {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "score": 1137,
-      "comments": 400,
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "created_at": "2026-12-31T15:01:25Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51133672",
-      "type": "story"
-    },
-    {
-      "title": "Tell HN: Happy New Year",
-      "score": 606,
-      "comments": 223,
-      "url": "",
-      "created_at": "2026-12-31T10:11:24Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51130763",
-      "type": "story"
-    },
-    {
-      "title": "Claude Sift Beacon Evidence",
-      "score": 397,
-      "comments": 489,
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "created_at": "2026-12-31T16:22:24Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51134890",
-      "type": "story"
-    },
-    {
-      "title": "Most frontier labs are tracking you, and you cannot stop them",
-      "score": 378,
-      "comments": 182,
-      "url": "https://awfulaitools.com/blog",
-      "created_at": "2026-12-31T17:22:05Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51135759",
-      "type": "story"
-    },
-    {
-      "title": "Computer, Please",
-      "score": 330,
-      "comments": 110,
-      "url": "https://computerplease.dev/",
-      "created_at": "2026-12-31T01:19:32Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51127216",
-      "type": "story"
-    },
-    {
-      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
-      "score": 326,
-      "comments": 212,
-      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
-      "created_at": "2026-12-31T14:48:13Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51133483",
-      "type": "story"
-    },
-    {
-      "title": "Performance Prompts",
-      "score": 256,
-      "comments": 40,
-      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "created_at": "2026-12-31T12:15:39Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51131787",
-      "type": "story"
-    },
-    {
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-      "score": 242,
-      "comments": 73,
-      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-      "created_at": "2026-12-31T07:49:12Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51129807",
-      "type": "story"
-    },
-    {
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "score": 204,
-      "comments": 125,
-      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-      "created_at": "2026-12-31T14:04:36Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51132881",
-      "type": "story"
-    },
-    {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "score": 193,
-      "comments": 42,
+      "score": 1057,
+      "comments": 262,
       "url": "https://river.ai/river-1-base",
       "created_at": "2026-12-31T18:35:42Z",
       "hn_url": "https://news.ycombinator.com/item?id=51136885",
       "type": "story"
     },
     {
-      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
-      "score": 192,
-      "comments": 38,
-      "url": "https://github.com/sunmodza/picgrep",
-      "created_at": "2026-12-31T07:55:34Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51129845",
+      "title": "localhost has automatic subdomains",
+      "score": 759,
+      "comments": 173,
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "created_at": "2027-01-01T12:46:10Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51146184",
       "type": "story"
     },
     {
-      "title": "ARTEX attacks and how to stop them",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "score": 577,
+      "comments": 204,
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "created_at": "2027-01-01T05:54:22Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51143406",
+      "type": "story"
+    },
+    {
+      "title": "TRELLIS.3",
+      "score": 462,
+      "comments": 150,
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "created_at": "2027-01-01T17:06:58Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51148915",
+      "type": "story"
+    },
+    {
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "score": 399,
+      "comments": 348,
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "created_at": "2027-01-01T15:04:49Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51147543",
+      "type": "story"
+    },
+    {
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "score": 316,
+      "comments": 109,
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "created_at": "2027-01-01T08:13:18Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51144190",
+      "type": "story"
+    },
+    {
+      "title": "What if the bottleneck is software demand, not supply?",
+      "score": 303,
+      "comments": 321,
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "created_at": "2027-01-01T15:43:02Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51147917",
+      "type": "story"
+    },
+    {
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "score": 275,
+      "comments": 588,
+      "url": "",
+      "created_at": "2027-01-01T13:04:49Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51146328",
+      "type": "story"
+    },
+    {
+      "title": "The frustrations of Show HN in the AI age",
+      "score": 222,
+      "comments": 145,
+      "url": "https://timjansen.id/p/feed/post/21",
+      "created_at": "2027-01-01T15:42:20Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51147905",
+      "type": "story"
+    },
+    {
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "score": 199,
+      "comments": 46,
+      "url": "",
+      "created_at": "2027-01-01T18:48:35Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51150413",
+      "type": "story"
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "score": 191,
+      "comments": 59,
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "created_at": "2027-01-01T16:38:30Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51148557",
+      "type": "story"
+    },
+    {
+      "title": "SpaceX takes ownership of all inputs to Grok",
+      "score": 189,
+      "comments": 55,
+      "url": "https://twitter.com/Senerman/status/2138786177440219534",
+      "created_at": "2027-01-01T17:37:41Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51149357",
+      "type": "story"
+    },
+    {
+      "title": "Welp, my thesis problem is probably solved now",
+      "score": 172,
+      "comments": 154,
+      "url": "https://juliptic.github.io/posts/2026/12/welp/",
+      "created_at": "2027-01-01T09:35:36Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51144680",
+      "type": "story"
+    },
+    {
+      "title": "Chongqing on Cyberpunk 35mm",
       "score": 166,
-      "comments": 91,
-      "url": "https://stopartex.com/ttps",
-      "created_at": "2026-12-31T09:42:04Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51130541",
+      "comments": 37,
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "created_at": "2027-01-01T16:32:13Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51148479",
       "type": "story"
     },
     {
-      "title": "Niri 26.12 Released",
-      "score": 143,
-      "comments": 72,
-      "url": "https://lwn.net/Articles/1117144/",
-      "created_at": "2026-12-31T14:58:42Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51133629",
+      "title": "Public Domain Day 2027 in Literature",
+      "score": 152,
+      "comments": 29,
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "created_at": "2027-01-01T15:09:29Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51147592",
       "type": "story"
     },
     {
-      "title": "9,502 programming languages in one self-reproducing loop",
-      "score": 139,
-      "comments": 98,
-      "url": "https://ghuntley.com/quine/",
-      "created_at": "2026-12-31T13:55:13Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51132740",
-      "type": "story"
-    },
-    {
-      "title": "Home Assistant, beyond the light switch",
-      "score": 115,
-      "comments": 63,
-      "url": "https://dr-knz.net/ha/",
-      "created_at": "2026-12-31T14:51:14Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51133521",
-      "type": "story"
-    },
-    {
-      "title": "Nimony 6.0.0 – The final evolution of Nim",
-      "score": 109,
-      "comments": 28,
-      "url": "https://nimony.org/version_6_0_0.html",
-      "created_at": "2026-12-31T16:39:45Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51135159",
-      "type": "story"
-    },
-    {
-      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-      "score": 103,
-      "comments": 80,
-      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-      "created_at": "2026-12-29T13:33:18Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51103500",
-      "type": "story"
-    },
-    {
-      "title": "Goodbye EC-256",
-      "score": 95,
-      "comments": 53,
-      "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
-      "created_at": "2026-12-31T12:59:39Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51132170",
-      "type": "story"
-    },
-    {
-      "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
-      "score": 91,
-      "comments": 39,
-      "url": "https://packages.ubuntu.com/",
-      "created_at": "2026-12-31T18:04:40Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51136376",
-      "type": "story"
-    },
-    {
-      "title": "Nice Plaintext Formats",
-      "score": 78,
-      "comments": 31,
-      "url": "https://aartaka.me/plaintext-formats.html",
-      "created_at": "2026-12-29T15:18:35Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51104900",
-      "type": "story"
-    },
-    {
-      "title": "Grok 5",
-      "score": 76,
-      "comments": 30,
-      "url": "https://spacexsi.com/news/grok-5",
-      "created_at": "2026-12-31T20:43:39Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51138528",
-      "type": "story"
-    },
-    {
-      "title": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
-      "score": 75,
+      "title": "The Bell: A Muon Detecting Christmas Ornament",
+      "score": 101,
       "comments": 10,
-      "url": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
-      "created_at": "2026-12-28T14:56:43Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51088569",
+      "url": "https://github.com/idlehandsdev/the-bell",
+      "created_at": "2026-12-29T23:25:45Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51111830",
       "type": "story"
     },
     {
-      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
-      "score": 48,
-      "comments": 20,
-      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-      "created_at": "2026-12-31T19:27:22Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51137617",
+      "title": "Functor, Applicative, Monad",
+      "score": 89,
+      "comments": 43,
+      "url": "https://vitez.me/functor-applicative-monad",
+      "created_at": "2027-01-01T16:00:09Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51148099",
       "type": "story"
     },
     {
-      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "score": 38,
-      "comments": 7,
-      "url": "https://orlp.net/blog/anchorsort/",
-      "created_at": "2026-12-31T19:20:25Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51137522",
+      "title": "Show HN: Big Wide – A social network built on RSS",
+      "score": 89,
+      "comments": 17,
+      "url": "https://bigwide.net/",
+      "created_at": "2026-12-31T16:57:51Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51135410",
       "type": "story"
     },
     {
-      "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
-      "score": 37,
-      "comments": 16,
-      "url": "https://foxmot.com/",
-      "created_at": "2026-12-29T14:11:20Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51103957",
+      "title": "Crusader Kings III and AI Use",
+      "score": 84,
+      "comments": 108,
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "created_at": "2027-01-01T16:24:32Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51148392",
       "type": "story"
     },
     {
-      "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
-      "score": 37,
+      "title": "DINO.mp4: A tiny vision model compiled to H.264",
+      "score": 74,
+      "comments": 6,
+      "url": "https://github.com/dimentary/dino-mp4",
+      "created_at": "2027-01-01T15:29:57Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51147777",
+      "type": "story"
+    },
+    {
+      "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+      "score": 66,
+      "comments": 42,
+      "url": "",
+      "created_at": "2027-01-01T19:22:16Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51150910",
+      "type": "story"
+    },
+    {
+      "title": "Open Game Master – Self hosted D&D server with AI dungeon master",
+      "score": 57,
+      "comments": 51,
+      "url": "https://opengamemaster.com/",
+      "created_at": "2027-01-01T01:22:38Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51141341",
+      "type": "story"
+    },
+    {
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "score": 42,
+      "comments": 73,
+      "url": "https://ooopsie.dev/",
+      "created_at": "2027-01-01T13:29:19Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51146566",
+      "type": "story"
+    },
+    {
+      "title": "Analysing 2048 on a 3×3 board",
+      "score": 31,
       "comments": 0,
-      "url": "https://github.com/pgmesa/raxis",
-      "created_at": "2026-12-30T14:05:21Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51119028",
+      "url": "https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/small2048/",
+      "created_at": "2026-12-29T21:53:56Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51110706",
       "type": "story"
     },
     {
-      "title": "Simulation of Gravitation",
+      "title": "Fil-C's Legacy Capability Models",
       "score": 29,
-      "comments": 2,
-      "url": "https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/",
-      "created_at": "2026-12-29T21:01:40Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51109911",
-      "type": "story"
-    },
-    {
-      "title": "Humans will walk on the Moon again before HS2 is finished",
-      "score": 26,
-      "comments": 7,
-      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-      "created_at": "2026-12-31T19:26:24Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51137603",
-      "type": "story"
-    },
-    {
-      "title": "Foldnano: Extensible open web platform for DNA nanostructure design",
-      "score": 13,
       "comments": 1,
-      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775071v2",
-      "created_at": "2026-12-29T12:20:07Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51102564",
+      "url": "https://fil-c.org/legacy_capability_models",
+      "created_at": "2027-01-01T20:03:12Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51151467",
       "type": "story"
     },
     {
-      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
-      "score": 11,
+      "title": "Ask HN: Print Magazines Worth Supporting?",
+      "score": 24,
+      "comments": 46,
+      "url": "",
+      "created_at": "2027-01-01T18:06:48Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51149801",
+      "type": "story"
+    },
+    {
+      "title": "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
+      "score": 24,
+      "comments": 6,
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "created_at": "2027-01-01T20:14:16Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51151577",
+      "type": "story"
+    },
+    {
+      "title": "Street names and numbers are coming to rural Canadian communities",
+      "score": 21,
+      "comments": 8,
+      "url": "https://www.nytimes.com/2026/12/31/world/canada/rural-canada-street-names-numbers.html",
+      "created_at": "2026-12-31T21:57:44Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51139332",
+      "type": "story"
+    },
+    {
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "score": 17,
       "comments": 3,
-      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
-      "created_at": "2026-12-31T20:11:10Z",
-      "hn_url": "https://news.ycombinator.com/item?id=51138194",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "created_at": "2027-01-01T20:54:03Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51152038",
+      "type": "story"
+    },
+    {
+      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "score": 0,
+      "comments": 0,
+      "url": "https://www.heliosinc.ai/engineer",
+      "created_at": "2027-01-01T21:00:50Z",
+      "hn_url": "https://news.ycombinator.com/item?id=51152127",
       "type": "story"
     }
   ]
