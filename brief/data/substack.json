@@ -1,7 +1,7 @@
 {
   "source": "publications RSS",
   "feeds": 6,
-  "fetched_at": "2027-01-01T21:30:25.374Z",
+  "fetched_at": "2027-01-02T19:44:13.297Z",
   "items": [
     {
       "title": "This Week in AI: The Growing Burden of Responsibility",
@@ -246,6 +246,17 @@
       "section": "Newsletters"
     },
     {
+      "title": "🧠 Community Wisdom: Simple AI projects that will impress your boss, when customers love your product no one pays, your first 90 days as Head of Product, and more",
+      "subtitle": "Community Wisdom 311",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-simple-ai-projects",
+      "publishedAt": "2027-01-02T19:29:57.000Z",
+      "reactionCount": 0,
+      "commentCount": 0,
+      "publication": "Lenny's Newsletter",
+      "tier": "Must-read",
+      "section": "Newsletters"
+    },
+    {
       "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
       "subtitle": "Your weekly listens from How I AI, part of the Lenny s Podcast Network",
       "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
@@ -268,13 +279,13 @@
       "section": "Newsletters"
     },
     {
-      "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
-      "subtitle": "Watch now (20 mins) | Jacob Andreou (Microsoft) shows how his team turned Copilot around and why context, not smarter models, makes AI useful at work",
-      "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
-      "publishedAt": "2026-12-23T13:02:43.000Z",
+      "title": "Masterclass: How to Build Products for AI Agents",
+      "subtitle": "I ran almost 400 tests on Opus, Sonnet and Haiku. Here's how to build a product AI agents can use, get picked by them, and keep them coming back.",
+      "url": "https://www.news.aakashg.com/p/build-products-for-ai-agents",
+      "publishedAt": "2027-01-02T02:40:19.000Z",
       "reactionCount": 0,
       "commentCount": 0,
-      "publication": "Lenny's Newsletter",
+      "publication": "Product Growth — Aakash Gupta",
       "tier": "Must-read",
       "section": "Newsletters"
     },
@@ -294,17 +305,6 @@
       "subtitle": "Why one person can now do the work of 12, and how the best CPOs think like investors.",
       "url": "https://www.news.aakashg.com/p/sc-moatti-podcast",
       "publishedAt": "2026-12-30T22:00:00.000Z",
-      "reactionCount": 0,
-      "commentCount": 0,
-      "publication": "Product Growth — Aakash Gupta",
-      "tier": "Must-read",
-      "section": "Newsletters"
-    },
-    {
-      "title": "Career-Launching Companies for 2027",
-      "subtitle": "The 150 companies that can launch your career in 2027, whether you are in product, design or engineering, with 5,178 open jobs linked.",
-      "url": "https://www.news.aakashg.com/p/career-launching-companies-2027",
-      "publishedAt": "2026-12-29T20:25:56.000Z",
       "reactionCount": 0,
       "commentCount": 0,
       "publication": "Product Growth — Aakash Gupta",

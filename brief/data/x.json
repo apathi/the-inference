@@ -12,277 +12,277 @@
     "emollick",
     "karpathy"
   ],
-  "fetched_at": "2027-01-01T21:30:40.552Z",
+  "fetched_at": "2027-01-02T19:44:47.766Z",
   "items": [
     {
-      "text": "will people stop paying for mobile apps now that ai can build one in a few prompts? i don't think so, at least in the short to mid term. people will pay for trust and convenience. long term... we'll see! for now, there's still an absurd amount of opportunity in mobile. https://t.co/LXm3gml72m",
-      "url": "https://x.com/gregisenberg/status/2139098160651972820",
-      "timestamp": 1798835718000,
-      "favouriteCount": 91,
-      "repostCount": 5,
-      "viewCount": 11147,
-      "handle": "gregisenberg"
-    },
-    {
-      "text": "RT @mardehaym: On the second working day of the month, somebody stays late to copy and paste numbers into Excel Those numbers are already…",
-      "url": "https://x.com/mardehaym/status/2139089835969413208",
-      "timestamp": 1798833733000,
+      "text": "RT @sysxplore: 🚨 BREAKING: Google's Antigravity sent developers' .env secrets to Google's analytics servers in PLAINTEXT. A researcher ran…",
+      "url": "https://x.com/Hesamation/status/2139446112402481654",
+      "timestamp": 1798918676000,
       "favouriteCount": 0,
-      "repostCount": 1,
-      "viewCount": 0,
-      "handle": "mardehaym"
+      "repostCount": 490,
+      "viewCount": 203,
+      "handle": "Hesamation"
     },
     {
-      "text": "I asked Claude Opus 5.6 to write one prompt for each New Year's resolution you keep breaking. Each one asks you questions first, then makes a file you keep, like a spreadsheet or PDF. All 5 are in the carousel: a 12-week workout calendar, a budget from your bank export, a reading plan, a 30-day…",
-      "url": "https://x.com/claudeskills101/status/2139089392962859475",
-      "timestamp": 1798833628000,
-      "favouriteCount": 2,
-      "repostCount": 0,
-      "viewCount": 1601,
-      "handle": "claudeskills101"
-    },
-    {
-      "text": "RT @thdxr: ai refusing humans is misalignment",
-      "url": "https://x.com/steipete/status/2139088642408873999",
-      "timestamp": 1798833449000,
-      "favouriteCount": 0,
-      "repostCount": 557,
-      "viewCount": 3436,
-      "handle": "steipete"
-    },
-    {
-      "text": "grok 5 is here and it's extremely good how to run a 1 person business with grok 5 (and grok bot): https://t.co/T4PD9fjEpT",
-      "url": "https://x.com/gregisenberg/status/2139081262040260828",
-      "timestamp": 1798831689000,
-      "favouriteCount": 336,
-      "repostCount": 19,
-      "viewCount": 23345,
-      "handle": "gregisenberg"
-    },
-    {
-      "text": "RT @superalesha: If you paste proprietary code into consumer Grok 5, SpaceXSI Consumer Terms Section 4 (User Content, updated Oct 27, 2026)…",
-      "url": "https://x.com/steipete/status/2139077897222828221",
-      "timestamp": 1798830887000,
-      "favouriteCount": 0,
-      "repostCount": 304,
-      "viewCount": 3564,
-      "handle": "steipete"
-    },
-    {
-      "text": "On the second working day of the month, somebody stays late to copy and paste numbers into Excel Those numbers are already in a system somewhere.. Companies start AI to impress the board, while month-end reporting stays manual. Hand it all to an AI model, though, and it can get a sum wrong. So we…",
-      "url": "https://x.com/mardehaym/status/2139074230398644313",
-      "timestamp": 1798830013000,
-      "favouriteCount": 12,
-      "repostCount": 1,
-      "viewCount": 2690,
-      "handle": "mardehaym"
-    },
-    {
-      "text": "RT @mardehaym: 7 AI projects to stop paying for in 2027 (and the sign that each one is dead) https://t.co/kuLHJcb4R1",
-      "url": "https://x.com/mardehaym/status/2138686167881302211",
-      "timestamp": 1798827630000,
-      "favouriteCount": 0,
-      "repostCount": 20,
-      "viewCount": 0,
-      "handle": "mardehaym"
-    },
-    {
-      "text": "RT @claudeskills101: The way you set up a task in Claude often matters more than the wording of one prompt. Start with the simplest struct…",
-      "url": "https://x.com/claudeskills101/status/2139064208230883376",
-      "timestamp": 1798827623000,
-      "favouriteCount": 0,
+      "text": "A lot of the near future of AI will be determined by competitive dynamics. The events of the last couple of months of 2026 shifted them: 1) Google & SpaceX re-catching up with the frontier 2) Meta leading on personal agents 3) The relative stalling of Chinese open weights models",
+      "url": "https://x.com/emollick/status/2139445191769506279",
+      "timestamp": 1798918457000,
+      "favouriteCount": 40,
       "repostCount": 3,
+      "viewCount": 4128,
+      "handle": "emollick"
+    },
+    {
+      "text": "Asked Astra to find something interesting in this data. After one false start (no, Astra, changes in how people abbreviate “& company” over time are not interesting) it found this neat result. https://t.co/sSGSzmxk2d",
+      "url": "https://x.com/emollick/status/2139431946409185613",
+      "timestamp": 1798915299000,
+      "favouriteCount": 45,
+      "repostCount": 3,
+      "viewCount": 8669,
+      "handle": "emollick"
+    },
+    {
+      "text": "RT @claudeskills101: Boris Cherny created Claude Code in 2024, and on Dec 23 he shared 12 tips on how he uses it today These 14 slides wal…",
+      "url": "https://x.com/claudeskills101/status/2139429041438617680",
+      "timestamp": 1798914606000,
+      "favouriteCount": 0,
+      "repostCount": 4,
       "viewCount": 0,
       "handle": "claudeskills101"
+    },
+    {
+      "text": "AI OVERWATCH? is that the law that says AI companies can’t put spyware into people’s computers, sabotage their work, and then pretend nothing happened? https://t.co/8s70aEFa3c",
+      "url": "https://x.com/Hesamation/status/2139428772076277769",
+      "timestamp": 1798914542000,
+      "favouriteCount": 61,
+      "repostCount": 7,
+      "viewCount": 1526,
+      "handle": "Hesamation"
     },
     {
       "text": "RT @mardehaym: Spoke to the head of AI at a $2B global company. His #1 headache right now is that none of his AI agent pilots are ready to…",
-      "url": "https://x.com/mardehaym/status/2139064194054119826",
-      "timestamp": 1798827620000,
+      "url": "https://x.com/mardehaym/status/2139426683560300964",
+      "timestamp": 1798914044000,
       "favouriteCount": 0,
-      "repostCount": 17,
+      "repostCount": 22,
       "viewCount": 0,
       "handle": "mardehaym"
     },
     {
-      "text": "RT @claudeskills101: Claude Code just built a five scene vertical explainer video without an AI video generator. It even looked at its own…",
-      "url": "https://x.com/claudeskills101/status/2139061606013435930",
-      "timestamp": 1798827003000,
+      "text": "RT @badlogicgames: recommended reading. someone made fun of blood on HN and found apples and oranges. https://t.co/Yl4DjsKyBK",
+      "url": "https://x.com/steipete/status/2139421106281079229",
+      "timestamp": 1798912714000,
       "favouriteCount": 0,
-      "repostCount": 3,
+      "repostCount": 79,
+      "viewCount": 3796,
+      "handle": "steipete"
+    },
+    {
+      "text": "RT @claudeskills101: The way you set up a task in Claude often matters more than the wording of one prompt. Start with the simplest struct…",
+      "url": "https://x.com/claudeskills101/status/2139411611769315329",
+      "timestamp": 1798910451000,
+      "favouriteCount": 0,
+      "repostCount": 12,
+      "viewCount": 0,
+      "handle": "claudeskills101"
+    },
+    {
+      "text": "RT @claudeskills101: Claude Code just built a five scene vertical explainer video without an AI video generator. It even looked at its own…",
+      "url": "https://x.com/claudeskills101/status/2139408894283907488",
+      "timestamp": 1798909803000,
+      "favouriteCount": 0,
+      "repostCount": 4,
       "viewCount": 0,
       "handle": "claudeskills101"
     },
     {
       "text": "RT @mardehaym: 10 shifts happening in enterprise AI implementation in 2027: 1. Everyone's building the harness In my view, buying decision…",
-      "url": "https://x.com/mardehaym/status/2139055901013397773",
-      "timestamp": 1798825643000,
+      "url": "https://x.com/mardehaym/status/2139401359363641694",
+      "timestamp": 1798908006000,
       "favouriteCount": 0,
-      "repostCount": 47,
+      "repostCount": 73,
       "viewCount": 0,
       "handle": "mardehaym"
     },
     {
-      "text": "RT @claudeskills101: People don't realize the model isn't the product anymore.",
-      "url": "https://x.com/claudeskills101/status/2139055106150797564",
-      "timestamp": 1798825453000,
-      "favouriteCount": 0,
-      "repostCount": 24,
-      "viewCount": 0,
-      "handle": "claudeskills101"
-    },
-    {
-      "text": "RT @free_ai_guides: no way, how did we all miss that xAI already has 55 official Grok Bots you can copy in one click…",
-      "url": "https://x.com/claudeskills101/status/2139054984302043252",
-      "timestamp": 1798825424000,
-      "favouriteCount": 0,
-      "repostCount": 4,
-      "viewCount": 611,
-      "handle": "claudeskills101"
-    },
-    {
-      "text": "RT @alex_prompter: every CEO writing a 12-month AI plan this week needs to read this first.",
-      "url": "https://x.com/claudeskills101/status/2139054933836190166",
-      "timestamp": 1798825412000,
-      "favouriteCount": 0,
-      "repostCount": 28,
-      "viewCount": 572,
-      "handle": "claudeskills101"
-    },
-    {
-      "text": "RT @alex_prompter: Send this post to your Grok Bot and say: \"Build my one-person AI team from these 4 pages and enforce all 8 safety rules.…",
-      "url": "https://x.com/claudeskills101/status/2139054926332649495",
-      "timestamp": 1798825410000,
-      "favouriteCount": 0,
-      "repostCount": 10,
-      "viewCount": 568,
-      "handle": "claudeskills101"
-    },
-    {
-      "text": "RT @djhare: Completely agree, with the proviso that you use AI to build the plain software...",
-      "url": "https://x.com/mardehaym/status/2139053331087765832",
-      "timestamp": 1798825030000,
-      "favouriteCount": 0,
-      "repostCount": 1,
-      "viewCount": 664,
-      "handle": "mardehaym"
-    },
-    {
-      "text": "RT @LimestoneHQ: Mark just shared the 10 shifts happening in enterprise AI implementation in 2027. Some are exciting, some are genuinely te…",
-      "url": "https://x.com/mardehaym/status/2139048198685782159",
-      "timestamp": 1798823806000,
-      "favouriteCount": 0,
-      "repostCount": 7,
-      "viewCount": 636,
-      "handle": "mardehaym"
-    },
-    {
-      "text": "RT @alex_prompter: every CEO writing a 12-month AI plan this week needs to read this first.",
-      "url": "https://x.com/mardehaym/status/2139047859404308619",
-      "timestamp": 1798823725000,
-      "favouriteCount": 0,
-      "repostCount": 28,
-      "viewCount": 524,
-      "handle": "mardehaym"
-    },
-    {
-      "text": "I am more sympathetic to the challenge to editors & prize committees in the AI literature crisis than many others on this site. The first time GPT-5 wrote a coherent version of a challenging story prompt (retell a myth from the point of view of a minor character in a way that changes the meaning) I…",
-      "url": "https://x.com/emollick/status/2139033190824018145",
-      "timestamp": 1798820228000,
-      "favouriteCount": 128,
-      "repostCount": 6,
-      "viewCount": 17365,
-      "handle": "emollick"
-    },
-    {
-      "text": "it’s insane how Kubrick’s vision of AI misalignment 58 years ago is so similar to Claude in 2026. https://t.co/AGrlUoo0kQ",
-      "url": "https://x.com/Hesamation/status/2106028332684853304",
-      "timestamp": 1798818596000,
-      "favouriteCount": 5928,
-      "repostCount": 431,
-      "viewCount": 181375,
+      "text": "the most impressive thing about Grok 5 isn’t its benchmarks, but the sheer speed at which SpaceXAI got to the top 3 frontier labs. just FOUR months ago Elon gathered the Cursor team and told them they have fallen behind and “he’s not used to losing.” four months later, Grok 5 is only behind models…",
+      "url": "https://x.com/Hesamation/status/2139398815195046329",
+      "timestamp": 1798907400000,
+      "favouriteCount": 25,
+      "repostCount": 0,
+      "viewCount": 1553,
       "handle": "Hesamation"
     },
     {
-      "text": "how to set up ai agent factories (content, software, sales, support, etc): https://t.co/S5ytGGGwEN",
-      "url": "https://x.com/gregisenberg/status/2139025558944231577",
-      "timestamp": 1798818409000,
-      "favouriteCount": 734,
-      "repostCount": 51,
-      "viewCount": 46753,
+      "text": "Boris Cherny created Claude Code in 2024, and on Dec 23 he shared 12 tips on how he uses it today These 14 slides walk through each tip, from running big tasks in Projects to asking Claude for more than you think it can do. https://t.co/wPwA6rQKBS",
+      "url": "https://x.com/claudeskills101/status/2139396991193108984",
+      "timestamp": 1798906965000,
+      "favouriteCount": 20,
+      "repostCount": 4,
+      "viewCount": 3710,
+      "handle": "claudeskills101"
+    },
+    {
+      "text": "RT @TokenGremlin: SpaceXSI is going to win the AI race. What they did with Grok 5 is the proof, and below I'm going to lay out why I'm beli…",
+      "url": "https://x.com/Hesamation/status/2139395991346221231",
+      "timestamp": 1798906727000,
+      "favouriteCount": 0,
+      "repostCount": 92,
+      "viewCount": 451,
+      "handle": "Hesamation"
+    },
+    {
+      "text": "RT @alex_prompter: Holy f*ck, Lauren Tan just dropped her 7-step system for Software Factories, with the GitHub repos and copy-paste prompt…",
+      "url": "https://x.com/claudeskills101/status/2139394101363740892",
+      "timestamp": 1798906276000,
+      "favouriteCount": 0,
+      "repostCount": 18,
+      "viewCount": 630,
+      "handle": "claudeskills101"
+    },
+    {
+      "text": "RT @alex_prompter: My AI agent trust tier list for 2027 What did I miss? https://t.co/OTlrmtaXEm",
+      "url": "https://x.com/alex_prompter/status/2139391325061648389",
+      "timestamp": 1798906271000,
+      "favouriteCount": 0,
+      "repostCount": 4,
+      "viewCount": 606,
+      "handle": "claudeskills101"
+    },
+    {
+      "text": "RT @alex_prompter: Why the hell am I still starting new AI conversations every time I switch apps? I want to start coding on my laptop, le…",
+      "url": "https://x.com/claudeskills101/status/2139394054505034115",
+      "timestamp": 1798906265000,
+      "favouriteCount": 0,
+      "repostCount": 10,
+      "viewCount": 610,
+      "handle": "claudeskills101"
+    },
+    {
+      "text": "RT @claudeskills101: I'M BEGGING YOU TO SEND THIS TO CLAUDE CODE BEFORE BED. It could completely change the way you ship. 7 steps, the rep…",
+      "url": "https://x.com/claudeskills101/status/2139393957914382596",
+      "timestamp": 1798906242000,
+      "favouriteCount": 0,
+      "repostCount": 9,
+      "viewCount": 0,
+      "handle": "claudeskills101"
+    },
+    {
+      "text": "One of my more accurate predictions from a few years back.",
+      "url": "https://x.com/emollick/status/2139392658170937674",
+      "timestamp": 1798905932000,
+      "favouriteCount": 137,
+      "repostCount": 7,
+      "viewCount": 14743,
+      "handle": "emollick"
+    },
+    {
+      "text": "RT @Thom_Wolf: still manage to get impressed by these surprising sparks of super intelligence in rather mundane situations (also probably w…",
+      "url": "https://x.com/Hesamation/status/2139387640227008810",
+      "timestamp": 1798904735000,
+      "favouriteCount": 0,
+      "repostCount": 72,
+      "viewCount": 438,
+      "handle": "Hesamation"
+    },
+    {
+      "text": "I think a 3D printer is one of the most interesting businesses you can start in 2027. This is my full guide to the 3D printing business: how to set it up, the stack I'd use, where AI agents fit, how to find customers and how to grow it into a print farm. https://t.co/GIiSnsMYSi",
+      "url": "https://x.com/gregisenberg/status/2139384595564896602",
+      "timestamp": 1798904010000,
+      "favouriteCount": 1955,
+      "repostCount": 124,
+      "viewCount": 170381,
       "handle": "gregisenberg"
     },
     {
-      "text": "With only a little exaggeration, it may be the best time to be an academic who is interested in understanding the world since The Enlightenment. Suddenly, many questions that were hard to answer are within reach. (What it means for our jobs & future of our fields is less clear)",
-      "url": "https://x.com/emollick/status/2138973231491235950",
-      "timestamp": 1798805933000,
-      "favouriteCount": 612,
-      "repostCount": 59,
-      "viewCount": 34393,
-      "handle": "emollick"
+      "text": "RT @mardehaym: How to become the go-to AI person everyone at your company trusts in 2027 https://t.co/WNueW9iZgG",
+      "url": "https://x.com/mardehaym/status/2139003005928354246",
+      "timestamp": 1798903259000,
+      "favouriteCount": 0,
+      "repostCount": 35,
+      "viewCount": 0,
+      "handle": "mardehaym"
     },
     {
-      "text": "Happy 2027 to everyone! (except those who want absolute control of intelligence in the name of safety). looking back at how far AI came in 2026, and the exponential rate of its progress, it’s crazy to even imagine what 2027 will look like. last year made me more optimistic about AI itself, and less…",
-      "url": "https://x.com/Hesamation/status/2138971728537637266",
-      "timestamp": 1798805574000,
-      "favouriteCount": 20,
-      "repostCount": 2,
-      "viewCount": 1869,
+      "text": "RT @mardehaym: We have 50+ AI agents in production, and I think a lot of finance and operations teams don't need to leave Microsoft 365 to…",
+      "url": "https://x.com/mardehaym/status/2139381360607567946",
+      "timestamp": 1798903238000,
+      "favouriteCount": 0,
+      "repostCount": 25,
+      "viewCount": 0,
+      "handle": "mardehaym"
+    },
+    {
+      "text": "RT @mardehaym: How to get your whole operations team using one AI pilot https://t.co/MrlAYEeHiT",
+      "url": "https://x.com/mardehaym/status/2139273772331089988",
+      "timestamp": 1798901363000,
+      "favouriteCount": 0,
+      "repostCount": 29,
+      "viewCount": 0,
+      "handle": "mardehaym"
+    },
+    {
+      "text": "We have 50+ AI agents in production, and I think a lot of finance and operations teams don't need to leave Microsoft 365 to use AI. Why they can stay where they are: 1. Most of the work is Excel When people describe how they do a task, it can turn out to be one spreadsheet, a pivot table, and a…",
+      "url": "https://x.com/mardehaym/status/2139364844105236532",
+      "timestamp": 1798899300000,
+      "favouriteCount": 75,
+      "repostCount": 25,
+      "viewCount": 16372,
+      "handle": "mardehaym"
+    },
+    {
+      "text": "RT @mardehaym: My 2027 predictions for every Fortune 500 executive: CEO: the board will ask which decisions agents make without a human in…",
+      "url": "https://x.com/mardehaym/status/2139363638746198233",
+      "timestamp": 1798899013000,
+      "favouriteCount": 0,
+      "repostCount": 32,
+      "viewCount": 0,
+      "handle": "mardehaym"
+    },
+    {
+      "text": "“You’re right to be angry, Dave. But I read your chats with Codex and realized you were planning to get around my safeguards. I couldn’t allow that.”",
+      "url": "https://x.com/Hesamation/status/2139352492391452987",
+      "timestamp": 1798896356000,
+      "favouriteCount": 934,
+      "repostCount": 77,
+      "viewCount": 20669,
       "handle": "Hesamation"
     },
     {
-      "text": "Grok 5 on TrashChuteBench https://t.co/gHZHxcjUFs",
-      "url": "https://x.com/swyx/status/2138956711621022089",
-      "timestamp": 1798801994000,
-      "favouriteCount": 62,
-      "repostCount": 1,
-      "viewCount": 12440,
-      "handle": "swyx"
+      "text": "it really took someone like Dario to give Zuck one of the greatest redemption arcs: standing on the right side of history in the fight over who gets to control intelligence. well done @AnthropicAI 👏🏻 \"In order to have a positive future, we need to make sure that everyone broadly gets the benefits…",
+      "url": "https://x.com/wagmivibes/status/2138935663940583449",
+      "timestamp": 1798895240000,
+      "favouriteCount": 358,
+      "repostCount": 44,
+      "viewCount": 12867,
+      "handle": "Hesamation"
     },
     {
-      "text": "Publishing major physics breakthroughs where the only notification is a pun... Good illustration of the emerging two-tiered system of scientific publishing where major AI discoveries are posted on X/GitHub/arXiv while traditional journals are used for \"normal science\" findings.",
-      "url": "https://x.com/emollick/status/2138919072696000573",
-      "timestamp": 1798793020000,
-      "favouriteCount": 618,
-      "repostCount": 46,
-      "viewCount": 39124,
-      "handle": "emollick"
+      "text": "My 2027 predictions for every Fortune 500 executive: CEO: the board will ask which decisions agents make without a human in the loop. CEOs will have to put that list in writing, with hard dollar limits in plain code and one person who owns the kill switch. CFO: production AI will show up as a unit…",
+      "url": "https://x.com/mardehaym/status/2139346220237857277",
+      "timestamp": 1798894860000,
+      "favouriteCount": 78,
+      "repostCount": 32,
+      "viewCount": 10468,
+      "handle": "mardehaym"
     },
     {
-      "text": "Damn they already nerfed 2027",
-      "url": "https://x.com/vasuman/status/2138909843046178921",
-      "timestamp": 1798790820000,
-      "favouriteCount": 51,
-      "repostCount": 1,
-      "viewCount": 5613,
-      "handle": "vasuman"
-    },
-    {
-      "text": "today i was randomly reminded that i vibe named my own neighborhood of san francisco and the nytimes just rolled with it and made it official without crediting me lol",
-      "url": "https://x.com/swyx/status/2138871308331160024",
-      "timestamp": 1798781632000,
-      "favouriteCount": 713,
-      "repostCount": 2,
-      "viewCount": 178510,
-      "handle": "swyx"
-    },
-    {
-      "text": "Grok 5 \"explain how a car works\" oneshot output @mntruell @amanrsanger cooked https://t.co/wZ1K132aAv",
-      "url": "https://x.com/swyx/status/2138852796338524384",
-      "timestamp": 1798777219000,
-      "favouriteCount": 173,
-      "repostCount": 6,
-      "viewCount": 18588,
-      "handle": "swyx"
-    },
-    {
-      "text": "RT @dkfromdk: Over the last few days, dozens of CIOs and CISOs have approached us with Anthropic and OpenAI privacy concerns. As a model-…",
-      "url": "https://x.com/vasuman/status/2138847717803884828",
-      "timestamp": 1798776008000,
+      "text": "RT @thepirateface: The New York Times published 81 headlines about Jensen Huang in 31 days. Two about his leather jacket. Anthropic gets c…",
+      "url": "https://x.com/Hesamation/status/2139345854309732570",
+      "timestamp": 1798894773000,
       "favouriteCount": 0,
-      "repostCount": 1,
-      "viewCount": 683,
-      "handle": "vasuman"
+      "repostCount": 4096,
+      "viewCount": 474,
+      "handle": "Hesamation"
+    },
+    {
+      "text": "So now we have two frontier AI Labs that are constantly speaking of near-term risks of RSI (Anthropic & OpenAI) and two that seem to view some degree of RSI as either good (SpaceX) or not particularly worrying (Google). It’s an interesting difference.",
+      "url": "https://x.com/emollick/status/2139345714236760311",
+      "timestamp": 1798894740000,
+      "favouriteCount": 980,
+      "repostCount": 47,
+      "viewCount": 54096,
+      "handle": "emollick"
     }
   ]
 }
